@@ -1,0 +1,353 @@
+[
+  {
+    "query_id": "Q001",
+    "question": "What was Apple's total net sales in 2024?",
+    "expected_answer": "$391,035 million",
+    "expected_chunk_ids": [
+      "2024_Apple_Annual_Report_p32_text_1"
+    ],
+    "expected_document": "2024_Apple_Annual_Report.pdf",
+    "expected_pages": [
+      32
+    ],
+    "is_answerable": true,
+    "query_type": "financial_number"
+  },
+  {
+    "query_id": "Q002",
+    "question": "What was Walmart's total revenue in fiscal 2024?",
+    "expected_answer": "$648.1 billion",
+    "expected_chunk_ids": [
+      "2024_Walmart_Annual_Report_p6_text_3"
+    ],
+    "expected_document": "2024_Walmart_Annual_Report.pdf",
+    "expected_pages": [
+      6
+    ],
+    "is_answerable": true,
+    "query_type": "financial_number"
+  },
+  {
+    "query_id": "Q003",
+    "question": "What were NVIDIA's total assets as of January 28, 2024?",
+    "expected_answer": "$65,728 million",
+    "expected_chunk_ids": [
+      "2024-Nvidia_Annual_Report_p139_text_1"
+    ],
+    "expected_document": "2024-Nvidia_Annual_Report.pdf",
+    "expected_pages": [
+      139
+    ],
+    "is_answerable": true,
+    "query_type": "financial_number"
+  },
+  {
+    "query_id": "Q004",
+    "question": "How much operating cash flow did Amazon generate in 2024?",
+    "expected_answer": "$115.9 billion",
+    "expected_chunk_ids": [
+      "2024_Amazon_Annual_Report_p34_text_6"
+    ],
+    "expected_document": "2024_Amazon_Annual_Report.pdf",
+    "expected_pages": [
+      34
+    ],
+    "is_answerable": true,
+    "query_type": "financial_number"
+  },
+  {
+    "query_id": "Q005",
+    "question": "What was Alphabet's operating cash flow in 2024?",
+    "expected_answer": "$125.3 billion",
+    "expected_chunk_ids": [
+      "2024_Alphabet_Annual_Report_p40_text_1"
+    ],
+    "expected_document": "2024_Alphabet_Annual_Report.pdf",
+    "expected_pages": [
+      40
+    ],
+    "is_answerable": true,
+    "query_type": "financial_number"
+  },
+  {
+    "query_id": "Q006",
+    "question": "How much did Alphabet spend on capital expenditures in 2024?",
+    "expected_answer": "$52.5 billion",
+    "expected_chunk_ids": [
+      "2024_Alphabet_Annual_Report_p40_text_1"
+    ],
+    "expected_document": "2024_Alphabet_Annual_Report.pdf",
+    "expected_pages": [
+      40
+    ],
+    "is_answerable": true,
+    "query_type": "financial_number"
+  },
+  {
+    "query_id": "Q007",
+    "question": "What was Walmart's free cash flow in fiscal 2024?",
+    "expected_answer": "$15.1 billion",
+    "expected_chunk_ids": [
+      "2024_Walmart_Annual_Report_p40_text_3"
+    ],
+    "expected_document": "2024_Walmart_Annual_Report.pdf",
+    "expected_pages": [
+      40
+    ],
+    "is_answerable": true,
+    "query_type": "financial_number"
+  },
+  {
+    "query_id": "Q008",
+    "question": "What type of annual report filing did Alphabet submit to the SEC for fiscal year 2024?",
+    "expected_answer": "Form 10-K",
+    "expected_chunk_ids": [
+      "2024_Alphabet_Annual_Report_p5_text_1"
+    ],
+    "expected_document": "2024_Alphabet_Annual_Report.pdf",
+    "expected_pages": [
+      5
+    ],
+    "is_answerable": true,
+    "query_type": "financial_terminology"
+  },
+  {
+    "query_id": "Q009",
+    "question": "What was Microsoft's revenue in 2024?",
+    "expected_answer": "$245,122 million",
+    "expected_chunk_ids": [
+      "2024_Microsoft_Annual_Report_p31_text_2"
+    ],
+    "expected_document": "2024_Microsoft_Annual_Report.pdf",
+    "expected_pages": [
+      31
+    ],
+    "is_answerable": true,
+    "query_type": "financial_number"
+  },
+  {
+    "query_id": "Q010",
+    "question": "What was Apple's operating income in 2024?",
+    "expected_answer": "$123,216 million",
+    "expected_chunk_ids": [
+      "2024_Apple_Annual_Report_p32_text_1"
+    ],
+    "expected_document": "2024_Apple_Annual_Report.pdf",
+    "expected_pages": [
+      32
+    ],
+    "is_answerable": true,
+    "query_type": "financial_number"
+  },
+  {
+    "query_id": "Q011",
+    "question": "What was Apple's net income in 2024?",
+    "expected_answer": "$93,736 million",
+    "expected_chunk_ids": [
+      "2024_Apple_Annual_Report_p32_text_1"
+    ],
+    "expected_document": "2024_Apple_Annual_Report.pdf",
+    "expected_pages": [
+      32
+    ],
+    "is_answerable": true,
+    "query_type": "financial_number"
+  },
+  {
+    "query_id": "Q012",
+    "question": "How much cash did Walmart generate from operating activities in fiscal 2024?",
+    "expected_answer": "$35.7 billion",
+    "expected_chunk_ids": [
+      "2024_Walmart_Annual_Report_p40_text_3"
+    ],
+    "expected_document": "2024_Walmart_Annual_Report.pdf",
+    "expected_pages": [
+      40
+    ],
+    "is_answerable": true,
+    "query_type": "financial_number"
+  },
+  {
+    "query_id": "Q013",
+    "question": "How did Amazon's operating cash flow change between 2023 and 2024?",
+    "expected_answer": "It increased from $84.9 billion in 2023 to $115.9 billion in 2024.",
+    "expected_chunk_ids": [
+      "2024_Amazon_Annual_Report_p34_text_6"
+    ],
+    "expected_document": "2024_Amazon_Annual_Report.pdf",
+    "expected_pages": [
+      34
+    ],
+    "is_answerable": true,
+    "query_type": "year_over_year_comparison"
+  },
+  {
+    "query_id": "Q014",
+    "question": "What was Microsoft's operating income in 2024?",
+    "expected_answer": "$109,433 million",
+    "expected_chunk_ids": [
+      "2024_Microsoft_Annual_Report_p31_text_2"
+    ],
+    "expected_document": "2024_Microsoft_Annual_Report.pdf",
+    "expected_pages": [
+      31
+    ],
+    "is_answerable": true,
+    "query_type": "financial_number"
+  },
+  {
+    "query_id": "Q015",
+    "question": "What was Microsoft's net income in 2024?",
+    "expected_answer": "$88,136 million",
+    "expected_chunk_ids": [
+      "2024_Microsoft_Annual_Report_p31_text_2"
+    ],
+    "expected_document": "2024_Microsoft_Annual_Report.pdf",
+    "expected_pages": [
+      31
+    ],
+    "is_answerable": true,
+    "query_type": "financial_number"
+  },
+  {
+    "query_id": "Q016",
+    "question": "How did NVIDIA's total assets change between 2023 and 2024?",
+    "expected_answer": "They increased from $41,182 million in 2023 to $65,728 million in 2024.",
+    "expected_chunk_ids": [
+      "2024-Nvidia_Annual_Report_p139_text_1"
+    ],
+    "expected_document": "2024-Nvidia_Annual_Report.pdf",
+    "expected_pages": [
+      139
+    ],
+    "is_answerable": true,
+    "query_type": "year_over_year_comparison"
+  },
+  {
+    "query_id": "Q017",
+    "question": "What were Walmart's net sales in fiscal 2024?",
+    "expected_answer": "$642.6 billion",
+    "expected_chunk_ids": [
+      "2024_Walmart_Annual_Report_p6_text_3"
+    ],
+    "expected_document": "2024_Walmart_Annual_Report.pdf",
+    "expected_pages": [
+      6
+    ],
+    "is_answerable": true,
+    "query_type": "financial_number"
+  },
+  {
+    "query_id": "Q018",
+    "question": "How much revenue did Apple generate from services in 2024?",
+    "expected_answer": "$96,169 million",
+    "expected_chunk_ids": [
+      "2024_Apple_Annual_Report_p32_text_1"
+    ],
+    "expected_document": "2024_Apple_Annual_Report.pdf",
+    "expected_pages": [
+      32
+    ],
+    "is_answerable": true,
+    "query_type": "financial_number"
+  },
+  {
+    "query_id": "Q019",
+    "question": "What was Microsoft's diluted earnings per share in 2024?",
+    "expected_answer": "$11.80",
+    "expected_chunk_ids": [
+      "2024_Microsoft_Annual_Report_p31_text_2"
+    ],
+    "expected_document": "2024_Microsoft_Annual_Report.pdf",
+    "expected_pages": [
+      31
+    ],
+    "is_answerable": true,
+    "query_type": "financial_number"
+  },
+  {
+    "query_id": "Q020",
+    "question": "What was Apple's net income in 2023?",
+    "expected_answer": "$96,995 million",
+    "expected_chunk_ids": [
+      "2024_Apple_Annual_Report_p32_text_1"
+    ],
+    "expected_document": "2024_Apple_Annual_Report.pdf",
+    "expected_pages": [
+      32
+    ],
+    "is_answerable": true,
+    "query_type": "financial_number"
+  },
+  {
+    "query_id": "Q021",
+    "question": "What was Apple's total net sales in 2023?",
+    "expected_answer": "$383,285 million",
+    "expected_chunk_ids": [
+      "2024_Apple_Annual_Report_p32_text_1"
+    ],
+    "expected_document": "2024_Apple_Annual_Report.pdf",
+    "expected_pages": [
+      32
+    ],
+    "is_answerable": true,
+    "query_type": "financial_number"
+  },
+  {
+    "query_id": "Q022",
+    "question": "What was Walmart's operating cash flow in fiscal 2023?",
+    "expected_answer": "$28.8 billion",
+    "expected_chunk_ids": [
+      "2024_Walmart_Annual_Report_p40_text_3"
+    ],
+    "expected_document": "2024_Walmart_Annual_Report.pdf",
+    "expected_pages": [
+      40
+    ],
+    "is_answerable": true,
+    "query_type": "financial_number"
+  },
+  {
+    "query_id": "Q023",
+    "question": "How many employees did Alphabet report for 2024?",
+    "expected_answer": "183,323 employees",
+    "expected_chunk_ids": [
+      "2024_Alphabet_Annual_Report_p40_text_1"
+    ],
+    "expected_document": "2024_Alphabet_Annual_Report.pdf",
+    "expected_pages": [
+      40
+    ],
+    "is_answerable": true,
+    "query_type": "company_information"
+  },
+  {
+    "query_id": "Q024",
+    "question": "What was Microsoft's gross margin in 2024?",
+    "expected_answer": "$171,008 million",
+    "expected_chunk_ids": [
+      "2024_Microsoft_Annual_Report_p31_text_2"
+    ],
+    "expected_document": "2024_Microsoft_Annual_Report.pdf",
+    "expected_pages": [
+      31
+    ],
+    "is_answerable": true,
+    "query_type": "financial_number"
+  },
+  {
+    "query_id": "Q025",
+    "question": "What was NVIDIA's total assets in 2023?",
+    "expected_answer": "$41,182 million",
+    "expected_chunk_ids": [
+      "2024-Nvidia_Annual_Report_p139_text_1"
+    ],
+    "expected_document": "2024-Nvidia_Annual_Report.pdf",
+    "expected_pages": [
+      139
+    ],
+    "is_answerable": true,
+    "query_type": "financial_number"
+  },
+  
+]
