@@ -1,7 +1,11 @@
 
 import json
 import logging
+import time
+import threading
 from pathlib import Path
+
+import psutil
 
 from evaluation import (
     load_data,
@@ -24,6 +28,8 @@ RRF_K = 60
 RETRIEVAL_TOP_K = 20
 FUSION_TOP_K = 20
 
+RAM_MONITOR_INTERVAL = 0.05  # 50 milliseconds
+
 RESULTS_DIR.mkdir(parents=True, exist_ok=True)
 
 logging.basicConfig(
@@ -33,15 +39,38 @@ logging.basicConfig(
 
 
 # ==========================================
+# RAM MONITOR
+# ==========================================
+
+def monitor_ram(process, stop_event, peak_ram):
+
+    while not stop_event.wait(RAM_MONITOR_INTERVAL):
+
+        current_ram = (
+            process.memory_info().rss / (1024 ** 2)
+        )
+
+        if current_ram > peak_ram[0]:
+            peak_ram[0] = current_ram
+
+
+# ==========================================
 # 1. DENSE RETRIEVAL
 # ==========================================
 
-def dense_search(question, chunks, embeddings, normalized_embeddings, top_k=20):
+def dense_search(
+    question,
+    chunks,
+    embeddings,
+    normalized_embeddings,
+    top_k=20
+):
     """
     Retrieve the top-k chunks using BGE-M3 cosine similarity.
     """
 
     query_embedding = embed_query(question)
+
     query_embedding = query_embedding / (
         (query_embedding ** 2).sum() ** 0.5
     )
@@ -53,6 +82,7 @@ def dense_search(question, chunks, embeddings, normalized_embeddings, top_k=20):
     results = []
 
     for rank, index in enumerate(top_indices, start=1):
+
         chunk = chunks[int(index)]
 
         results.append({
@@ -85,6 +115,7 @@ def bm25_search(question, chunks, bm25, top_k=20):
     results = []
 
     for rank, index in enumerate(top_indices, start=1):
+
         chunk = chunks[int(index)]
 
         results.append({
@@ -124,6 +155,7 @@ def reciprocal_rank_fusion(
         chunk_id = result["chunk_id"]
 
         if chunk_id not in fused_scores:
+
             fused_scores[chunk_id] = {
                 "chunk_id": chunk_id,
                 "rrf_score": 0.0,
@@ -147,6 +179,7 @@ def reciprocal_rank_fusion(
         chunk_id = result["chunk_id"]
 
         if chunk_id not in fused_scores:
+
             fused_scores[chunk_id] = {
                 "chunk_id": chunk_id,
                 "rrf_score": 0.0,
@@ -164,7 +197,6 @@ def reciprocal_rank_fusion(
 
         fused_scores[chunk_id]["bm25_rank"] = result["rank"]
 
-    # Sort by combined RRF score
     ranked_results = sorted(
         fused_scores.values(),
         key=lambda item: item["rrf_score"],
@@ -177,34 +209,85 @@ def reciprocal_rank_fusion(
 # ==========================================
 # 4. MAIN FUNCTION
 # ==========================================
+
 def main():
 
-    logging.info("Starting Hybrid Retrieval...")
+    print("=" * 65)
+    print("HYBRID RETRIEVAL - RRF PIPELINE")
+    print("=" * 65)
 
     # ======================================
-    # 1. LOAD DATA
+    # 1. INITIALIZE RAM MONITOR
     # ======================================
+
+    process = psutil.Process()
+
+    ram_before_mb = (
+        process.memory_info().rss / (1024 ** 2)
+    )
+
+    peak_ram = [ram_before_mb]
+
+    stop_event = threading.Event()
+
+    ram_thread = threading.Thread(
+        target=monitor_ram,
+        args=(process, stop_event, peak_ram),
+        daemon=True
+    )
+
+    ram_thread.start()
+
+    total_start = time.perf_counter()
+
+    # ======================================
+    # 2. LOAD DATA
+    # ======================================
+
+    logging.info("Loading data...")
+
+    load_start = time.perf_counter()
 
     chunks, metadata, embeddings, queries = load_data()
+
+    data_loading_time = time.perf_counter() - load_start
 
     logging.info(f"Loaded {len(chunks)} chunks.")
     logging.info(f"Loaded {len(queries)} questions.")
 
-    # Prepare Dense Retrieval
+    ram_after_loading_mb = (
+        process.memory_info().rss / (1024 ** 2)
+    )
+
+    # ======================================
+    # 3. PREPARE RETRIEVAL INDEXES
+    # ======================================
+
+    logging.info("Preparing Dense Retrieval index...")
+
+    index_start = time.perf_counter()
+
     normalized_embeddings = prepare_dense_index(embeddings)
 
-    # Build BM25 index
     logging.info("Building BM25 index...")
 
     bm25 = build_bm25(chunks)
 
-    logging.info("BM25 index ready.")
+    index_preparation_time = time.perf_counter() - index_start
+
+    logging.info("Retrieval indexes ready.")
+
+    ram_after_index_mb = (
+        process.memory_info().rss / (1024 ** 2)
+    )
 
     # ======================================
-    # 2. PROCESS ALL QUESTIONS
+    # 4. PROCESS ALL QUESTIONS
     # ======================================
 
     all_results = []
+
+    retrieval_start = time.perf_counter()
 
     for query_number, query in enumerate(queries, start=1):
 
@@ -240,7 +323,6 @@ def main():
             top_k=FUSION_TOP_K
         )
 
-        # Store results for this question
         query_output = {
             "query_id": query_id,
             "question": question,
@@ -251,8 +333,10 @@ def main():
 
         all_results.append(query_output)
 
+    retrieval_time = time.perf_counter() - retrieval_start
+
     # ======================================
-    # 3. SAVE ALL RESULTS
+    # 5. SAVE RESULTS
     # ======================================
 
     output = {
@@ -262,10 +346,30 @@ def main():
         "bm25_top_k": RETRIEVAL_TOP_K,
         "fusion_top_k": FUSION_TOP_K,
         "total_queries": len(all_results),
+
+        "data_loading_time_seconds": round(
+            data_loading_time, 4
+        ),
+        "index_preparation_time_seconds": round(
+            index_preparation_time, 4
+        ),
+        "retrieval_time_seconds": round(
+            retrieval_time, 4
+        ),
+
+        "ram_before_mb": round(ram_before_mb, 2),
+        "ram_after_loading_mb": round(
+            ram_after_loading_mb, 2
+        ),
+        "ram_after_index_preparation_mb": round(
+            ram_after_index_mb, 2
+        ),
+
         "results": all_results
     }
 
     with open(RESULTS_FILE, "w", encoding="utf-8") as file:
+
         json.dump(
             output,
             file,
@@ -273,20 +377,73 @@ def main():
             ensure_ascii=False
         )
 
-    logging.info(f"Results saved to: {RESULTS_FILE}")
+    total_time = time.perf_counter() - total_start
 
     # ======================================
-    # 4. DISPLAY SUMMARY
+    # 6. STOP RAM MONITOR
+    # ======================================
+
+    stop_event.set()
+    ram_thread.join()
+
+    ram_after_processing_mb = (
+        process.memory_info().rss / (1024 ** 2)
+    )
+
+    peak_ram_mb = round(peak_ram[0], 2)
+
+    # ======================================
+    # 7. UPDATE PERFORMANCE RESULTS
+    # ======================================
+
+    output["ram_after_processing_mb"] = round(
+        ram_after_processing_mb, 2
+    )
+
+    output["peak_ram_mb"] = peak_ram_mb
+
+    output["total_execution_time_seconds"] = round(
+        total_time, 4
+    )
+
+    with open(RESULTS_FILE, "w", encoding="utf-8") as file:
+
+        json.dump(
+            output,
+            file,
+            indent=4,
+            ensure_ascii=False
+        )
+
+    # ======================================
+    # 8. DISPLAY SUMMARY
     # ======================================
 
     print("\n" + "=" * 65)
-    print("HYBRID RETRIEVAL - RRF SUMMARY")
+    print("HYBRID RETRIEVAL PERFORMANCE SUMMARY")
     print("=" * 65)
 
-    print(f"Total questions processed: {len(all_results)}")
-    print(f"Dense candidates per question: {RETRIEVAL_TOP_K}")
-    print(f"BM25 candidates per question: {RETRIEVAL_TOP_K}")
-    print(f"RRF final results per question: {FUSION_TOP_K}")
+    print(f"Total questions: {len(all_results)}")
+    print(f"Chunks: {len(chunks)}")
+
+    print("\nEXECUTION TIME")
+    print("-" * 65)
+
+    print(f"Data loading: {data_loading_time:.2f} seconds")
+    print(f"Index preparation: {index_preparation_time:.2f} seconds")
+    print(f"Question retrieval: {retrieval_time:.2f} seconds")
+    print(f"Total execution: {total_time:.2f} seconds")
+
+    print("\nRAM USAGE")
+    print("-" * 65)
+
+    print(f"RAM before: {ram_before_mb:.2f} MB")
+    print(f"RAM after loading: {ram_after_loading_mb:.2f} MB")
+    print(f"RAM after index preparation: {ram_after_index_mb:.2f} MB")
+    print(f"RAM after processing: {ram_after_processing_mb:.2f} MB")
+    print(f"Peak sampled RAM: {peak_ram_mb:.2f} MB")
+
+    print(f"\nResults saved to: {RESULTS_FILE}")
 
     print("\nQUESTION SUMMARY")
     print("-" * 65)
@@ -301,7 +458,7 @@ def main():
         )
 
     print("\n" + "=" * 65)
-    print("ALL HYBRID RETRIEVAL COMPLETED")
+    print("HYBRID RETRIEVAL COMPLETED")
     print("=" * 65)
 
 

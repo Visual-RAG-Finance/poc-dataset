@@ -5,6 +5,12 @@
     "bm25_top_k": 20,
     "fusion_top_k": 20,
     "total_queries": 25,
+    "data_loading_time_seconds": 0.0465,
+    "index_preparation_time_seconds": 0.2155,
+    "retrieval_time_seconds": 71.9206,
+    "ram_before_mb": 42.13,
+    "ram_after_loading_mb": 68.37,
+    "ram_after_index_preparation_mb": 118.63,
     "results": [
         {
             "query_id": "Q001",
@@ -14256,5 +14262,8 @@
                 }
             ]
         }
-    ]
+    ],
+    "ram_after_processing_mb": 120.27,
+    "peak_ram_mb": 121.02,
+    "total_execution_time_seconds": 72.2022
 }
