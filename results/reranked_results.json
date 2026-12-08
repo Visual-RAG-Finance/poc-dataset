@@ -1,0 +1,1738 @@
+{
+    "method": "Hybrid Retrieval + BGE Reranker v2-M3",
+    "source": "hybrid_retrieval_results.json",
+    "total_queries": 25,
+    "candidates_per_query": 20,
+    "final_top_k": 5,
+    "device": "cuda",
+    "total_reranking_time_seconds": 14.6808,
+    "average_time_per_query_seconds": 0.5872,
+    "peak_gpu_memory_mb": 2226.84,
+    "results": [
+        {
+            "query_id": "Q001",
+            "question": "What was Apple's total net sales in 2024?",
+            "candidate_count": 20,
+            "final_top_k": 5,
+            "reranking_time_seconds": 0.8752,
+            "reranked_results": [
+                {
+                    "chunk_id": "2024_Apple_Annual_Report_p32_text_1",
+                    "rrf_score": 0.031544957774465976,
+                    "dense_rank": 1,
+                    "bm25_rank": 6,
+                    "company": "Apple",
+                    "document": "2024_Apple_Annual_Report.pdf",
+                    "page": 32,
+                    "content": "Apple Inc.\nCONSOLIDATED STATEMENTS OF OPERATIONS\n(In millions, except number of shares, which are reflected in thousands, and per-share amounts)\nYears ended\nSeptember 28, September 30, September 24,\n2024 2023 2022\nNet sales:\nProducts $ 294,866 $ 298,085 $ 316,199\nServices 96,169 85,200 78,129\nTotal net sales 391,035 383,285 394,328\nCost of sales:\nProducts 185,233 189,282 201,471\nServices 25,119 24,855 22,075\nTotal cost of sales 210,352 214,137 223,546\nGross margin 180,683 169,148 170,782\nOperating expenses:\nResearch and development 31,370 29,915 26,251\nSelling, general and administrative 26,097 24,932 25,094\nTotal operating expenses 57,467 54,847 51,345\nOperating income 123,216 114,301 119,437\nOther income/(expense), net 269 (565) (334)\nIncome before provision for income taxes 123,485 113,736 119,103\nProvision for income taxes 29,749 16,741 19,300\nNet income $ 93,736 $ 96,995 $ 99,803\nEarnings per share:\nBasic $ 6.11 $ 6.16 $ 6.15\nDiluted $ 6.08 $ 6.13 $ 6.11",
+                    "rerank_score": 0.9968299269676208,
+                    "rerank_rank": 1
+                },
+                {
+                    "chunk_id": "2024_Apple_Annual_Report_p38_text_6",
+                    "rrf_score": 0.03149801587301587,
+                    "dense_rank": 3,
+                    "bm25_rank": 4,
+                    "company": "Apple",
+                    "document": "2024_Apple_Annual_Report.pdf",
+                    "page": 38,
+                    "content": "t. For third-party applications sold through the App Store, the Company does not obtain control of the product before transferring it to the customer.\nTherefore, the Company accounts for all third-party application–related sales on a net basis by recognizing in Services net sales only the commission it retains.\nNet sales disaggregated by significant products and services for 2024, 2023 and 2022 were as follows (in millions):\n2024 2023 2022\niPhone $ 201,183 $ 200,583 $ 205,489\nMac 29,984 29,357 40,177\niPad 26,694 28,300 29,292\nWearables, Home and Accessories 37,005 39,845 41,241\nServices (1) 96,169 85,200 78,129\nTotal net sales $ 391,035 $ 383,285 $ 394,328\n(1) Services net sales include amortization of the deferred value of services bundled in the sales price of certain products.\nTotal net sales include $7.7 billion of revenue recognized in 2024 that was included in deferred revenue as of September 30, 2023, $8.2 billion of revenue",
+                    "rerank_score": 0.9950395226478577,
+                    "rerank_rank": 2
+                },
+                {
+                    "chunk_id": "2024_Apple_Annual_Report_p50_text_2",
+                    "rrf_score": 0.030309988518943745,
+                    "dense_rank": 7,
+                    "bm25_rank": 5,
+                    "company": "Apple",
+                    "document": "2024_Apple_Annual_Report.pdf",
+                    "page": 50,
+                    "content": "ment expense (31,370) (29,915) (26,251)\nOther corporate expenses, net (1) (7,458) (6,672) (7,207)\nTotal operating income $ 123,216 $ 114,301 $ 119,437\n(1) Includes general and administrative compensation costs, various nonrecurring charges, and other separately managed costs.\nThe following tables show net sales for 2024, 2023 and 2022 and long-lived assets as of September 28, 2024 and September 30, 2023 for countries that\nindividually accounted for 10% or more of the respective totals, as well as aggregate amounts for the remaining countries (in millions):\n2024 2023 2022\nNet sales:\nU.S. $ 142,196 $ 138,573 $ 147,859\nChina (1) 66,952 72,559 74,200\nOther countries 181,887 172,153 172,269\nTotal net sales $ 391,035 $ 383,285 $ 394,328\n2024 2023\nLong-lived assets:\nU.S. $ 35,664 $ 33,276\nChina (1) 4,797 5,778\nOther countries 5,219 4,661\nTotal long-lived assets $ 45,680 $ 43,715\n(1) China includes Hong Kong and Taiwan.\nApple Inc. | 2024 Form 10-K | 47",
+                    "rerank_score": 0.9921900629997253,
+                    "rerank_rank": 3
+                },
+                {
+                    "chunk_id": "2024_Apple_Annual_Report_p26_text_1",
+                    "rrf_score": 0.015625,
+                    "dense_rank": 4,
+                    "bm25_rank": null,
+                    "company": "Apple",
+                    "document": "2024_Apple_Annual_Report.pdf",
+                    "page": 26,
+                    "content": "Products and Services Performance\nThe following table shows net sales by category for 2024, 2023 and 2022 (dollars in millions):\n2024 Change 2023 Change 2022\niPhone $ 201,183 — % $ 200,583 (2)% $ 205,489\nMac 29,984 2 % 29,357 (27)% 40,177\niPad 26,694 (6)% 28,300 (3)% 29,292\nWearables, Home and Accessories 37,005 (7)% 39,845 (3)% 41,241\nServices (1) 96,169 13 % 85,200 9 % 78,129\nTotal net sales $ 391,035 2 % $ 383,285 (3)% $ 394,328\n(1) Services net sales include amortization of the deferred value of services bundled in the sales price of certain products.\niPhone\niPhone net sales were relatively flat during 2024 compared to 2023.\nMac\nMac net sales increased during 2024 compared to 2023 due primarily to higher net sales of laptops.\niPad\niPad net sales decreased during 2024 compared to 2023 due primarily to lower net sales of iPad Pro and the entry-level iPad models, partially offset by higher\nnet sales of iPad Air.\nWearables, Home and Accessories",
+                    "rerank_score": 0.9905084371566772,
+                    "rerank_rank": 4
+                },
+                {
+                    "chunk_id": "2024_Apple_Annual_Report_p38_text_7",
+                    "rrf_score": 0.03225806451612903,
+                    "dense_rank": 2,
+                    "bm25_rank": 2,
+                    "company": "Apple",
+                    "document": "2024_Apple_Annual_Report.pdf",
+                    "page": 38,
+                    "content": "l net sales include $7.7 billion of revenue recognized in 2024 that was included in deferred revenue as of September 30, 2023, $8.2 billion of revenue\nrecognized in 2023 that was included in deferred revenue as of September 24, 2022, and $7.5 billion of revenue recognized in 2022 that was included in\ndeferred revenue as of September 25, 2021.\nApple Inc. | 2024 Form 10-K | 35",
+                    "rerank_score": 0.9898601174354553,
+                    "rerank_rank": 5
+                }
+            ]
+        },
+        {
+            "query_id": "Q002",
+            "question": "What was Walmart's total revenue in fiscal 2024?",
+            "candidate_count": 20,
+            "final_top_k": 5,
+            "reranking_time_seconds": 0.5521,
+            "reranked_results": [
+                {
+                    "chunk_id": "2024_Walmart_Annual_Report_p6_text_3",
+                    "rrf_score": 0.028258706467661692,
+                    "dense_rank": 15,
+                    "bm25_rank": 7,
+                    "company": "Walmart",
+                    "document": "2024_Walmart_Annual_Report.pdf",
+                    "page": 6,
+                    "content": "e three reportable segments: Walmart U.S., Walmart International and Sam's Club. Our fiscal year ends on January 31 for our United States (\"U.S.\") and\nCanadian operations. We consolidate all other operations generally using a one-month lag and on a calendar year basis. Our discussion is as of, and for the fiscal years ended,\nJanuary 31, 2024 (\"fiscal 2024\"), January 31, 2023 (\"fiscal 2023\") and January 31, 2022 (\"fiscal 2022\"). During fiscal 2024, we generated total revenues of $648.1 billion,\nwhich was comprised primarily of net sales of $642.6 billion.\nWe maintain our principal offices in Bentonville, Arkansas. Our common stock trades on the New York Stock Exchange under the symbol \"WMT.\"\nThe Development of Our Company\nThe businesses conducted by our founders began in 1945 when Sam M. Walton opened a franchise Ben Franklin variety store in Newport, Arkansas. In 1946, his brother, James",
+                    "rerank_score": 0.9976329803466797,
+                    "rerank_rank": 1
+                },
+                {
+                    "chunk_id": "2024_Walmart_Annual_Report_p80_text_1",
+                    "rrf_score": 0.0288981288981289,
+                    "dense_rank": 5,
+                    "bm25_rank": 14,
+                    "company": "Walmart",
+                    "document": "2024_Walmart_Annual_Report.pdf",
+                    "page": 80,
+                    "content": "Disaggregated Revenues\nIn the following tables, segment net sales are disaggregated by either merchandise category or market. In addition, net sales related to eCommerce, which include omni-channel\nsales where a customer initiates an order digitally and the order is fulfilled through a store or club, are provided for each segment.\n(Amounts in millions) Fiscal Years Ended January 31,\nWalmart U.S. net sales by merchandise category 2024 2023 2022\nGrocery $ 264,210 $ 247,299 $ 218,944\nGeneral merchandise 113,985 118,597 125,876\nHealth and wellness 54,898 46,591 42,839\nOther categories 8,724 8,066 5,588\nTotal $ 441,817 $ 420,553 $ 393,247\nOf Walmart U.S.'s total net sales, approximately $65.4 billion, $53.4 billion and $47.8 billion related to eCommerce for fiscal 2024, 2023 and 2022, respectively.\n(Amounts in millions) Fiscal Years Ended January 31,\nWalmart International net sales by market 2024 2023 2022\nMexico and Central America $ 49,726 $ 40,496 $ 35,964\nCanada 22,639 22,300 21,773",
+                    "rerank_score": 0.9971169233322144,
+                    "rerank_rank": 2
+                },
+                {
+                    "chunk_id": "2024_Walmart_Annual_Report_p54_text_1",
+                    "rrf_score": 0.016129032258064516,
+                    "dense_rank": 2,
+                    "bm25_rank": null,
+                    "company": "Walmart",
+                    "document": "2024_Walmart_Annual_Report.pdf",
+                    "page": 54,
+                    "content": "Walmart Inc.\nConsolidated Statements of Income\nFiscal Years Ended January 31,\n(Amounts in millions, except per share data) 2024 2023 2022\nRevenues:\nNet sales $ 642,637 $ 605,881 $ 567,762\nMembership and other income 5,488 5,408 4,992\nTotal revenues 648,125 611,289 572,754\nCosts and expenses:\nCost of sales 490,142 463,721 429,000\nOperating, selling, general and administrative expenses 130,971 127,140 117,812\nOperating income 27,012 20,428 25,942\nInterest:\nDebt 2,259 1,787 1,674\nFinance lease 424 341 320\nInterest income (546) (254) (158)\nInterest, net 2,137 1,874 1,836\nLoss on extinguishment of debt — — 2,410\nOther (gains) and losses 3,027 1,538 3,000\nIncome before income taxes 21,848 17,016 18,696\nProvision for income taxes 5,578 5,724 4,756\nConsolidated net income 16,270 11,292 13,940\nConsolidated net (income) loss attributable to noncontrolling interest (759) 388 (267)\nConsolidated net income attributable to Walmart $ 15,511 $ 11,680 $ 13,673\nNet income per common share:",
+                    "rerank_score": 0.9959970712661743,
+                    "rerank_rank": 3
+                },
+                {
+                    "chunk_id": "2024_Walmart_Annual_Report_p7_text_2",
+                    "rrf_score": 0.02694394213381555,
+                    "dense_rank": 10,
+                    "bm25_rank": 19,
+                    "company": "Walmart",
+                    "document": "2024_Walmart_Annual_Report.pdf",
+                    "page": 7,
+                    "content": "Company's net sales in recent years other than minor changes to the contribution rate for the Walmart International segment due to the exit of certain\nmarkets and fluctuations in currency exchange rates. Additional information on our operating segments and geographic information is contained in Note 13 to our Consolidated\nFinancial Statements.\nWalmart U.S. Segment\nWalmart U.S. is our largest segment and operates in the U.S., including in all 50 states, Washington D.C. and Puerto Rico. Walmart U.S. is a mass merchandiser of consumer\nproducts, operating under the \"Walmart\" and \"Walmart Neighborhood Market\" brands, including walmart.com. Walmart U.S. had net sales of $441.8 billion for fiscal 2024,\nrepresenting 69% of our fiscal 2024 consolidated net sales, and had net sales of $420.6 billion and $393.2 billion for fiscal 2023 and 2022, respectively. Of our three segments,",
+                    "rerank_score": 0.9958698153495789,
+                    "rerank_rank": 4
+                },
+                {
+                    "chunk_id": "2024_Walmart_Annual_Report_p80_text_2",
+                    "rrf_score": 0.01639344262295082,
+                    "dense_rank": 1,
+                    "bm25_rank": null,
+                    "company": "Walmart",
+                    "document": "2024_Walmart_Annual_Report.pdf",
+                    "page": 80,
+                    "content": "January 31,\nWalmart International net sales by market 2024 2023 2022\nMexico and Central America $ 49,726 $ 40,496 $ 35,964\nCanada 22,639 22,300 21,773\nChina 17,011 14,711 13,852\nUnited Kingdom — — 3,811\nOther 25,265 23,476 25,559\nTotal $ 114,641 $ 100,983 $ 100,959\nOf Walmart International's total net sales, approximately $24.8 billion, $20.3 billion and $18.5 billion related to eCommerce for fiscal 2024, 2023 and 2022, respectively.\n(Amounts in millions) Fiscal Years Ended January 31,\nSam's Club net sales by merchandise category 2024 2023 2022\nGrocery and consumables $ 56,449 $ 53,027 $ 46,822\nFuel, tobacco and other categories 12,854 14,636 10,751\nHome and apparel 9,263 9,579 9,037\nHealth and wellness 5,005 4,248 3,956\nTechnology, office and entertainment 2,608 2,855 2,990\nTotal $ 86,179 $ 84,345 $ 73,556\nOf Sam's Club's total net sales, approximately $9.9 billion, $8.4 billion and $6.9 billion related to eCommerce for fiscal 2024, 2023 and 2022, respectively.",
+                    "rerank_score": 0.993016242980957,
+                    "rerank_rank": 5
+                }
+            ]
+        },
+        {
+            "query_id": "Q003",
+            "question": "What were NVIDIA's total assets as of January 28, 2024?",
+            "candidate_count": 20,
+            "final_top_k": 5,
+            "reranking_time_seconds": 0.5911,
+            "reranked_results": [
+                {
+                    "chunk_id": "2024-Nvidia_Annual_Report_p139_text_1",
+                    "rrf_score": 0.01639344262295082,
+                    "dense_rank": 1,
+                    "bm25_rank": null,
+                    "company": "NVIDIA",
+                    "document": "2024-Nvidia_Annual_Report.pdf",
+                    "page": 139,
+                    "content": "NVIDIA Corporation and Subsidiaries\nConsolidated Balance Sheets\n(In millions, except par value)\nJan 28, 2024 Jan 29, 2023\nAssets\nCurrent assets:\nCash and cash equivalents $ 7,280 $ 3,389\nMarketable securities 18,704 9,907\nAccounts receivable, net 9,999 3,827\nInventories 5,282 5,159\nPrepaid expenses and other current assets 3,080 791\nTotal current assets 44,345 23,073\nProperty and equipment, net 3,914 3,807\nOperating lease assets 1,346 1,038\nGoodwill 4,430 4,372\nIntangible assets, net 1,112 1,676\nDeferred income tax assets 6,081 3,396\nOther assets 4,500 3,820\nTotal assets $ 65,728 $ 41,182\nLiabilities and Shareholders' Equity\nCurrent liabilities:\nAccounts payable $ 2,699 $ 1,193\nAccrued and other current liabilities 6,682 4,120\nShort-term debt 1,250 1,250\nTotal current liabilities 10,631 6,563\nLong-term debt 8,459 9,703\nLong-term operating lease liabilities 1,119 902\nOther long-term liabilities 2,541 1,913\nTotal liabilities 22,750 19,081\nCommitments and contingencies - see Note 13",
+                    "rerank_score": 0.9955578446388245,
+                    "rerank_rank": 1
+                },
+                {
+                    "chunk_id": "2024-Nvidia_Annual_Report_p151_text_1",
+                    "rrf_score": 0.015384615384615385,
+                    "dense_rank": 5,
+                    "bm25_rank": null,
+                    "company": "NVIDIA",
+                    "document": "2024-Nvidia_Annual_Report.pdf",
+                    "page": 151,
+                    "content": "NVIDIA Corporation and Subsidiaries\nNotes to the Consolidated Financial Statements\n(Continued)\nNote 7 - Amortizable Intangible Assets\nThe components of our amortizable intangible assets are as follows:\nJan 28, 2024 Jan 29, 2023\nGross Net Gross Net\nCarrying Accumulated Carrying Carrying Accumulated Carrying\nAmount Amortization Amount Amount Amortization Amount\n(In millions)\nAcquisition-related\nintangible assets (1) $ 2,642 $ (1,720) $ 922 $ 3,093 $ (1,614) $ 1,479\nPatents and licensed\ntechnology 449 (259) 190 446 (249) 197\nTotal intangible assets $ 3,091 $ (1,979) $ 1,112 $ 3,539 $ (1,863) $ 1,676\n(1) During the first quarter of fiscal year 2023, we commenced amortization of a $630 million in-process research and development\nintangible asset related to our acquisition of Mellanox.\nAmortization expense associated with intangible assets for fiscal years 2024, 2023, and 2022 was $614 million, $699\nmillion, and $563 million, respectively.",
+                    "rerank_score": 0.9035176038742065,
+                    "rerank_rank": 2
+                },
+                {
+                    "chunk_id": "2024-Nvidia_Annual_Report_p137_text_1",
+                    "rrf_score": 0.016129032258064516,
+                    "dense_rank": 2,
+                    "bm25_rank": null,
+                    "company": "NVIDIA",
+                    "document": "2024-Nvidia_Annual_Report.pdf",
+                    "page": 137,
+                    "content": "NVIDIA Corporation and Subsidiaries\nConsolidated Statements of Income\n(In millions, except per share data)\nYear Ended\nJan 28, 2024 Jan 29, 2023 Jan 30, 2022\nRevenue $ 60,922 $ 26,974 $ 26,914\nCost of revenue 16,621 11,618 9,439\nGross profit 44,301 15,356 17,475\nOperating expenses\nResearch and development 8,675 7,339 5,268\nSales, general and administrative 2,654 2,440 2,166\nAcquisition termination cost — 1,353 —\nTotal operating expenses 11,329 11,132 7,434\nOperating income 32,972 4,224 10,041\nInterest income 866 267 29\nInterest expense (257) (262) (236)\nOther, net 237 (48) 107\nOther income (expense), net 846 (43) (100)\nIncome before income tax 33,818 4,181 9,941\nIncome tax expense (benefit) 4,058 (187) 189\nNet income $ 29,760 $ 4,368 $ 9,752\nNet income per share:\nBasic $ 12.05 $ 1.76 $ 3.91\nDiluted $ 11.93 $ 1.74 $ 3.85\nWeighted average shares used in per share computation:\nBasic 2,469 2,487 2,496\nDiluted 2,494 2,507 2,535",
+                    "rerank_score": 0.871192216873169,
+                    "rerank_rank": 3
+                },
+                {
+                    "chunk_id": "2024-Nvidia_Annual_Report_p160_text_1",
+                    "rrf_score": 0.030536130536130537,
+                    "dense_rank": 6,
+                    "bm25_rank": 5,
+                    "company": "NVIDIA",
+                    "document": "2024-Nvidia_Annual_Report.pdf",
+                    "page": 160,
+                    "content": "NVIDIA Corporation and Subsidiaries\nNotes to the Consolidated Financial Statements\n(Continued)\nTotal future purchase commitments as of January 28, 2024 are as follows:\nCommitments\n(In millions)\nFiscal Year:\n2025 $ 17,316\n2026 1,143\n2027 1,060\n2028 770\n2029 and thereafter 418\nTotal $ 20,707\nAccrual for Product Warranty Liabilities\nThe estimated amount of product warranty liabilities was $306 million and $82 million as of January 28, 2024 and\nJanuary 29, 2023, respectively. The estimated product returns and estimated product warranty activity consisted of the\nfollowing:\nYear Ended\nJan 28, 2024 Jan 29, 2023 Jan 30, 2022\n(In millions)\nBalance at beginning of period $ 82 $ 46 $ 22\nAdditions 278 145 40\nUtilization (54) (109) (16)\nBalance at end of period $ 306 $ 82 $ 46\nIn fiscal years 2024 and 2023, the additions in product warranty liabilities primarily related to Compute & Networking\nsegment.",
+                    "rerank_score": 0.8345572352409363,
+                    "rerank_rank": 4
+                },
+                {
+                    "chunk_id": "2024-Nvidia_Annual_Report_p156_text_1",
+                    "rrf_score": 0.014925373134328358,
+                    "dense_rank": 7,
+                    "bm25_rank": null,
+                    "company": "NVIDIA",
+                    "document": "2024-Nvidia_Annual_Report.pdf",
+                    "page": 156,
+                    "content": "NVIDIA Corporation and Subsidiaries\nNotes to the Consolidated Financial Statements\n(Continued)\nEstimated\nJan 28, 2024 Jan 29, 2023 Useful Life\n(In millions) (In years)\nProperty and Equipment:\nLand $ 218 $ 218 (A)\nBuildings, leasehold improvements, and furniture 1,816 1,598 (B)\nEquipment, compute hardware, and software 5,200 4,303 3-7\nConstruction in process 189 382 (C)\nTotal property and equipment, gross 7,423 6,501\nAccumulated depreciation and amortization (3,509) (2,694)\nTotal property and equipment, net $ 3,914 $ 3,807\n(A) Land is a non-depreciable asset.\n(B) The estimated useful lives of our buildings are up to thirty years. Leasehold improvements and finance leases are amortized based on the lesser of\neither the asset’s estimated useful life or the expected remaining lease term.\n(C) Construction in process represents assets that are not available for their intended use as of the balance sheet date.",
+                    "rerank_score": 0.8238043785095215,
+                    "rerank_rank": 5
+                }
+            ]
+        },
+        {
+            "query_id": "Q004",
+            "question": "How much operating cash flow did Amazon generate in 2024?",
+            "candidate_count": 20,
+            "final_top_k": 5,
+            "reranking_time_seconds": 0.6314,
+            "reranked_results": [
+                {
+                    "chunk_id": "2024_Amazon_Annual_Report_p2_text_1",
+                    "rrf_score": 0.01639344262295082,
+                    "dense_rank": 1,
+                    "bm25_rank": null,
+                    "company": "Amazon",
+                    "document": "2024_Amazon_Annual_Report.pdf",
+                    "page": 2,
+                    "content": "DearShareholders:\n2024wasastrongyearforAmazon.\nOurtotalrevenuegrew11%year-over-year(“YoY”)from$575Bto$638B.Bysegment,NorthAmerica\nrevenueincreased10%YoYfrom$353Bto$387B,Internationalrevenuegrew9%YoYfrom$131Bto$143B,\nandAWSrevenueincreased19%YoY,from$91Bto$108B.Forperspective,just10yearsago,AWS\nrevenuewas$4.6B;andinthatsameyear,Amazon’stotalrevenuewas$89B.\nAmazon’soperatingincomein2024improved86%YoY,from$36.9B(anoperatingmarginof 6.4%)to\n$68.6B(anoperatingmarginof 10.8%).FreeCashFlow,adjustedforequipmentfinanceleasesimproved\nfrom$35.5Bin2023to$36.2B.\nApartfromthefinancialresults,wemadeourcustomers’livesmeaningfullybetterandeasier.InourStores\nbusiness,wesubstantiallyexpandedselection,continuedloweringprices(independentresearchfirm,\nProfitero,foundAmazonthelowest-pricedonlineU.S.Retailerfortheeighthyearinarow),andforthe\nsecond year in a row, we shipped at record speed to our Prime members. AWS launched a slew of new",
+                    "rerank_score": 0.9905748963356018,
+                    "rerank_rank": 1
+                },
+                {
+                    "chunk_id": "2024_Amazon_Annual_Report_p48_text_1",
+                    "rrf_score": 0.016129032258064516,
+                    "dense_rank": 2,
+                    "bm25_rank": null,
+                    "company": "Amazon",
+                    "document": "2024_Amazon_Annual_Report.pdf",
+                    "page": 48,
+                    "content": "AMAZON.COM, INC.\nCONSOLIDATED STATEMENTS OF CASH FLOWS\n(in millions)\nYear Ended December 31,\n2022 2023 2024\nCASH, CASH EQUIVALENTS, AND RESTRICTED CASH, BEGINNING OF\nPERIOD $ 36,477 $ 54,253 $ 73,890\nOPERATING ACTIVITIES:\nNet income (loss) (2,722) 30,425 59,248\nAdjustments to reconcile net income (loss) to net cash from operating activities:\nDepreciation and amortization of property and equipment and capitalized content\ncosts, operating lease assets, and other 41,921 48,663 52,795\nStock-based compensation 19,621 24,023 22,011\nNon-operating expense (income), net 16,966 (748) 2,012\nDeferred income taxes (8,148) (5,876) (4,648)\nChanges in operating assets and liabilities:\nInventories (2,592) 1,449 (1,884)\nAccounts receivable, net and other (8,622) (8,348) (3,249)\nOther assets (13,275) (12,265) (14,483)\nAccounts payable 2,945 5,473 2,972\nAccrued expenses and other (1,558) (2,428) (2,904)\nUnearned revenue 2,216 4,578 4,007",
+                    "rerank_score": 0.9882921576499939,
+                    "rerank_rank": 2
+                },
+                {
+                    "chunk_id": "2024_Amazon_Annual_Report_p49_text_1",
+                    "rrf_score": 0.015625,
+                    "dense_rank": 4,
+                    "bm25_rank": null,
+                    "company": "Amazon",
+                    "document": "2024_Amazon_Annual_Report.pdf",
+                    "page": 49,
+                    "content": "AMAZON.COM, INC.\nCONSOLIDATED STATEMENTS OF OPERATIONS\n(in millions, except per share data)\nYear Ended December 31,\n2022 2023 2024\nNet product sales $ 242,901 $ 255,887 $ 272,311\nNet service sales 271,082 318,898 365,648\nTotal net sales 513,983 574,785 637,959\nOperating expenses:\nCost of sales 288,831 304,739 326,288\nFulfillment 84,299 90,619 98,505\nTechnology and infrastructure 73,213 85,622 88,544\nSales and marketing 42,238 44,370 43,907\nGeneral and administrative 11,891 11,816 11,359\nOther operating expense (income), net 1,263 767 763\nTotal operating expenses 501,735 537,933 569,366\nOperating income 12,248 36,852 68,593\nInterest income 989 2,949 4,677\nInterest expense (2,367) (3,182) (2,406)\nOther income (expense), net (16,806) 938 (2,250)\nTotal non-operating income (expense) (18,184) 705 21\nIncome (loss) before income taxes (5,936) 37,557 68,614\nBenefit (provision) for income taxes 3,217 (7,120) (9,265)\nEquity-method investment activity, net of tax (3) (12) (101)",
+                    "rerank_score": 0.9643595814704895,
+                    "rerank_rank": 3
+                },
+                {
+                    "chunk_id": "2024_Walmart_Annual_Report_p40_text_3",
+                    "rrf_score": 0.030090497737556562,
+                    "dense_rank": 5,
+                    "bm25_rank": 8,
+                    "company": "Walmart",
+                    "document": "2024_Walmart_Annual_Report.pdf",
+                    "page": 40,
+                    "content": "ow as net cash provided by operating activities in a period minus payments for property and equipment made in that period. We had net cash provided by\noperating activities of $35.7 billion, $28.8 billion and $24.2 billion for fiscal 2024, 2023 and 2022, respectively. We generated free cash flow of $15.1 billion, $12.0 billion and\n$11.1 billion for fiscal 2024, 2023 and 2022, respectively. The increase in net cash provided by operating activities in fiscal 2024 is primarily due to higher cash provided by\noperating income, as well as timing of certain payments and strategic inventory management as part of working capital initiatives, partially offset by payment of the remaining\naccrued opioid legal charges. Free cash flow for fiscal 2024 increased when compared to fiscal 2023 due to the increase in operating cash flows described above, partially offset",
+                    "rerank_score": 0.9377590417861938,
+                    "rerank_rank": 4
+                },
+                {
+                    "chunk_id": "2024_Amazon_Annual_Report_p51_text_1",
+                    "rrf_score": 0.014705882352941176,
+                    "dense_rank": 8,
+                    "bm25_rank": null,
+                    "company": "Amazon",
+                    "document": "2024_Amazon_Annual_Report.pdf",
+                    "page": 51,
+                    "content": "AMAZON.COM, INC.\nCONSOLIDATED BALANCE SHEETS\n(in millions, except per share data)\nDecember 31,\n2023 2024\nASSETS\nCurrent assets:\nCash and cash equivalents $ 73,387 $ 78,779\nMarketable securities 13,393 22,423\nInventories 33,318 34,214\nAccounts receivable, net and other 52,253 55,451\nTotal current assets 172,351 190,867\nProperty and equipment, net 204,177 252,665\nOperating leases 72,513 76,141\nGoodwill 22,789 23,074\nOther assets 56,024 82,147\nTotal assets $ 527,854 $ 624,894\nLIABILITIES AND STOCKHOLDERS’ EQUITY\nCurrent liabilities:\nAccounts payable $ 84,981 $ 94,363\nAccrued expenses and other 64,709 66,965\nUnearned revenue 15,227 18,103\nTotal current liabilities 164,917 179,431\nLong-term lease liabilities 77,297 78,277\nLong-term debt 58,314 52,623\nOther long-term liabilities 25,451 28,593\nCommitments and contingencies (Note 7)\nStockholders’ equity:\nPreferred stock ($0.01 par value; 500 shares authorized; no shares issued or outstanding) — —",
+                    "rerank_score": 0.8434879779815674,
+                    "rerank_rank": 5
+                }
+            ]
+        },
+        {
+            "query_id": "Q005",
+            "question": "What was Alphabet's operating cash flow in 2024?",
+            "candidate_count": 20,
+            "final_top_k": 5,
+            "reranking_time_seconds": 0.581,
+            "reranked_results": [
+                {
+                    "chunk_id": "2024_Alphabet_Annual_Report_p61_text_1",
+                    "rrf_score": 0.015873015873015872,
+                    "dense_rank": 3,
+                    "bm25_rank": null,
+                    "company": "Alphabet",
+                    "document": "2024_Alphabet_Annual_Report.pdf",
+                    "page": 61,
+                    "content": "Part I Part II Part III Part IV\nAlphabet Inc.\nConsolidated Statements of Cash Flows\nYear Ended December 31,\n(in millions) 2022 2023 2024\nOperating activities\nNet income $ 59,972 $ 73,795 $ 100,118\nAdjustments:\nDepreciation of property and equipment 13,475 11,946 15,311\nStock-based compensation expense 19,362 22,460 22,785\nDeferred income taxes (8,081) (7,763) (5,257)\nLoss (gain) on debt and equity securities, net 5,519 823 (2,671)\nOther 3,483 4,330 3,419\nChanges in assets and liabilities, net of effects of acquisitions:\nAccounts receivable, net (2,317) (7,833) (5,891)\nIncome taxes, net 584 523 (2,418)\nOther assets (5,046) (2,143) (1,397)\nAccounts payable 707 664 359\nAccrued expenses and other liabilities 3,915 3,937 (1,161)\nAccrued revenue share (445) 482 1,059\nDeferred revenue 367 525 1,043\nNet cash provided by operating activities 91,495 101,746 125,299\nInvesting activities\nPurchases of property and equipment (31,485) (32,251) (52,535)",
+                    "rerank_score": 0.9976711869239807,
+                    "rerank_rank": 1
+                },
+                {
+                    "chunk_id": "2024_Alphabet_Annual_Report_p79_text_2",
+                    "rrf_score": 0.01639344262295082,
+                    "dense_rank": null,
+                    "bm25_rank": 1,
+                    "company": "Alphabet",
+                    "document": "2024_Alphabet_Annual_Report.pdf",
+                    "page": 79,
+                    "content": "ntal cash flow information related to leases was as follows (in millions):\nYear Ended December 31,\n2022 2023 2024\nCash payments for lease liabilities:\nOperating cash flows used for operating leases $ 2,722 $ 3,173 $ 3,425\nOperating cash flows used for finance leases $ 34 $ 35 $ 31\nFinancing cash flows used for finance leases(1) $ 586 $ 705 $ 405\nAssets obtained in exchange for lease liabilities:\nOperating leases $ 4,383 $ 2,877 $ 2,510\nFinance leases $ 577 $ 564 $ 313\n(1) Financing cash flows used for financing leases are included within financing activities of the Consolidated Statements of Cash Flows as\nrepayments of debt.\nFuture lease payments as of December 31, 2024 were as follows (in millions):\nOperating Finance\nLeases Leases\n2025 $ 3,162 $ 257\n2026 2,824 208\n2027 2,311 208\n2028 1,838 197\n2029 1,448 166\nThereafter 5,455 852\nTotal future lease payments 17,038 1,888\nLess imputed interest (2,460) (211)\nTotal lease liability balance $ 14,578 $ 1,677\nAlphabet 2024 Annual Report 71",
+                    "rerank_score": 0.9968093037605286,
+                    "rerank_rank": 2
+                },
+                {
+                    "chunk_id": "2024_Alphabet_Annual_Report_p58_text_1",
+                    "rrf_score": 0.016129032258064516,
+                    "dense_rank": 2,
+                    "bm25_rank": null,
+                    "company": "Alphabet",
+                    "document": "2024_Alphabet_Annual_Report.pdf",
+                    "page": 58,
+                    "content": "Part I Part II Part III Part IV\nAlphabet Inc.\nConsolidated Statements of Income\nYear Ended December 31,\n(in millions, except per share amounts) 2022 2023 2024\nRevenues $ 282,836 $ 307,394 $ 350,018\nCosts and expenses:\nCost of revenues 126,203 133,332 146,306\nResearch and development 39,500 45,427 49,326\nSales and marketing 26,567 27,917 27,808\nGeneral and administrative 15,724 16,425 14,188\nTotal costs and expenses 207,994 223,101 237,628\nIncome from operations 74,842 84,293 112,390\nOther income (expense), net (3,514) 1,424 7,425\nIncome before income taxes 71,328 85,717 119,815\nProvision for income taxes 11,356 11,922 19,697\nNet income $ 59,972 $ 73,795 $ 100,118\nBasic net income per share (Note 12) $ 4.59 $ 5.84 $ 8.13\nDiluted net income per share (Note 12) $ 4.56 $ 5.80 $ 8.04\nSee accompanying notes.\n50 Alphabet 2024 Annual Report",
+                    "rerank_score": 0.9919478297233582,
+                    "rerank_rank": 3
+                },
+                {
+                    "chunk_id": "2024_Alphabet_Annual_Report_p57_text_1",
+                    "rrf_score": 0.015384615384615385,
+                    "dense_rank": 5,
+                    "bm25_rank": null,
+                    "company": "Alphabet",
+                    "document": "2024_Alphabet_Annual_Report.pdf",
+                    "page": 57,
+                    "content": "Part I Part II Part III Part IV\nAlphabet Inc.\nConsolidated Balance Sheets\nAs of December 31,\n(in millions, except par value per share amounts) 2023 2024\nAssets\nCurrent assets:\nCash and cash equivalents $ 24,048 $ 23,466\nMarketable securities 86,868 72,191\nTotal cash, cash equivalents, and marketable securities 110,916 95,657\nAccounts receivable, net 47,964 52,340\nOther current assets 12,650 15,714\nTotal current assets 171,530 163,711\nNon-marketable securities 31,008 37,982\nDeferred income taxes 12,169 17,180\nProperty and equipment, net 134,345 171,036\nOperating lease assets 14,091 13,588\nGoodwill 29,198 31,885\nOther non-current assets 10,051 14,874\nTotal assets $ 402,392 $ 450,256\nLiabilities and Stockholders’ Equity\nCurrent liabilities:\nAccounts payable $ 7,493 $ 7,987\nAccrued compensation and benefits 15,140 15,069\nAccrued expenses and other current liabilities 46,168 51,228\nAccrued revenue share 8,876 9,802\nDeferred revenue 4,137 5,036\nTotal current liabilities 81,814 89,122",
+                    "rerank_score": 0.9739773869514465,
+                    "rerank_rank": 4
+                },
+                {
+                    "chunk_id": "2024_Alphabet_Annual_Report_p70_text_4",
+                    "rrf_score": 0.014925373134328358,
+                    "dense_rank": 7,
+                    "bm25_rank": null,
+                    "company": "Alphabet",
+                    "document": "2024_Alphabet_Annual_Report.pdf",
+                    "page": 70,
+                    "content": "bscriptions, platforms, and\ndevices. Total deferred revenue as of December 31, 2023 was $5.0 billion, of which $3.9 billion was recognized as revenues\nfor the year ended December 31, 2024. Total deferred revenue as of December 31, 2024 was $6.0 billion.\n62 Alphabet 2024 Annual Report",
+                    "rerank_score": 0.969157874584198,
+                    "rerank_rank": 5
+                }
+            ]
+        },
+        {
+            "query_id": "Q006",
+            "question": "How much did Alphabet spend on capital expenditures in 2024?",
+            "candidate_count": 20,
+            "final_top_k": 5,
+            "reranking_time_seconds": 0.5732,
+            "reranked_results": [
+                {
+                    "chunk_id": "2024_Alphabet_Annual_Report_p52_text_6",
+                    "rrf_score": 0.016129032258064516,
+                    "dense_rank": 2,
+                    "bm25_rank": null,
+                    "company": "Alphabet",
+                    "document": "2024_Alphabet_Annual_Report.pdf",
+                    "page": 52,
+                    "content": "$1.7 billion and $2.0 billion as of\nDecember 31, 2023 and 2024, respectively, generally do not fluctuate based on market price changes. However, these\ninvestments could be impaired if the carrying value exceeds the fair value and is not expected to recover.\nFor additional information about our equity investments, see Note 1 and Note 3 of the Notes to Consolidated Financial\nStatements included in Item 8 of this Annual Report on Form 10-K.\n44 Alphabet 2024 Annual Report",
+                    "rerank_score": 0.80083829164505,
+                    "rerank_rank": 1
+                },
+                {
+                    "chunk_id": "2024_Alphabet_Annual_Report_p47_text_5",
+                    "rrf_score": 0.015151515151515152,
+                    "dense_rank": 6,
+                    "bm25_rank": null,
+                    "company": "Alphabet",
+                    "document": "2024_Alphabet_Annual_Report.pdf",
+                    "page": 47,
+                    "content": "ble lease terms of one to 25 years.\nFor the years ended December 31, 2023 and 2024, our operating lease expenses (including variable lease costs) were\n$4.5 billion and $4.7 billion, respectively. Finance lease costs were $504 million and $444 million for the years ended\nDecember 31, 2023 and 2024, respectively. For additional information, see Note 4 of the Notes to Consolidated Financial\nStatements included in Item 8 of this Annual Report on Form 10-K.\nFinancing\nWe have a short-term debt financing program of up to $10.0 billion through the issuance of commercial paper. Net\nproceeds from this program are used for general corporate purposes. As of December 31, 2024, we had $2.3 billion of\nshort-term commercial paper outstanding.\nAs of December 31, 2024, we had senior unsecured notes outstanding with a total carrying value of $11.9 billion with\nshort-term and long-term future interest payments of $197 million and $3.4 billion, respectively.\nAlphabet 2024 Annual Report 39",
+                    "rerank_score": 0.7493825554847717,
+                    "rerank_rank": 2
+                },
+                {
+                    "chunk_id": "2024_Alphabet_Annual_Report_p58_text_1",
+                    "rrf_score": 0.015873015873015872,
+                    "dense_rank": 3,
+                    "bm25_rank": null,
+                    "company": "Alphabet",
+                    "document": "2024_Alphabet_Annual_Report.pdf",
+                    "page": 58,
+                    "content": "Part I Part II Part III Part IV\nAlphabet Inc.\nConsolidated Statements of Income\nYear Ended December 31,\n(in millions, except per share amounts) 2022 2023 2024\nRevenues $ 282,836 $ 307,394 $ 350,018\nCosts and expenses:\nCost of revenues 126,203 133,332 146,306\nResearch and development 39,500 45,427 49,326\nSales and marketing 26,567 27,917 27,808\nGeneral and administrative 15,724 16,425 14,188\nTotal costs and expenses 207,994 223,101 237,628\nIncome from operations 74,842 84,293 112,390\nOther income (expense), net (3,514) 1,424 7,425\nIncome before income taxes 71,328 85,717 119,815\nProvision for income taxes 11,356 11,922 19,697\nNet income $ 59,972 $ 73,795 $ 100,118\nBasic net income per share (Note 12) $ 4.59 $ 5.84 $ 8.13\nDiluted net income per share (Note 12) $ 4.56 $ 5.80 $ 8.04\nSee accompanying notes.\n50 Alphabet 2024 Annual Report",
+                    "rerank_score": 0.7335463166236877,
+                    "rerank_rank": 3
+                },
+                {
+                    "chunk_id": "2024_Alphabet_Annual_Report_p33_text_2",
+                    "rrf_score": 0.027984344422700584,
+                    "dense_rank": 13,
+                    "bm25_rank": 10,
+                    "company": "Alphabet",
+                    "document": "2024_Alphabet_Annual_Report.pdf",
+                    "page": 33,
+                    "content": "ternet Composite index. The\ngraph tracks the performance of a $100 investment in our Class C capital stock and in each index (with the reinvestment of\nall dividends) from December 31, 2019, to December 31, 2024. The returns shown are based on historical results and are not\nintended to suggest future performance.\nComparison of Cumulative 5-Year Total Return*\nALPHABET INC. CLASS C CAPITAL STOCK\nAmong Alphabet Inc., the S&P 500 Index, the\nNASDAQ Composite Index, and the RDG Internet Composite Index\n$300\n$250\n$200\n$150\n$100\n$50\n$0\n12/19 3/20 6/20 9/20 12/20 3/21 6/21 9/21 12/21 3/22 6/22 9/22 12/22 3/23 6/23 9/23 12/23 3/24 6/24 9/24 12/24\nAlphabet Inc. Class C S&P 500 NASDAQComposite RDGInternet Composite\n*$100 invested on December 31, 2019, in stock or in index, including reinvestment of dividends.\nCopyright© 2025 S&P, a division of The McGraw-Hill Companies Inc. All rights reserved.\nItem 6. [Reserved]\nAlphabet 2024 Annual Report 25",
+                    "rerank_score": 0.7266585826873779,
+                    "rerank_rank": 4
+                },
+                {
+                    "chunk_id": "2024_Alphabet_Annual_Report_p61_text_1",
+                    "rrf_score": 0.015625,
+                    "dense_rank": 4,
+                    "bm25_rank": null,
+                    "company": "Alphabet",
+                    "document": "2024_Alphabet_Annual_Report.pdf",
+                    "page": 61,
+                    "content": "Part I Part II Part III Part IV\nAlphabet Inc.\nConsolidated Statements of Cash Flows\nYear Ended December 31,\n(in millions) 2022 2023 2024\nOperating activities\nNet income $ 59,972 $ 73,795 $ 100,118\nAdjustments:\nDepreciation of property and equipment 13,475 11,946 15,311\nStock-based compensation expense 19,362 22,460 22,785\nDeferred income taxes (8,081) (7,763) (5,257)\nLoss (gain) on debt and equity securities, net 5,519 823 (2,671)\nOther 3,483 4,330 3,419\nChanges in assets and liabilities, net of effects of acquisitions:\nAccounts receivable, net (2,317) (7,833) (5,891)\nIncome taxes, net 584 523 (2,418)\nOther assets (5,046) (2,143) (1,397)\nAccounts payable 707 664 359\nAccrued expenses and other liabilities 3,915 3,937 (1,161)\nAccrued revenue share (445) 482 1,059\nDeferred revenue 367 525 1,043\nNet cash provided by operating activities 91,495 101,746 125,299\nInvesting activities\nPurchases of property and equipment (31,485) (32,251) (52,535)",
+                    "rerank_score": 0.6879738569259644,
+                    "rerank_rank": 5
+                }
+            ]
+        },
+        {
+            "query_id": "Q007",
+            "question": "What was Walmart's free cash flow in fiscal 2024?",
+            "candidate_count": 20,
+            "final_top_k": 5,
+            "reranking_time_seconds": 0.5434,
+            "reranked_results": [
+                {
+                    "chunk_id": "2024_Walmart_Annual_Report_p40_text_1",
+                    "rrf_score": 0.016129032258064516,
+                    "dense_rank": null,
+                    "bm25_rank": 2,
+                    "company": "Walmart",
+                    "document": "2024_Walmart_Annual_Report.pdf",
+                    "page": 40,
+                    "content": "Strategic Capital Allocation\nOur strategy includes allocating the majority of our capital to higher-return areas focused on automation such as eCommerce, supply chain and store and club investments. The\nfollowing table provides additional detail regarding our capital expenditures:\n(Amounts in millions) Fiscal Years Ended January 31,\nAllocation of Capital Expenditures 2024 2023\nSupply chain, customer-facing initiatives and technology $ 11,828 $ 9,209\nStore and club remodels 5,792 4,990\nNew stores and clubs, including expansions and relocations 75 33\nTotal U.S. $ 17,695 $ 14,232\nWalmart International 2,911 2,625\nTotal capital expenditures $ 20,606 $ 16,857\nFree Cash Flow\nFree cash flow is considered a non-GAAP financial measure. Management believes, however, that free cash flow, which measures our ability to generate additional cash from",
+                    "rerank_score": 0.9695860147476196,
+                    "rerank_rank": 1
+                },
+                {
+                    "chunk_id": "2024_Walmart_Annual_Report_p58_text_1",
+                    "rrf_score": 0.015873015873015872,
+                    "dense_rank": 3,
+                    "bm25_rank": null,
+                    "company": "Walmart",
+                    "document": "2024_Walmart_Annual_Report.pdf",
+                    "page": 58,
+                    "content": "Walmart Inc.\nConsolidated Statements of Cash Flows\nFiscal Years Ended January 31,\n(Amounts in millions) 2024 2023 2022\nCash flows from operating activities:\nConsolidated net income $ 16,270 $ 11,292 $ 13,940\nAdjustments to reconcile consolidated net income to net cash provided by operating activities:\nDepreciation and amortization 11,853 10,945 10,658\nNet unrealized and realized (gains) and losses 3,193 1,683 2,440\nLosses on disposal of business operations — — 433\nDeferred income taxes (175) 449 (755)\nLoss on extinguishment of debt — — 2,410\nOther operating activities 2,642 1,919 1,652\nChanges in certain assets and liabilities, net of effects of acquisitions and dispositions:\nReceivables, net (797) 240 (1,796)\nInventories 2,017 (528) (11,764)\nAccounts payable 2,515 (1,425) 5,520\nAccrued liabilities (1,324) 4,393 1,404\nAccrued income taxes (468) (127) 39\nNet cash provided by operating activities 35,726 28,841 24,181\nCash flows from investing activities:",
+                    "rerank_score": 0.9642611145973206,
+                    "rerank_rank": 2
+                },
+                {
+                    "chunk_id": "2024_Walmart_Annual_Report_p40_text_3",
+                    "rrf_score": 0.028283227848101264,
+                    "dense_rank": 19,
+                    "bm25_rank": 4,
+                    "company": "Walmart",
+                    "document": "2024_Walmart_Annual_Report.pdf",
+                    "page": 40,
+                    "content": "ow as net cash provided by operating activities in a period minus payments for property and equipment made in that period. We had net cash provided by\noperating activities of $35.7 billion, $28.8 billion and $24.2 billion for fiscal 2024, 2023 and 2022, respectively. We generated free cash flow of $15.1 billion, $12.0 billion and\n$11.1 billion for fiscal 2024, 2023 and 2022, respectively. The increase in net cash provided by operating activities in fiscal 2024 is primarily due to higher cash provided by\noperating income, as well as timing of certain payments and strategic inventory management as part of working capital initiatives, partially offset by payment of the remaining\naccrued opioid legal charges. Free cash flow for fiscal 2024 increased when compared to fiscal 2023 due to the increase in operating cash flows described above, partially offset",
+                    "rerank_score": 0.9329276084899902,
+                    "rerank_rank": 3
+                },
+                {
+                    "chunk_id": "2024_Walmart_Annual_Report_p42_text_2",
+                    "rrf_score": 0.014492753623188406,
+                    "dense_rank": 9,
+                    "bm25_rank": null,
+                    "company": "Walmart",
+                    "document": "2024_Walmart_Annual_Report.pdf",
+                    "page": 42,
+                    "content": "atutory rate. The reconciliation from the U.S. statutory rate to the effective income tax rates for fiscal 2024, 2023 and\n2022 is presented in Note 9.\nAs a result of the factors discussed above, we reported $16.3 billion and $11.3 billion of consolidated net income for fiscal 2024 and 2023, respectively, which represents an\nincrease of $5.0 billion and a decrease of $2.6 billion for fiscal 2024 and 2023, respectively, when compared to the previous fiscal year. Diluted net income per common share\nattributable to Walmart (\"EPS\") was $1.91, $1.42 and $1.62 for fiscal 2024, 2023 and 2022, respectively.\nWalmart U.S. Segment\nFiscal Years Ended January 31,\n(Amounts in millions, except unit counts) 2024 2023 2022\nNet sales $ 441,817 $ 420,553 $ 393,247\nPercentage change from comparable period 5.1 % 6.9 % 6.3 %\nCalendar comparable sales increase 5.5 % 7.0 % 6.4 %\nOperating income $ 22,154 $ 20,620 $ 21,587\nOperating income as a percentage of net sales 5.0 % 4.9 % 5.5 %",
+                    "rerank_score": 0.917872428894043,
+                    "rerank_rank": 4
+                },
+                {
+                    "chunk_id": "2024_Walmart_Annual_Report_p42_text_3",
+                    "rrf_score": 0.014705882352941176,
+                    "dense_rank": 8,
+                    "bm25_rank": null,
+                    "company": "Walmart",
+                    "document": "2024_Walmart_Annual_Report.pdf",
+                    "page": 42,
+                    "content": "omparable sales increase 5.5 % 7.0 % 6.4 %\nOperating income $ 22,154 $ 20,620 $ 21,587\nOperating income as a percentage of net sales 5.0 % 4.9 % 5.5 %\nUnit counts at period end 4,615 4,717 4,742\nRetail square feet at period end 699 702 703\nNet sales for the Walmart U.S. segment increased $21.3 billion or 5.1% and $27.3 billion or 6.9% for fiscal 2024 and 2023, respectively, when compared to the previous fiscal\nyear. The increases in net sales were primarily due to increases in comparable sales of 5.5% and 7.0% for fiscal 2024 and 2023, respectively. Comparable sales in fiscal 2024\nwere driven by growth in transactions combined with growth in average ticket, including strong sales in grocery and health and wellness. Comparable sales in fiscal 2023 were\ndriven by growth in average ticket, including strong food sales and higher inflation impacts in certain merchandise categories, as well as growth in transactions. Walmart U.S.",
+                    "rerank_score": 0.9076141119003296,
+                    "rerank_rank": 5
+                }
+            ]
+        },
+        {
+            "query_id": "Q008",
+            "question": "What type of annual report filing did Alphabet submit to the SEC for fiscal year 2024?",
+            "candidate_count": 20,
+            "final_top_k": 5,
+            "reranking_time_seconds": 0.524,
+            "reranked_results": [
+                {
+                    "chunk_id": "2024_Alphabet_Annual_Report_p6_text_3",
+                    "rrf_score": 0.030536130536130537,
+                    "dense_rank": 6,
+                    "bm25_rank": 5,
+                    "company": "Alphabet",
+                    "document": "2024_Alphabet_Annual_Report.pdf",
+                    "page": 6,
+                    "content": "herein by reference\nin Part III of this Annual Report on Form 10-K to the extent stated herein. Such proxy statement will be filed with the Securities\nand Exchange Commission within 120 days of the registrant’s fiscal year ended December 31, 2024.\nii Alphabet 2024 Annual Report",
+                    "rerank_score": 0.970928430557251,
+                    "rerank_rank": 1
+                },
+                {
+                    "chunk_id": "2024_Alphabet_Annual_Report_p103_text_4",
+                    "rrf_score": 0.015625,
+                    "dense_rank": 4,
+                    "bm25_rank": null,
+                    "company": "Alphabet",
+                    "document": "2024_Alphabet_Annual_Report.pdf",
+                    "page": 103,
+                    "content": "ed 2021 Stock Plan - Annual Report on Form 10-K February 2, 2022\nForm of Alphabet 2022 Non-CEO Performance Stock (File No. 001-37580)\nUnit Agreement\nu\n10.08.7 Alphabet Inc. Amended and Restated 2021 Stock Plan - Quarterly Report on Form 10-Q July 26, 2023\nForm of Alphabet 2023 Non-CEO Performance Stock (File No. 001-37580)\nUnit Agreement\nu\n10.08.8 Alphabet Inc. Amended and Restated 2021 Stock Plan – Quarterly Report on Form 10-Q April 26, 2024\nForm of Alphabet Non-CEO Performance Stock Unit (File No. 001-37580)\nAgreement\nu\n10.09 Alphabet Inc. Company Bonus Plan, as amended Annual Report on Form 10-K February 2, 2023\n(File No. 001-37350)\n19.01 * Alphabet Inc. Policy Against Insider Trading\n21.01 * Subsidiaries of the Registrant\n23.01 * Consent of Independent Registered Public\nAccounting Firm\nAlphabet 2024 Annual Report 95",
+                    "rerank_score": 0.9502757787704468,
+                    "rerank_rank": 2
+                },
+                {
+                    "chunk_id": "2024_Alphabet_Annual_Report_p39_text_4",
+                    "rrf_score": 0.014492753623188406,
+                    "dense_rank": null,
+                    "bm25_rank": 9,
+                    "company": "Alphabet",
+                    "document": "2024_Alphabet_Annual_Report.pdf",
+                    "page": 39,
+                    "content": "e overall increase in employee compensation expenses was partially offset by a reduction in employee severance and\nrelated charges.\nOther Information:\n• Dividend payments to stockholders of Class A, Class B, and Class C shares, which were first paid in June 2024, were\n$3.5 billion, $519 million, and $3.3 billion, respectively, totaling $7.4 billion for the year ended December 31, 2024. For\nadditional information, see Note 11 of the Notes to Consolidated Financial Statements included in Item 8 of this Annual\nReport on Form 10-K.\n• Repurchases of Class A and Class C shares were $11.9 billion and $50.2 billion, respectively, totaling $62.0 billion for the\nyear ended December 31, 2024. For additional information, see Note 11 of the Notes to Consolidated Financial Statements\nincluded in Item 8 of this Annual Report on Form 10-K.\nAlphabet 2024 Annual Report 31",
+                    "rerank_score": 0.9271335601806641,
+                    "rerank_rank": 3
+                },
+                {
+                    "chunk_id": "2024_Alphabet_Annual_Report_p54_text_1",
+                    "rrf_score": 0.016129032258064516,
+                    "dense_rank": 2,
+                    "bm25_rank": null,
+                    "company": "Alphabet",
+                    "document": "2024_Alphabet_Annual_Report.pdf",
+                    "page": 54,
+                    "content": "Part I Part II Part III Part IV\nReport of Independent Registered Public Accounting Firm\nTo the Stockholders and the Board of Directors of Alphabet Inc.\nOpinion on the Financial Statements\nWe have audited the accompanying consolidated balance sheets of Alphabet Inc. (the Company) as of December 31,\n2023 and 2024, the related consolidated statements of income, comprehensive income, stockholders’ equity and cash\nflows for each of the three years in the period ended December 31, 2024, and the related notes and financial statement\nschedule listed in the Index at Item 15 (collectively referred to as the “consolidated financial statements”). In our opinion,\nthe consolidated financial statements present fairly, in all material respects, the financial position of the Company at\nDecember 31, 2023 and 2024, and the results of its operations and its cash flows for each of the three years in the period\nended December 31, 2024, in conformity with U.S. generally accepted accounting principles.",
+                    "rerank_score": 0.9182775616645813,
+                    "rerank_rank": 4
+                },
+                {
+                    "chunk_id": "2024_Alphabet_Annual_Report_p52_text_6",
+                    "rrf_score": 0.015384615384615385,
+                    "dense_rank": 5,
+                    "bm25_rank": null,
+                    "company": "Alphabet",
+                    "document": "2024_Alphabet_Annual_Report.pdf",
+                    "page": 52,
+                    "content": "$1.7 billion and $2.0 billion as of\nDecember 31, 2023 and 2024, respectively, generally do not fluctuate based on market price changes. However, these\ninvestments could be impaired if the carrying value exceeds the fair value and is not expected to recover.\nFor additional information about our equity investments, see Note 1 and Note 3 of the Notes to Consolidated Financial\nStatements included in Item 8 of this Annual Report on Form 10-K.\n44 Alphabet 2024 Annual Report",
+                    "rerank_score": 0.8874502182006836,
+                    "rerank_rank": 5
+                }
+            ]
+        },
+        {
+            "query_id": "Q009",
+            "question": "What was Microsoft's revenue in 2024?",
+            "candidate_count": 20,
+            "final_top_k": 5,
+            "reranking_time_seconds": 0.49,
+            "reranked_results": [
+                {
+                    "chunk_id": "2024_Microsoft_Annual_Report_p81_text_2",
+                    "rrf_score": 0.015873015873015872,
+                    "dense_rank": 3,
+                    "bm25_rank": null,
+                    "company": "Microsoft",
+                    "document": "2024_Microsoft_Annual_Report.pdf",
+                    "page": 81,
+                    "content": "67,350\nOffice products and cloud services 54,875 48,848 44,970\nWindows 23,244 21,507 24,732\nGaming 21,503 15,466 16,230\nLinkedIn 16,372 14,989 13,631\nSearch and news advertising 12,576 12,158 11,526\nEnterprise and partner services 7,594 7,900 7,605\nDynamics products and cloud services 6,481 5,437 4,687\nDevices 4,706 5,521 7,306\nOther 45 119 233\nTotal $ 245,122 $ 211,915 $ 198,270\nWe have recast certain prior period amounts to conform to the way we internally manage and monitor our business.\nOur Microsoft Cloud revenue, which includes Azure and other cloud services, Office 365 Commercial, the commercial\nportion of LinkedIn, Dynamics 365, and other commercial cloud properties, was $137.4 billion, $111.6 billion, and\n$91.4 billion in fiscal years 2024, 2023, and 2022, respectively. These amounts are primarily included in Server products\nand cloud services, Office products and cloud services, LinkedIn, and Dynamics products and cloud services in the table\nabove.",
+                    "rerank_score": 0.9873694777488708,
+                    "rerank_rank": 1
+                },
+                {
+                    "chunk_id": "2024_Microsoft_Annual_Report_p27_text_3",
+                    "rrf_score": 0.029827662395050816,
+                    "dense_rank": 2,
+                    "bm25_rank": 13,
+                    "company": "Microsoft",
+                    "document": "2024_Microsoft_Annual_Report.pdf",
+                    "page": 27,
+                    "content": "to compensating employees;\nsupporting and investing in our cloud-based services, including datacenter operations; designing, manufacturing, marketing,\nand selling our other products and services; and income taxes.\nHighlights from fiscal year 2024 compared with fiscal year 2023 included:\n• Microsoft Cloud revenue increased 23% to $137.4 billion.\n• Office Commercial products and cloud services revenue increased 14% driven by Office 365 Commercial\ngrowth of 16%.\n• Office Consumer products and cloud services revenue increased 4% and Microsoft 365 Consumer subscribers\ngrew to 82.5 million.\n• LinkedIn revenue increased 9%.\n• Dynamics products and cloud services revenue increased 19% driven by Dynamics 365 growth of 24%.\n• Server products and cloud services revenue increased 22% driven by Azure and other cloud services growth\nof 30%.\n• Windows revenue increased 8% with Windows original equipment manufacturer licensing (“Windows OEM”)",
+                    "rerank_score": 0.9808258414268494,
+                    "rerank_rank": 2
+                },
+                {
+                    "chunk_id": "2024_Microsoft_Annual_Report_p31_text_4",
+                    "rrf_score": 0.030330882352941176,
+                    "dense_rank": 4,
+                    "bm25_rank": 8,
+                    "company": "Microsoft",
+                    "document": "2024_Microsoft_Annual_Report.pdf",
+                    "page": 31,
+                    "content": "econciliation of our financial results reported in accordance with GAAP to non-GAAP financial results.\nFiscal Year 2024 Compared with Fiscal Year 2023\nRevenue increased $33.2 billion or 16% driven by growth across each of our segments. Intelligent Cloud revenue increased\ndriven by Azure. Productivity and Business Processes revenue increased driven by Office 365 Commercial. More Personal\nComputing revenue increased driven by Gaming.\nCost of revenue increased $8.3 billion or 13% driven by growth in Microsoft Cloud and Gaming, offset in part by a decline\nin Devices.\n30",
+                    "rerank_score": 0.93275386095047,
+                    "rerank_rank": 3
+                },
+                {
+                    "chunk_id": "2024_Microsoft_Annual_Report_p65_text_1",
+                    "rrf_score": 0.014285714285714285,
+                    "dense_rank": 10,
+                    "bm25_rank": null,
+                    "company": "Microsoft",
+                    "document": "2024_Microsoft_Annual_Report.pdf",
+                    "page": 65,
+                    "content": "Following are the details of the purchase price allocated to the intangible assets acquired:\nWeighted\n(In millions, except average life) Amount Average Life\nMarketing-related $ 11,619 24 years\nTechnology-based 9,689 4 years\nCustomer-related 661 4 years\nFair value of intangible assets acquired $ 21,969 15 years\nFollowing is the net impact of the Activision Blizzard acquisition on our consolidated income statements since the date of\nacquisition:\n(In millions)\nYear Ended June 30, 2024\nRevenue $ 5,729\nOperating loss (1,362)\nThe change of Activision Blizzard content from third-party to first-party is reflected in the net impact.\nFollowing are the supplemental consolidated financial results of Microsoft Corporation on an unaudited pro forma basis, as\nif the acquisition had been consummated on July 1, 2022:\n(In millions, except per share amounts)\nYear Ended June 30, 2024 2023\nRevenue $ 247,442 $ 219,790\nNet income 88,308 71,383\nDiluted earnings per share 11.82 9.55",
+                    "rerank_score": 0.9298348426818848,
+                    "rerank_rank": 4
+                },
+                {
+                    "chunk_id": "2024-Nvidia_Annual_Report_p123_text_1",
+                    "rrf_score": 0.014705882352941176,
+                    "dense_rank": 8,
+                    "bm25_rank": null,
+                    "company": "NVIDIA",
+                    "document": "2024-Nvidia_Annual_Report.pdf",
+                    "page": 123,
+                    "content": "Fiscal Year 2024 Summary\nYear Ended\nJan 28, 2024 Jan 29, 2023 Change\n($ in millions, except per share data)\nRevenue $ 60,922 $ 26,974 Up 126%\nGross margin 72.7 % 56.9 % Up 15.8 pts\nOperating expenses $ 11,329 $ 11,132 Up 2%\nOperating income $ 32,972 $ 4,224 Up 681%\nNet income $ 29,760 $ 4,368 Up 581%\nNet income per diluted share $ 11.93 $ 1.74 Up 586%\nWe specialize in markets where our computing platforms can provide tremendous acceleration for applications. These\nplatforms incorporate processors, interconnects, software, algorithms, systems, and services to deliver unique value. Our\nplatforms address four large markets where our expertise is critical: Data Center, Gaming, Professional Visualization, and\nAutomotive.\nRevenue for fiscal year 2024 was $60.9 billion, up 126% from a year ago.\nData Center revenue for fiscal year 2024 was up 217%. Strong demand was driven by enterprise software and consumer",
+                    "rerank_score": 0.8927916884422302,
+                    "rerank_rank": 5
+                }
+            ]
+        },
+        {
+            "query_id": "Q010",
+            "question": "What was Apple's operating income in 2024?",
+            "candidate_count": 20,
+            "final_top_k": 5,
+            "reranking_time_seconds": 0.5606,
+            "reranked_results": [
+                {
+                    "chunk_id": "2024_Apple_Annual_Report_p50_text_2",
+                    "rrf_score": 0.014705882352941176,
+                    "dense_rank": 8,
+                    "bm25_rank": null,
+                    "company": "Apple",
+                    "document": "2024_Apple_Annual_Report.pdf",
+                    "page": 50,
+                    "content": "ment expense (31,370) (29,915) (26,251)\nOther corporate expenses, net (1) (7,458) (6,672) (7,207)\nTotal operating income $ 123,216 $ 114,301 $ 119,437\n(1) Includes general and administrative compensation costs, various nonrecurring charges, and other separately managed costs.\nThe following tables show net sales for 2024, 2023 and 2022 and long-lived assets as of September 28, 2024 and September 30, 2023 for countries that\nindividually accounted for 10% or more of the respective totals, as well as aggregate amounts for the remaining countries (in millions):\n2024 2023 2022\nNet sales:\nU.S. $ 142,196 $ 138,573 $ 147,859\nChina (1) 66,952 72,559 74,200\nOther countries 181,887 172,153 172,269\nTotal net sales $ 391,035 $ 383,285 $ 394,328\n2024 2023\nLong-lived assets:\nU.S. $ 35,664 $ 33,276\nChina (1) 4,797 5,778\nOther countries 5,219 4,661\nTotal long-lived assets $ 45,680 $ 43,715\n(1) China includes Hong Kong and Taiwan.\nApple Inc. | 2024 Form 10-K | 47",
+                    "rerank_score": 0.9960607886314392,
+                    "rerank_rank": 1
+                },
+                {
+                    "chunk_id": "2024_Apple_Annual_Report_p32_text_1",
+                    "rrf_score": 0.01639344262295082,
+                    "dense_rank": 1,
+                    "bm25_rank": null,
+                    "company": "Apple",
+                    "document": "2024_Apple_Annual_Report.pdf",
+                    "page": 32,
+                    "content": "Apple Inc.\nCONSOLIDATED STATEMENTS OF OPERATIONS\n(In millions, except number of shares, which are reflected in thousands, and per-share amounts)\nYears ended\nSeptember 28, September 30, September 24,\n2024 2023 2022\nNet sales:\nProducts $ 294,866 $ 298,085 $ 316,199\nServices 96,169 85,200 78,129\nTotal net sales 391,035 383,285 394,328\nCost of sales:\nProducts 185,233 189,282 201,471\nServices 25,119 24,855 22,075\nTotal cost of sales 210,352 214,137 223,546\nGross margin 180,683 169,148 170,782\nOperating expenses:\nResearch and development 31,370 29,915 26,251\nSelling, general and administrative 26,097 24,932 25,094\nTotal operating expenses 57,467 54,847 51,345\nOperating income 123,216 114,301 119,437\nOther income/(expense), net 269 (565) (334)\nIncome before provision for income taxes 123,485 113,736 119,103\nProvision for income taxes 29,749 16,741 19,300\nNet income $ 93,736 $ 96,995 $ 99,803\nEarnings per share:\nBasic $ 6.11 $ 6.16 $ 6.15\nDiluted $ 6.08 $ 6.13 $ 6.11",
+                    "rerank_score": 0.9951449036598206,
+                    "rerank_rank": 2
+                },
+                {
+                    "chunk_id": "2024_Apple_Annual_Report_p36_text_1",
+                    "rrf_score": 0.014925373134328358,
+                    "dense_rank": 7,
+                    "bm25_rank": null,
+                    "company": "Apple",
+                    "document": "2024_Apple_Annual_Report.pdf",
+                    "page": 36,
+                    "content": "Apple Inc.\nCONSOLIDATED STATEMENTS OF CASH FLOWS\n(In millions)\nYears ended\nSeptember 28, September 30, September 24,\n2024 2023 2022\nCash, cash equivalents, and restricted cash and cash equivalents, beginning balances $ 30,737 $ 24,977 $ 35,929\nOperating activities:\nNet income 93,736 96,995 99,803\nAdjustments to reconcile net income to cash generated by operating activities:\nDepreciation and amortization 11,445 11,519 11,104\nShare-based compensation expense 11,688 10,833 9,038\nOther (2,266) (2,227) 1,006\nChanges in operating assets and liabilities:\nAccounts receivable, net (3,788) (1,688) (1,823)\nVendor non-trade receivables (1,356) 1,271 (7,520)\nInventories (1,046) (1,618) 1,484\nOther current and non-current assets (11,731) (5,684) (6,499)\nAccounts payable 6,020 (1,889) 9,448\nOther current and non-current liabilities 15,552 3,031 6,110\nCash generated by operating activities 118,254 110,543 122,151\nInvesting activities:\nPurchases of marketable securities (48,656) (29,513) (76,923)",
+                    "rerank_score": 0.988021731376648,
+                    "rerank_rank": 3
+                },
+                {
+                    "chunk_id": "2024_Apple_Annual_Report_p38_text_7",
+                    "rrf_score": 0.03128054740957967,
+                    "dense_rank": 2,
+                    "bm25_rank": 6,
+                    "company": "Apple",
+                    "document": "2024_Apple_Annual_Report.pdf",
+                    "page": 38,
+                    "content": "l net sales include $7.7 billion of revenue recognized in 2024 that was included in deferred revenue as of September 30, 2023, $8.2 billion of revenue\nrecognized in 2023 that was included in deferred revenue as of September 24, 2022, and $7.5 billion of revenue recognized in 2022 that was included in\ndeferred revenue as of September 25, 2021.\nApple Inc. | 2024 Form 10-K | 35",
+                    "rerank_score": 0.9765447378158569,
+                    "rerank_rank": 4
+                },
+                {
+                    "chunk_id": "2024_Apple_Annual_Report_p33_text_1",
+                    "rrf_score": 0.015625,
+                    "dense_rank": 4,
+                    "bm25_rank": null,
+                    "company": "Apple",
+                    "document": "2024_Apple_Annual_Report.pdf",
+                    "page": 33,
+                    "content": "Apple Inc.\nCONSOLIDATED STATEMENTS OF COMPREHENSIVE INCOME\n(In millions)\nYears ended\nSeptember 28, September 30, September 24,\n2024 2023 2022\nNet income $ 93,736 $ 96,995 $ 99,803\nOther comprehensive income/(loss):\nChange in foreign currency translation, net of tax 395 (765) (1,511)\nChange in unrealized gains/losses on derivative instruments, net of tax:\nChange in fair value of derivative instruments (832) 323 3,212\nAdjustment for net (gains)/losses realized and included in net income (1,337) (1,717) (1,074)\nTotal change in unrealized gains/losses on derivative instruments (2,169) (1,394) 2,138\nChange in unrealized gains/losses on marketable debt securities, net of tax:\nChange in fair value of marketable debt securities 5,850 1,563 (12,104)\nAdjustment for net (gains)/losses realized and included in net income 204 253 205\nTotal change in unrealized gains/losses on marketable debt securities 6,054 1,816 (11,899)\nTotal other comprehensive income/(loss) 4,280 (343) (11,272)",
+                    "rerank_score": 0.9654500484466553,
+                    "rerank_rank": 5
+                }
+            ]
+        },
+        {
+            "query_id": "Q011",
+            "question": "What was Apple's net income in 2024?",
+            "candidate_count": 20,
+            "final_top_k": 5,
+            "reranking_time_seconds": 0.5685,
+            "reranked_results": [
+                {
+                    "chunk_id": "2024_Apple_Annual_Report_p32_text_1",
+                    "rrf_score": 0.015873015873015872,
+                    "dense_rank": 3,
+                    "bm25_rank": null,
+                    "company": "Apple",
+                    "document": "2024_Apple_Annual_Report.pdf",
+                    "page": 32,
+                    "content": "Apple Inc.\nCONSOLIDATED STATEMENTS OF OPERATIONS\n(In millions, except number of shares, which are reflected in thousands, and per-share amounts)\nYears ended\nSeptember 28, September 30, September 24,\n2024 2023 2022\nNet sales:\nProducts $ 294,866 $ 298,085 $ 316,199\nServices 96,169 85,200 78,129\nTotal net sales 391,035 383,285 394,328\nCost of sales:\nProducts 185,233 189,282 201,471\nServices 25,119 24,855 22,075\nTotal cost of sales 210,352 214,137 223,546\nGross margin 180,683 169,148 170,782\nOperating expenses:\nResearch and development 31,370 29,915 26,251\nSelling, general and administrative 26,097 24,932 25,094\nTotal operating expenses 57,467 54,847 51,345\nOperating income 123,216 114,301 119,437\nOther income/(expense), net 269 (565) (334)\nIncome before provision for income taxes 123,485 113,736 119,103\nProvision for income taxes 29,749 16,741 19,300\nNet income $ 93,736 $ 96,995 $ 99,803\nEarnings per share:\nBasic $ 6.11 $ 6.16 $ 6.15\nDiluted $ 6.08 $ 6.13 $ 6.11",
+                    "rerank_score": 0.9953253269195557,
+                    "rerank_rank": 1
+                },
+                {
+                    "chunk_id": "2024_Apple_Annual_Report_p33_text_1",
+                    "rrf_score": 0.03252247488101534,
+                    "dense_rank": 1,
+                    "bm25_rank": 2,
+                    "company": "Apple",
+                    "document": "2024_Apple_Annual_Report.pdf",
+                    "page": 33,
+                    "content": "Apple Inc.\nCONSOLIDATED STATEMENTS OF COMPREHENSIVE INCOME\n(In millions)\nYears ended\nSeptember 28, September 30, September 24,\n2024 2023 2022\nNet income $ 93,736 $ 96,995 $ 99,803\nOther comprehensive income/(loss):\nChange in foreign currency translation, net of tax 395 (765) (1,511)\nChange in unrealized gains/losses on derivative instruments, net of tax:\nChange in fair value of derivative instruments (832) 323 3,212\nAdjustment for net (gains)/losses realized and included in net income (1,337) (1,717) (1,074)\nTotal change in unrealized gains/losses on derivative instruments (2,169) (1,394) 2,138\nChange in unrealized gains/losses on marketable debt securities, net of tax:\nChange in fair value of marketable debt securities 5,850 1,563 (12,104)\nAdjustment for net (gains)/losses realized and included in net income 204 253 205\nTotal change in unrealized gains/losses on marketable debt securities 6,054 1,816 (11,899)\nTotal other comprehensive income/(loss) 4,280 (343) (11,272)",
+                    "rerank_score": 0.9925612807273865,
+                    "rerank_rank": 2
+                },
+                {
+                    "chunk_id": "2024_Apple_Annual_Report_p32_text_2",
+                    "rrf_score": 0.028612012987012988,
+                    "dense_rank": 4,
+                    "bm25_rank": 17,
+                    "company": "Apple",
+                    "document": "2024_Apple_Annual_Report.pdf",
+                    "page": 32,
+                    "content": "or income taxes 29,749 16,741 19,300\nNet income $ 93,736 $ 96,995 $ 99,803\nEarnings per share:\nBasic $ 6.11 $ 6.16 $ 6.15\nDiluted $ 6.08 $ 6.13 $ 6.11\nShares used in computing earnings per share:\nBasic 15,343,783 15,744,231 16,215,963\nDiluted 15,408,095 15,812,547 16,325,819\nSee accompanying Notes to Consolidated Financial Statements.\nApple Inc. | 2024 Form 10-K | 29",
+                    "rerank_score": 0.9907500147819519,
+                    "rerank_rank": 3
+                },
+                {
+                    "chunk_id": "2024_Apple_Annual_Report_p50_text_2",
+                    "rrf_score": 0.014492753623188406,
+                    "dense_rank": 9,
+                    "bm25_rank": null,
+                    "company": "Apple",
+                    "document": "2024_Apple_Annual_Report.pdf",
+                    "page": 50,
+                    "content": "ment expense (31,370) (29,915) (26,251)\nOther corporate expenses, net (1) (7,458) (6,672) (7,207)\nTotal operating income $ 123,216 $ 114,301 $ 119,437\n(1) Includes general and administrative compensation costs, various nonrecurring charges, and other separately managed costs.\nThe following tables show net sales for 2024, 2023 and 2022 and long-lived assets as of September 28, 2024 and September 30, 2023 for countries that\nindividually accounted for 10% or more of the respective totals, as well as aggregate amounts for the remaining countries (in millions):\n2024 2023 2022\nNet sales:\nU.S. $ 142,196 $ 138,573 $ 147,859\nChina (1) 66,952 72,559 74,200\nOther countries 181,887 172,153 172,269\nTotal net sales $ 391,035 $ 383,285 $ 394,328\n2024 2023\nLong-lived assets:\nU.S. $ 35,664 $ 33,276\nChina (1) 4,797 5,778\nOther countries 5,219 4,661\nTotal long-lived assets $ 45,680 $ 43,715\n(1) China includes Hong Kong and Taiwan.\nApple Inc. | 2024 Form 10-K | 47",
+                    "rerank_score": 0.9899525046348572,
+                    "rerank_rank": 4
+                },
+                {
+                    "chunk_id": "2024_Apple_Annual_Report_p38_text_7",
+                    "rrf_score": 0.03252247488101534,
+                    "dense_rank": 2,
+                    "bm25_rank": 1,
+                    "company": "Apple",
+                    "document": "2024_Apple_Annual_Report.pdf",
+                    "page": 38,
+                    "content": "l net sales include $7.7 billion of revenue recognized in 2024 that was included in deferred revenue as of September 30, 2023, $8.2 billion of revenue\nrecognized in 2023 that was included in deferred revenue as of September 24, 2022, and $7.5 billion of revenue recognized in 2022 that was included in\ndeferred revenue as of September 25, 2021.\nApple Inc. | 2024 Form 10-K | 35",
+                    "rerank_score": 0.9895449280738831,
+                    "rerank_rank": 5
+                }
+            ]
+        },
+        {
+            "query_id": "Q012",
+            "question": "How much cash did Walmart generate from operating activities in fiscal 2024?",
+            "candidate_count": 20,
+            "final_top_k": 5,
+            "reranking_time_seconds": 0.6317,
+            "reranked_results": [
+                {
+                    "chunk_id": "2024_Walmart_Annual_Report_p58_text_1",
+                    "rrf_score": 0.032018442622950824,
+                    "dense_rank": 1,
+                    "bm25_rank": 4,
+                    "company": "Walmart",
+                    "document": "2024_Walmart_Annual_Report.pdf",
+                    "page": 58,
+                    "content": "Walmart Inc.\nConsolidated Statements of Cash Flows\nFiscal Years Ended January 31,\n(Amounts in millions) 2024 2023 2022\nCash flows from operating activities:\nConsolidated net income $ 16,270 $ 11,292 $ 13,940\nAdjustments to reconcile consolidated net income to net cash provided by operating activities:\nDepreciation and amortization 11,853 10,945 10,658\nNet unrealized and realized (gains) and losses 3,193 1,683 2,440\nLosses on disposal of business operations — — 433\nDeferred income taxes (175) 449 (755)\nLoss on extinguishment of debt — — 2,410\nOther operating activities 2,642 1,919 1,652\nChanges in certain assets and liabilities, net of effects of acquisitions and dispositions:\nReceivables, net (797) 240 (1,796)\nInventories 2,017 (528) (11,764)\nAccounts payable 2,515 (1,425) 5,520\nAccrued liabilities (1,324) 4,393 1,404\nAccrued income taxes (468) (127) 39\nNet cash provided by operating activities 35,726 28,841 24,181\nCash flows from investing activities:",
+                    "rerank_score": 0.9962555170059204,
+                    "rerank_rank": 1
+                },
+                {
+                    "chunk_id": "2024_Walmart_Annual_Report_p42_text_3",
+                    "rrf_score": 0.015625,
+                    "dense_rank": 4,
+                    "bm25_rank": null,
+                    "company": "Walmart",
+                    "document": "2024_Walmart_Annual_Report.pdf",
+                    "page": 42,
+                    "content": "omparable sales increase 5.5 % 7.0 % 6.4 %\nOperating income $ 22,154 $ 20,620 $ 21,587\nOperating income as a percentage of net sales 5.0 % 4.9 % 5.5 %\nUnit counts at period end 4,615 4,717 4,742\nRetail square feet at period end 699 702 703\nNet sales for the Walmart U.S. segment increased $21.3 billion or 5.1% and $27.3 billion or 6.9% for fiscal 2024 and 2023, respectively, when compared to the previous fiscal\nyear. The increases in net sales were primarily due to increases in comparable sales of 5.5% and 7.0% for fiscal 2024 and 2023, respectively. Comparable sales in fiscal 2024\nwere driven by growth in transactions combined with growth in average ticket, including strong sales in grocery and health and wellness. Comparable sales in fiscal 2023 were\ndriven by growth in average ticket, including strong food sales and higher inflation impacts in certain merchandise categories, as well as growth in transactions. Walmart U.S.",
+                    "rerank_score": 0.9846961498260498,
+                    "rerank_rank": 2
+                },
+                {
+                    "chunk_id": "2024_Walmart_Annual_Report_p44_text_4",
+                    "rrf_score": 0.015384615384615385,
+                    "dense_rank": null,
+                    "bm25_rank": 5,
+                    "company": "Walmart",
+                    "document": "2024_Walmart_Annual_Report.pdf",
+                    "page": 44,
+                    "content": "e repurchases for at least the next 12 months\nand for the foreseeable future.\nNet Cash Provided by Operating Activities\nFiscal Years Ended January 31,\n(Amounts in millions) 2024 2023 2022\nNet cash provided by operating activities $ 35,726 $ 28,841 $ 24,181\nNet cash provided by operating activities was $35.7 billion, $28.8 billion and $24.2 billion for fiscal 2024, 2023 and 2022, respectively. The increase in net cash provided by\noperating activities in fiscal 2024 is primarily due to higher cash provided by operating income, as well as timing of certain payments and strategic inventory management as\npart of working capital initiatives, partially offset by payment of the remaining accrued opioid legal charges. The increase in net cash provided by operating activities for fiscal\n2023, when compared to the previous fiscal year, was primarily due to moderated levels of inventory purchases, partially offset by a decline in operating income and the timing\nof certain payments.",
+                    "rerank_score": 0.9798755645751953,
+                    "rerank_rank": 3
+                },
+                {
+                    "chunk_id": "2024_Walmart_Annual_Report_p7_text_2",
+                    "rrf_score": 0.014492753623188406,
+                    "dense_rank": 9,
+                    "bm25_rank": null,
+                    "company": "Walmart",
+                    "document": "2024_Walmart_Annual_Report.pdf",
+                    "page": 7,
+                    "content": "Company's net sales in recent years other than minor changes to the contribution rate for the Walmart International segment due to the exit of certain\nmarkets and fluctuations in currency exchange rates. Additional information on our operating segments and geographic information is contained in Note 13 to our Consolidated\nFinancial Statements.\nWalmart U.S. Segment\nWalmart U.S. is our largest segment and operates in the U.S., including in all 50 states, Washington D.C. and Puerto Rico. Walmart U.S. is a mass merchandiser of consumer\nproducts, operating under the \"Walmart\" and \"Walmart Neighborhood Market\" brands, including walmart.com. Walmart U.S. had net sales of $441.8 billion for fiscal 2024,\nrepresenting 69% of our fiscal 2024 consolidated net sales, and had net sales of $420.6 billion and $393.2 billion for fiscal 2023 and 2022, respectively. Of our three segments,",
+                    "rerank_score": 0.9781947731971741,
+                    "rerank_rank": 4
+                },
+                {
+                    "chunk_id": "2024_Walmart_Annual_Report_p40_text_3",
+                    "rrf_score": 0.014925373134328358,
+                    "dense_rank": null,
+                    "bm25_rank": 7,
+                    "company": "Walmart",
+                    "document": "2024_Walmart_Annual_Report.pdf",
+                    "page": 40,
+                    "content": "ow as net cash provided by operating activities in a period minus payments for property and equipment made in that period. We had net cash provided by\noperating activities of $35.7 billion, $28.8 billion and $24.2 billion for fiscal 2024, 2023 and 2022, respectively. We generated free cash flow of $15.1 billion, $12.0 billion and\n$11.1 billion for fiscal 2024, 2023 and 2022, respectively. The increase in net cash provided by operating activities in fiscal 2024 is primarily due to higher cash provided by\noperating income, as well as timing of certain payments and strategic inventory management as part of working capital initiatives, partially offset by payment of the remaining\naccrued opioid legal charges. Free cash flow for fiscal 2024 increased when compared to fiscal 2023 due to the increase in operating cash flows described above, partially offset",
+                    "rerank_score": 0.9751977324485779,
+                    "rerank_rank": 5
+                }
+            ]
+        },
+        {
+            "query_id": "Q013",
+            "question": "How did Amazon's operating cash flow change between 2023 and 2024?",
+            "candidate_count": 20,
+            "final_top_k": 5,
+            "reranking_time_seconds": 0.589,
+            "reranked_results": [
+                {
+                    "chunk_id": "2024_Amazon_Annual_Report_p2_text_1",
+                    "rrf_score": 0.01639344262295082,
+                    "dense_rank": 1,
+                    "bm25_rank": null,
+                    "company": "Amazon",
+                    "document": "2024_Amazon_Annual_Report.pdf",
+                    "page": 2,
+                    "content": "DearShareholders:\n2024wasastrongyearforAmazon.\nOurtotalrevenuegrew11%year-over-year(“YoY”)from$575Bto$638B.Bysegment,NorthAmerica\nrevenueincreased10%YoYfrom$353Bto$387B,Internationalrevenuegrew9%YoYfrom$131Bto$143B,\nandAWSrevenueincreased19%YoY,from$91Bto$108B.Forperspective,just10yearsago,AWS\nrevenuewas$4.6B;andinthatsameyear,Amazon’stotalrevenuewas$89B.\nAmazon’soperatingincomein2024improved86%YoY,from$36.9B(anoperatingmarginof 6.4%)to\n$68.6B(anoperatingmarginof 10.8%).FreeCashFlow,adjustedforequipmentfinanceleasesimproved\nfrom$35.5Bin2023to$36.2B.\nApartfromthefinancialresults,wemadeourcustomers’livesmeaningfullybetterandeasier.InourStores\nbusiness,wesubstantiallyexpandedselection,continuedloweringprices(independentresearchfirm,\nProfitero,foundAmazonthelowest-pricedonlineU.S.Retailerfortheeighthyearinarow),andforthe\nsecond year in a row, we shipped at record speed to our Prime members. AWS launched a slew of new",
+                    "rerank_score": 0.9886151552200317,
+                    "rerank_rank": 1
+                },
+                {
+                    "chunk_id": "2024_Amazon_Annual_Report_p48_text_1",
+                    "rrf_score": 0.015873015873015872,
+                    "dense_rank": 3,
+                    "bm25_rank": null,
+                    "company": "Amazon",
+                    "document": "2024_Amazon_Annual_Report.pdf",
+                    "page": 48,
+                    "content": "AMAZON.COM, INC.\nCONSOLIDATED STATEMENTS OF CASH FLOWS\n(in millions)\nYear Ended December 31,\n2022 2023 2024\nCASH, CASH EQUIVALENTS, AND RESTRICTED CASH, BEGINNING OF\nPERIOD $ 36,477 $ 54,253 $ 73,890\nOPERATING ACTIVITIES:\nNet income (loss) (2,722) 30,425 59,248\nAdjustments to reconcile net income (loss) to net cash from operating activities:\nDepreciation and amortization of property and equipment and capitalized content\ncosts, operating lease assets, and other 41,921 48,663 52,795\nStock-based compensation 19,621 24,023 22,011\nNon-operating expense (income), net 16,966 (748) 2,012\nDeferred income taxes (8,148) (5,876) (4,648)\nChanges in operating assets and liabilities:\nInventories (2,592) 1,449 (1,884)\nAccounts receivable, net and other (8,622) (8,348) (3,249)\nOther assets (13,275) (12,265) (14,483)\nAccounts payable 2,945 5,473 2,972\nAccrued expenses and other (1,558) (2,428) (2,904)\nUnearned revenue 2,216 4,578 4,007",
+                    "rerank_score": 0.9617436528205872,
+                    "rerank_rank": 2
+                },
+                {
+                    "chunk_id": "2024_Walmart_Annual_Report_p40_text_3",
+                    "rrf_score": 0.03149801587301587,
+                    "dense_rank": 4,
+                    "bm25_rank": 3,
+                    "company": "Walmart",
+                    "document": "2024_Walmart_Annual_Report.pdf",
+                    "page": 40,
+                    "content": "ow as net cash provided by operating activities in a period minus payments for property and equipment made in that period. We had net cash provided by\noperating activities of $35.7 billion, $28.8 billion and $24.2 billion for fiscal 2024, 2023 and 2022, respectively. We generated free cash flow of $15.1 billion, $12.0 billion and\n$11.1 billion for fiscal 2024, 2023 and 2022, respectively. The increase in net cash provided by operating activities in fiscal 2024 is primarily due to higher cash provided by\noperating income, as well as timing of certain payments and strategic inventory management as part of working capital initiatives, partially offset by payment of the remaining\naccrued opioid legal charges. Free cash flow for fiscal 2024 increased when compared to fiscal 2023 due to the increase in operating cash flows described above, partially offset",
+                    "rerank_score": 0.8701702356338501,
+                    "rerank_rank": 3
+                },
+                {
+                    "chunk_id": "2024_Walmart_Annual_Report_p44_text_4",
+                    "rrf_score": 0.015384615384615385,
+                    "dense_rank": 5,
+                    "bm25_rank": null,
+                    "company": "Walmart",
+                    "document": "2024_Walmart_Annual_Report.pdf",
+                    "page": 44,
+                    "content": "e repurchases for at least the next 12 months\nand for the foreseeable future.\nNet Cash Provided by Operating Activities\nFiscal Years Ended January 31,\n(Amounts in millions) 2024 2023 2022\nNet cash provided by operating activities $ 35,726 $ 28,841 $ 24,181\nNet cash provided by operating activities was $35.7 billion, $28.8 billion and $24.2 billion for fiscal 2024, 2023 and 2022, respectively. The increase in net cash provided by\noperating activities in fiscal 2024 is primarily due to higher cash provided by operating income, as well as timing of certain payments and strategic inventory management as\npart of working capital initiatives, partially offset by payment of the remaining accrued opioid legal charges. The increase in net cash provided by operating activities for fiscal\n2023, when compared to the previous fiscal year, was primarily due to moderated levels of inventory purchases, partially offset by a decline in operating income and the timing\nof certain payments.",
+                    "rerank_score": 0.696654736995697,
+                    "rerank_rank": 4
+                },
+                {
+                    "chunk_id": "2024_Amazon_Annual_Report_p67_text_2",
+                    "rrf_score": 0.029116045245077504,
+                    "dense_rank": 2,
+                    "bm25_rank": 17,
+                    "company": "Amazon",
+                    "document": "2024_Amazon_Annual_Report.pdf",
+                    "page": 67,
+                    "content": "acquired assets primarily consist of $1.3 billion\nof intangible assets and $2.5 billion of goodwill, which is allocated to our North America segment.\nDuring 2023, we also completed acquisition activity for immaterial aggregate cash consideration, net of cash acquired.\n2024 Acquisition Activity\nDuring 2024, we completed acquisition activity for aggregate cash consideration of $780 million, net of cash acquired.\nThe primary reasons for these transactions were to acquire technologies and know-how to enable Amazon to serve\ncustomers more effectively or to expand our customer base.\nPro forma results of operations have not been presented because the effects of the 2024 transactions, individually and in\nthe aggregate, were not material to our consolidated results of operations. Transaction-related costs were expensed as incurred\nand were not significant.\nGoodwill\nThe goodwill resulting from the acquisition activity is primarily related to expected improvements in technology",
+                    "rerank_score": 0.6312146782875061,
+                    "rerank_rank": 5
+                }
+            ]
+        },
+        {
+            "query_id": "Q014",
+            "question": "What was Microsoft's operating income in 2024?",
+            "candidate_count": 20,
+            "final_top_k": 5,
+            "reranking_time_seconds": 0.5749,
+            "reranked_results": [
+                {
+                    "chunk_id": "2024_Microsoft_Annual_Report_p27_text_3",
+                    "rrf_score": 0.016129032258064516,
+                    "dense_rank": 2,
+                    "bm25_rank": null,
+                    "company": "Microsoft",
+                    "document": "2024_Microsoft_Annual_Report.pdf",
+                    "page": 27,
+                    "content": "to compensating employees;\nsupporting and investing in our cloud-based services, including datacenter operations; designing, manufacturing, marketing,\nand selling our other products and services; and income taxes.\nHighlights from fiscal year 2024 compared with fiscal year 2023 included:\n• Microsoft Cloud revenue increased 23% to $137.4 billion.\n• Office Commercial products and cloud services revenue increased 14% driven by Office 365 Commercial\ngrowth of 16%.\n• Office Consumer products and cloud services revenue increased 4% and Microsoft 365 Consumer subscribers\ngrew to 82.5 million.\n• LinkedIn revenue increased 9%.\n• Dynamics products and cloud services revenue increased 19% driven by Dynamics 365 growth of 24%.\n• Server products and cloud services revenue increased 22% driven by Azure and other cloud services growth\nof 30%.\n• Windows revenue increased 8% with Windows original equipment manufacturer licensing (“Windows OEM”)",
+                    "rerank_score": 0.9295379519462585,
+                    "rerank_rank": 1
+                },
+                {
+                    "chunk_id": "2024_Microsoft_Annual_Report_p65_text_1",
+                    "rrf_score": 0.015625,
+                    "dense_rank": 4,
+                    "bm25_rank": null,
+                    "company": "Microsoft",
+                    "document": "2024_Microsoft_Annual_Report.pdf",
+                    "page": 65,
+                    "content": "Following are the details of the purchase price allocated to the intangible assets acquired:\nWeighted\n(In millions, except average life) Amount Average Life\nMarketing-related $ 11,619 24 years\nTechnology-based 9,689 4 years\nCustomer-related 661 4 years\nFair value of intangible assets acquired $ 21,969 15 years\nFollowing is the net impact of the Activision Blizzard acquisition on our consolidated income statements since the date of\nacquisition:\n(In millions)\nYear Ended June 30, 2024\nRevenue $ 5,729\nOperating loss (1,362)\nThe change of Activision Blizzard content from third-party to first-party is reflected in the net impact.\nFollowing are the supplemental consolidated financial results of Microsoft Corporation on an unaudited pro forma basis, as\nif the acquisition had been consummated on July 1, 2022:\n(In millions, except per share amounts)\nYear Ended June 30, 2024 2023\nRevenue $ 247,442 $ 219,790\nNet income 88,308 71,383\nDiluted earnings per share 11.82 9.55",
+                    "rerank_score": 0.9292741417884827,
+                    "rerank_rank": 2
+                },
+                {
+                    "chunk_id": "2024-Nvidia_Annual_Report_p123_text_1",
+                    "rrf_score": 0.027650648360030512,
+                    "dense_rank": 9,
+                    "bm25_rank": 16,
+                    "company": "NVIDIA",
+                    "document": "2024-Nvidia_Annual_Report.pdf",
+                    "page": 123,
+                    "content": "Fiscal Year 2024 Summary\nYear Ended\nJan 28, 2024 Jan 29, 2023 Change\n($ in millions, except per share data)\nRevenue $ 60,922 $ 26,974 Up 126%\nGross margin 72.7 % 56.9 % Up 15.8 pts\nOperating expenses $ 11,329 $ 11,132 Up 2%\nOperating income $ 32,972 $ 4,224 Up 681%\nNet income $ 29,760 $ 4,368 Up 581%\nNet income per diluted share $ 11.93 $ 1.74 Up 586%\nWe specialize in markets where our computing platforms can provide tremendous acceleration for applications. These\nplatforms incorporate processors, interconnects, software, algorithms, systems, and services to deliver unique value. Our\nplatforms address four large markets where our expertise is critical: Data Center, Gaming, Professional Visualization, and\nAutomotive.\nRevenue for fiscal year 2024 was $60.9 billion, up 126% from a year ago.\nData Center revenue for fiscal year 2024 was up 217%. Strong demand was driven by enterprise software and consumer",
+                    "rerank_score": 0.9209661483764648,
+                    "rerank_rank": 3
+                },
+                {
+                    "chunk_id": "2024_Microsoft_Annual_Report_p81_text_2",
+                    "rrf_score": 0.015384615384615385,
+                    "dense_rank": 5,
+                    "bm25_rank": null,
+                    "company": "Microsoft",
+                    "document": "2024_Microsoft_Annual_Report.pdf",
+                    "page": 81,
+                    "content": "67,350\nOffice products and cloud services 54,875 48,848 44,970\nWindows 23,244 21,507 24,732\nGaming 21,503 15,466 16,230\nLinkedIn 16,372 14,989 13,631\nSearch and news advertising 12,576 12,158 11,526\nEnterprise and partner services 7,594 7,900 7,605\nDynamics products and cloud services 6,481 5,437 4,687\nDevices 4,706 5,521 7,306\nOther 45 119 233\nTotal $ 245,122 $ 211,915 $ 198,270\nWe have recast certain prior period amounts to conform to the way we internally manage and monitor our business.\nOur Microsoft Cloud revenue, which includes Azure and other cloud services, Office 365 Commercial, the commercial\nportion of LinkedIn, Dynamics 365, and other commercial cloud properties, was $137.4 billion, $111.6 billion, and\n$91.4 billion in fiscal years 2024, 2023, and 2022, respectively. These amounts are primarily included in Server products\nand cloud services, Office products and cloud services, LinkedIn, and Dynamics products and cloud services in the table\nabove.",
+                    "rerank_score": 0.9056261777877808,
+                    "rerank_rank": 4
+                },
+                {
+                    "chunk_id": "2024_Microsoft_Annual_Report_p31_text_2",
+                    "rrf_score": 0.01639344262295082,
+                    "dense_rank": 1,
+                    "bm25_rank": null,
+                    "company": "Microsoft",
+                    "document": "2024_Microsoft_Annual_Report.pdf",
+                    "page": 31,
+                    "content": "es, including Surface, HoloLens, and\nPC accessories\nXbox content and services revenue growth Revenue from Xbox content and services, comprising first-\nparty content (such as Activision Blizzard) and third-party\ncontent, including games and in-game content; Xbox Game\nPass and other subscriptions; Xbox Cloud Gaming;\nadvertising; third-party disc royalties; and other cloud\nservices\nSearch and news advertising revenue (ex TAC) growth Revenue from search and news advertising excluding\ntraffic acquisition costs (“TAC”) paid to Bing Ads network\npublishers and news partners\nSUMMARY RESULTS OF OPERATIONS\nPercentage\n(In millions, except percentages and per share amounts) 2024 2023 Change\nRevenue $ 245,122 $ 211,915 16%\nGross margin 171,008 146,052 17%\nOperating income 109,433 88,523 24%\nNet income 88,136 72,361 22%\nDiluted earnings per share 11.80 9.68 22%\nAdjusted gross margin (non-GAAP) 171,008 146,204 17%\nAdjusted operating income (non-GAAP) 109,433 89,694 22%",
+                    "rerank_score": 0.8307803869247437,
+                    "rerank_rank": 5
+                }
+            ]
+        },
+        {
+            "query_id": "Q015",
+            "question": "What was Microsoft's net income in 2024?",
+            "candidate_count": 20,
+            "final_top_k": 5,
+            "reranking_time_seconds": 0.5633,
+            "reranked_results": [
+                {
+                    "chunk_id": "2024_Microsoft_Annual_Report_p65_text_1",
+                    "rrf_score": 0.02921395544346364,
+                    "dense_rank": 1,
+                    "bm25_rank": 18,
+                    "company": "Microsoft",
+                    "document": "2024_Microsoft_Annual_Report.pdf",
+                    "page": 65,
+                    "content": "Following are the details of the purchase price allocated to the intangible assets acquired:\nWeighted\n(In millions, except average life) Amount Average Life\nMarketing-related $ 11,619 24 years\nTechnology-based 9,689 4 years\nCustomer-related 661 4 years\nFair value of intangible assets acquired $ 21,969 15 years\nFollowing is the net impact of the Activision Blizzard acquisition on our consolidated income statements since the date of\nacquisition:\n(In millions)\nYear Ended June 30, 2024\nRevenue $ 5,729\nOperating loss (1,362)\nThe change of Activision Blizzard content from third-party to first-party is reflected in the net impact.\nFollowing are the supplemental consolidated financial results of Microsoft Corporation on an unaudited pro forma basis, as\nif the acquisition had been consummated on July 1, 2022:\n(In millions, except per share amounts)\nYear Ended June 30, 2024 2023\nRevenue $ 247,442 $ 219,790\nNet income 88,308 71,383\nDiluted earnings per share 11.82 9.55",
+                    "rerank_score": 0.9363722801208496,
+                    "rerank_rank": 1
+                },
+                {
+                    "chunk_id": "2024_Microsoft_Annual_Report_p27_text_3",
+                    "rrf_score": 0.016129032258064516,
+                    "dense_rank": 2,
+                    "bm25_rank": null,
+                    "company": "Microsoft",
+                    "document": "2024_Microsoft_Annual_Report.pdf",
+                    "page": 27,
+                    "content": "to compensating employees;\nsupporting and investing in our cloud-based services, including datacenter operations; designing, manufacturing, marketing,\nand selling our other products and services; and income taxes.\nHighlights from fiscal year 2024 compared with fiscal year 2023 included:\n• Microsoft Cloud revenue increased 23% to $137.4 billion.\n• Office Commercial products and cloud services revenue increased 14% driven by Office 365 Commercial\ngrowth of 16%.\n• Office Consumer products and cloud services revenue increased 4% and Microsoft 365 Consumer subscribers\ngrew to 82.5 million.\n• LinkedIn revenue increased 9%.\n• Dynamics products and cloud services revenue increased 19% driven by Dynamics 365 growth of 24%.\n• Server products and cloud services revenue increased 22% driven by Azure and other cloud services growth\nof 30%.\n• Windows revenue increased 8% with Windows original equipment manufacturer licensing (“Windows OEM”)",
+                    "rerank_score": 0.930968701839447,
+                    "rerank_rank": 2
+                },
+                {
+                    "chunk_id": "2024_Microsoft_Annual_Report_p81_text_2",
+                    "rrf_score": 0.015384615384615385,
+                    "dense_rank": 5,
+                    "bm25_rank": null,
+                    "company": "Microsoft",
+                    "document": "2024_Microsoft_Annual_Report.pdf",
+                    "page": 81,
+                    "content": "67,350\nOffice products and cloud services 54,875 48,848 44,970\nWindows 23,244 21,507 24,732\nGaming 21,503 15,466 16,230\nLinkedIn 16,372 14,989 13,631\nSearch and news advertising 12,576 12,158 11,526\nEnterprise and partner services 7,594 7,900 7,605\nDynamics products and cloud services 6,481 5,437 4,687\nDevices 4,706 5,521 7,306\nOther 45 119 233\nTotal $ 245,122 $ 211,915 $ 198,270\nWe have recast certain prior period amounts to conform to the way we internally manage and monitor our business.\nOur Microsoft Cloud revenue, which includes Azure and other cloud services, Office 365 Commercial, the commercial\nportion of LinkedIn, Dynamics 365, and other commercial cloud properties, was $137.4 billion, $111.6 billion, and\n$91.4 billion in fiscal years 2024, 2023, and 2022, respectively. These amounts are primarily included in Server products\nand cloud services, Office products and cloud services, LinkedIn, and Dynamics products and cloud services in the table\nabove.",
+                    "rerank_score": 0.9141256213188171,
+                    "rerank_rank": 3
+                },
+                {
+                    "chunk_id": "2024-Nvidia_Annual_Report_p123_text_1",
+                    "rrf_score": 0.027364110201042444,
+                    "dense_rank": 8,
+                    "bm25_rank": 19,
+                    "company": "NVIDIA",
+                    "document": "2024-Nvidia_Annual_Report.pdf",
+                    "page": 123,
+                    "content": "Fiscal Year 2024 Summary\nYear Ended\nJan 28, 2024 Jan 29, 2023 Change\n($ in millions, except per share data)\nRevenue $ 60,922 $ 26,974 Up 126%\nGross margin 72.7 % 56.9 % Up 15.8 pts\nOperating expenses $ 11,329 $ 11,132 Up 2%\nOperating income $ 32,972 $ 4,224 Up 681%\nNet income $ 29,760 $ 4,368 Up 581%\nNet income per diluted share $ 11.93 $ 1.74 Up 586%\nWe specialize in markets where our computing platforms can provide tremendous acceleration for applications. These\nplatforms incorporate processors, interconnects, software, algorithms, systems, and services to deliver unique value. Our\nplatforms address four large markets where our expertise is critical: Data Center, Gaming, Professional Visualization, and\nAutomotive.\nRevenue for fiscal year 2024 was $60.9 billion, up 126% from a year ago.\nData Center revenue for fiscal year 2024 was up 217%. Strong demand was driven by enterprise software and consumer",
+                    "rerank_score": 0.88704913854599,
+                    "rerank_rank": 4
+                },
+                {
+                    "chunk_id": "2024_Microsoft_Annual_Report_p35_text_3",
+                    "rrf_score": 0.0293236301369863,
+                    "dense_rank": 13,
+                    "bm25_rank": 4,
+                    "company": "Microsoft",
+                    "document": "2024_Microsoft_Annual_Report.pdf",
+                    "page": 35,
+                    "content": "in the first quarter\nof fiscal year 2024, delayed the effective date of final foreign tax credit regulations to fiscal year 2024 for Microsoft. Notice\n2023-80, issued in the second quarter of fiscal year 2024, further delayed the effective date of final foreign tax credit\nregulations indefinitely.\nOur effective tax rate was lower than the U.S. federal statutory rate, primarily due to earnings taxed at lower rates in foreign\njurisdictions resulting from producing and distributing our products and services through our foreign regional operations\ncenter in Ireland.\nThe mix of income before income taxes between the U.S. and foreign countries impacted our effective tax rate as a result\nof the geographic distribution of, and customer demand for, our products and services. In fiscal year 2024, our U.S. income\nbefore income taxes was $62.9 billion and our foreign income before income taxes was $44.9 billion. In fiscal year 2023,",
+                    "rerank_score": 0.7803307771682739,
+                    "rerank_rank": 5
+                }
+            ]
+        },
+        {
+            "query_id": "Q016",
+            "question": "How did NVIDIA's total assets change between 2023 and 2024?",
+            "candidate_count": 20,
+            "final_top_k": 5,
+            "reranking_time_seconds": 0.621,
+            "reranked_results": [
+                {
+                    "chunk_id": "2024-Nvidia_Annual_Report_p139_text_1",
+                    "rrf_score": 0.03131881575727918,
+                    "dense_rank": 1,
+                    "bm25_rank": 7,
+                    "company": "NVIDIA",
+                    "document": "2024-Nvidia_Annual_Report.pdf",
+                    "page": 139,
+                    "content": "NVIDIA Corporation and Subsidiaries\nConsolidated Balance Sheets\n(In millions, except par value)\nJan 28, 2024 Jan 29, 2023\nAssets\nCurrent assets:\nCash and cash equivalents $ 7,280 $ 3,389\nMarketable securities 18,704 9,907\nAccounts receivable, net 9,999 3,827\nInventories 5,282 5,159\nPrepaid expenses and other current assets 3,080 791\nTotal current assets 44,345 23,073\nProperty and equipment, net 3,914 3,807\nOperating lease assets 1,346 1,038\nGoodwill 4,430 4,372\nIntangible assets, net 1,112 1,676\nDeferred income tax assets 6,081 3,396\nOther assets 4,500 3,820\nTotal assets $ 65,728 $ 41,182\nLiabilities and Shareholders' Equity\nCurrent liabilities:\nAccounts payable $ 2,699 $ 1,193\nAccrued and other current liabilities 6,682 4,120\nShort-term debt 1,250 1,250\nTotal current liabilities 10,631 6,563\nLong-term debt 8,459 9,703\nLong-term operating lease liabilities 1,119 902\nOther long-term liabilities 2,541 1,913\nTotal liabilities 22,750 19,081\nCommitments and contingencies - see Note 13",
+                    "rerank_score": 0.9355207681655884,
+                    "rerank_rank": 1
+                },
+                {
+                    "chunk_id": "2024-Nvidia_Annual_Report_p151_text_1",
+                    "rrf_score": 0.030834914611005692,
+                    "dense_rank": 2,
+                    "bm25_rank": 8,
+                    "company": "NVIDIA",
+                    "document": "2024-Nvidia_Annual_Report.pdf",
+                    "page": 151,
+                    "content": "NVIDIA Corporation and Subsidiaries\nNotes to the Consolidated Financial Statements\n(Continued)\nNote 7 - Amortizable Intangible Assets\nThe components of our amortizable intangible assets are as follows:\nJan 28, 2024 Jan 29, 2023\nGross Net Gross Net\nCarrying Accumulated Carrying Carrying Accumulated Carrying\nAmount Amortization Amount Amount Amortization Amount\n(In millions)\nAcquisition-related\nintangible assets (1) $ 2,642 $ (1,720) $ 922 $ 3,093 $ (1,614) $ 1,479\nPatents and licensed\ntechnology 449 (259) 190 446 (249) 197\nTotal intangible assets $ 3,091 $ (1,979) $ 1,112 $ 3,539 $ (1,863) $ 1,676\n(1) During the first quarter of fiscal year 2023, we commenced amortization of a $630 million in-process research and development\nintangible asset related to our acquisition of Mellanox.\nAmortization expense associated with intangible assets for fiscal years 2024, 2023, and 2022 was $614 million, $699\nmillion, and $563 million, respectively.",
+                    "rerank_score": 0.7675852179527283,
+                    "rerank_rank": 2
+                },
+                {
+                    "chunk_id": "2024-Nvidia_Annual_Report_p119_text_4",
+                    "rrf_score": 0.014084507042253521,
+                    "dense_rank": 11,
+                    "bm25_rank": null,
+                    "company": "NVIDIA",
+                    "document": "2024-Nvidia_Annual_Report.pdf",
+                    "page": 119,
+                    "content": "The\nprogram does not obligate NVIDIA to acquire any particular amount of common stock and the program may be\nsuspended at any time at our discretion.\nIn fiscal year 2024, we paid $395 million in quarterly cash dividends. Our cash dividend program and the payment of\nfuture cash dividends under that program are subject to our Board of Directors' continuing determination that the\ndividend program and the declaration of dividends thereunder are in the best interests of our shareholders.\nThe following table presents details of our share repurchase transactions during the fourth quarter of fiscal year 2024:\nTotal Number of Approximate Dollar\nShares Purchased Value of Shares\nTotal Number as Part of Publicly that May Yet Be\nof Shares Announced Purchased Under\nPurchased Average Price Program (In the Program (In\nPeriod (In millions) Paid per Share millions) billions)\nOctober 30, 2023 - November 26, 2023 0.9 $ 464.39 0.9 $ 24.8\nNovember 27, 2023 - December 24,\n2023 1.1 $ 477.26 1.1 $ 24.3",
+                    "rerank_score": 0.7108978033065796,
+                    "rerank_rank": 3
+                },
+                {
+                    "chunk_id": "2024-Nvidia_Annual_Report_p137_text_1",
+                    "rrf_score": 0.014285714285714285,
+                    "dense_rank": 10,
+                    "bm25_rank": null,
+                    "company": "NVIDIA",
+                    "document": "2024-Nvidia_Annual_Report.pdf",
+                    "page": 137,
+                    "content": "NVIDIA Corporation and Subsidiaries\nConsolidated Statements of Income\n(In millions, except per share data)\nYear Ended\nJan 28, 2024 Jan 29, 2023 Jan 30, 2022\nRevenue $ 60,922 $ 26,974 $ 26,914\nCost of revenue 16,621 11,618 9,439\nGross profit 44,301 15,356 17,475\nOperating expenses\nResearch and development 8,675 7,339 5,268\nSales, general and administrative 2,654 2,440 2,166\nAcquisition termination cost — 1,353 —\nTotal operating expenses 11,329 11,132 7,434\nOperating income 32,972 4,224 10,041\nInterest income 866 267 29\nInterest expense (257) (262) (236)\nOther, net 237 (48) 107\nOther income (expense), net 846 (43) (100)\nIncome before income tax 33,818 4,181 9,941\nIncome tax expense (benefit) 4,058 (187) 189\nNet income $ 29,760 $ 4,368 $ 9,752\nNet income per share:\nBasic $ 12.05 $ 1.76 $ 3.91\nDiluted $ 11.93 $ 1.74 $ 3.85\nWeighted average shares used in per share computation:\nBasic 2,469 2,487 2,496\nDiluted 2,494 2,507 2,535",
+                    "rerank_score": 0.6689300537109375,
+                    "rerank_rank": 4
+                },
+                {
+                    "chunk_id": "2024-Nvidia_Annual_Report_p160_text_1",
+                    "rrf_score": 0.015873015873015872,
+                    "dense_rank": 3,
+                    "bm25_rank": null,
+                    "company": "NVIDIA",
+                    "document": "2024-Nvidia_Annual_Report.pdf",
+                    "page": 160,
+                    "content": "NVIDIA Corporation and Subsidiaries\nNotes to the Consolidated Financial Statements\n(Continued)\nTotal future purchase commitments as of January 28, 2024 are as follows:\nCommitments\n(In millions)\nFiscal Year:\n2025 $ 17,316\n2026 1,143\n2027 1,060\n2028 770\n2029 and thereafter 418\nTotal $ 20,707\nAccrual for Product Warranty Liabilities\nThe estimated amount of product warranty liabilities was $306 million and $82 million as of January 28, 2024 and\nJanuary 29, 2023, respectively. The estimated product returns and estimated product warranty activity consisted of the\nfollowing:\nYear Ended\nJan 28, 2024 Jan 29, 2023 Jan 30, 2022\n(In millions)\nBalance at beginning of period $ 82 $ 46 $ 22\nAdditions 278 145 40\nUtilization (54) (109) (16)\nBalance at end of period $ 306 $ 82 $ 46\nIn fiscal years 2024 and 2023, the additions in product warranty liabilities primarily related to Compute & Networking\nsegment.",
+                    "rerank_score": 0.6563988327980042,
+                    "rerank_rank": 5
+                }
+            ]
+        },
+        {
+            "query_id": "Q017",
+            "question": "What were Walmart's net sales in fiscal 2024?",
+            "candidate_count": 20,
+            "final_top_k": 5,
+            "reranking_time_seconds": 0.5725,
+            "reranked_results": [
+                {
+                    "chunk_id": "2024_Walmart_Annual_Report_p7_text_2",
+                    "rrf_score": 0.030536130536130537,
+                    "dense_rank": 6,
+                    "bm25_rank": 5,
+                    "company": "Walmart",
+                    "document": "2024_Walmart_Annual_Report.pdf",
+                    "page": 7,
+                    "content": "Company's net sales in recent years other than minor changes to the contribution rate for the Walmart International segment due to the exit of certain\nmarkets and fluctuations in currency exchange rates. Additional information on our operating segments and geographic information is contained in Note 13 to our Consolidated\nFinancial Statements.\nWalmart U.S. Segment\nWalmart U.S. is our largest segment and operates in the U.S., including in all 50 states, Washington D.C. and Puerto Rico. Walmart U.S. is a mass merchandiser of consumer\nproducts, operating under the \"Walmart\" and \"Walmart Neighborhood Market\" brands, including walmart.com. Walmart U.S. had net sales of $441.8 billion for fiscal 2024,\nrepresenting 69% of our fiscal 2024 consolidated net sales, and had net sales of $420.6 billion and $393.2 billion for fiscal 2023 and 2022, respectively. Of our three segments,",
+                    "rerank_score": 0.9987529516220093,
+                    "rerank_rank": 1
+                },
+                {
+                    "chunk_id": "2024_Walmart_Annual_Report_p42_text_3",
+                    "rrf_score": 0.032266458495966696,
+                    "dense_rank": 3,
+                    "bm25_rank": 1,
+                    "company": "Walmart",
+                    "document": "2024_Walmart_Annual_Report.pdf",
+                    "page": 42,
+                    "content": "omparable sales increase 5.5 % 7.0 % 6.4 %\nOperating income $ 22,154 $ 20,620 $ 21,587\nOperating income as a percentage of net sales 5.0 % 4.9 % 5.5 %\nUnit counts at period end 4,615 4,717 4,742\nRetail square feet at period end 699 702 703\nNet sales for the Walmart U.S. segment increased $21.3 billion or 5.1% and $27.3 billion or 6.9% for fiscal 2024 and 2023, respectively, when compared to the previous fiscal\nyear. The increases in net sales were primarily due to increases in comparable sales of 5.5% and 7.0% for fiscal 2024 and 2023, respectively. Comparable sales in fiscal 2024\nwere driven by growth in transactions combined with growth in average ticket, including strong sales in grocery and health and wellness. Comparable sales in fiscal 2023 were\ndriven by growth in average ticket, including strong food sales and higher inflation impacts in certain merchandise categories, as well as growth in transactions. Walmart U.S.",
+                    "rerank_score": 0.9987244009971619,
+                    "rerank_rank": 2
+                },
+                {
+                    "chunk_id": "2024_Walmart_Annual_Report_p80_text_1",
+                    "rrf_score": 0.029411764705882353,
+                    "dense_rank": 8,
+                    "bm25_rank": 8,
+                    "company": "Walmart",
+                    "document": "2024_Walmart_Annual_Report.pdf",
+                    "page": 80,
+                    "content": "Disaggregated Revenues\nIn the following tables, segment net sales are disaggregated by either merchandise category or market. In addition, net sales related to eCommerce, which include omni-channel\nsales where a customer initiates an order digitally and the order is fulfilled through a store or club, are provided for each segment.\n(Amounts in millions) Fiscal Years Ended January 31,\nWalmart U.S. net sales by merchandise category 2024 2023 2022\nGrocery $ 264,210 $ 247,299 $ 218,944\nGeneral merchandise 113,985 118,597 125,876\nHealth and wellness 54,898 46,591 42,839\nOther categories 8,724 8,066 5,588\nTotal $ 441,817 $ 420,553 $ 393,247\nOf Walmart U.S.'s total net sales, approximately $65.4 billion, $53.4 billion and $47.8 billion related to eCommerce for fiscal 2024, 2023 and 2022, respectively.\n(Amounts in millions) Fiscal Years Ended January 31,\nWalmart International net sales by market 2024 2023 2022\nMexico and Central America $ 49,726 $ 40,496 $ 35,964\nCanada 22,639 22,300 21,773",
+                    "rerank_score": 0.9982085227966309,
+                    "rerank_rank": 3
+                },
+                {
+                    "chunk_id": "2024_Walmart_Annual_Report_p80_text_2",
+                    "rrf_score": 0.02921395544346364,
+                    "dense_rank": 1,
+                    "bm25_rank": 18,
+                    "company": "Walmart",
+                    "document": "2024_Walmart_Annual_Report.pdf",
+                    "page": 80,
+                    "content": "January 31,\nWalmart International net sales by market 2024 2023 2022\nMexico and Central America $ 49,726 $ 40,496 $ 35,964\nCanada 22,639 22,300 21,773\nChina 17,011 14,711 13,852\nUnited Kingdom — — 3,811\nOther 25,265 23,476 25,559\nTotal $ 114,641 $ 100,983 $ 100,959\nOf Walmart International's total net sales, approximately $24.8 billion, $20.3 billion and $18.5 billion related to eCommerce for fiscal 2024, 2023 and 2022, respectively.\n(Amounts in millions) Fiscal Years Ended January 31,\nSam's Club net sales by merchandise category 2024 2023 2022\nGrocery and consumables $ 56,449 $ 53,027 $ 46,822\nFuel, tobacco and other categories 12,854 14,636 10,751\nHome and apparel 9,263 9,579 9,037\nHealth and wellness 5,005 4,248 3,956\nTechnology, office and entertainment 2,608 2,855 2,990\nTotal $ 86,179 $ 84,345 $ 73,556\nOf Sam's Club's total net sales, approximately $9.9 billion, $8.4 billion and $6.9 billion related to eCommerce for fiscal 2024, 2023 and 2022, respectively.",
+                    "rerank_score": 0.9978705644607544,
+                    "rerank_rank": 4
+                },
+                {
+                    "chunk_id": "2024_Walmart_Annual_Report_p43_text_1",
+                    "rrf_score": 0.030776515151515152,
+                    "dense_rank": 4,
+                    "bm25_rank": 6,
+                    "company": "Walmart",
+                    "document": "2024_Walmart_Annual_Report.pdf",
+                    "page": 43,
+                    "content": "Walmart International Segment\nFiscal Years Ended January 31,\n(Amounts in millions, except unit counts) 2024 2023 2022\nNet sales $ 114,641 $ 100,983 $ 100,959\nPercentage change from comparable period 13.5 % — % (16.8)%\nOperating income $ 4,909 $ 2,965 $ 3,758\nOperating income as a percentage of net sales 4.3 % 2.9 % 3.7 %\nUnit counts at period end 5,402 5,306 5,251\nRetail square feet at period end 274 273 277\nNet sales for the Walmart International segment increased $13.7 billion or 13.5% for fiscal 2024 and were flat for 2023, when compared to the previous fiscal year. For fiscal\n2024, the increase was primarily due to positive comparable sales across our international markets and positive fluctuations in currency exchange rates of $3.0 billion during\nfiscal 2024. For fiscal 2023, net sales benefited from positive comparable sales across all of our international markets, offset by the impacts of a decrease of $5.0 billion related",
+                    "rerank_score": 0.9964722394943237,
+                    "rerank_rank": 5
+                }
+            ]
+        },
+        {
+            "query_id": "Q018",
+            "question": "How much revenue did Apple generate from services in 2024?",
+            "candidate_count": 20,
+            "final_top_k": 5,
+            "reranking_time_seconds": 0.57,
+            "reranked_results": [
+                {
+                    "chunk_id": "2024_Apple_Annual_Report_p38_text_6",
+                    "rrf_score": 0.01639344262295082,
+                    "dense_rank": 1,
+                    "bm25_rank": null,
+                    "company": "Apple",
+                    "document": "2024_Apple_Annual_Report.pdf",
+                    "page": 38,
+                    "content": "t. For third-party applications sold through the App Store, the Company does not obtain control of the product before transferring it to the customer.\nTherefore, the Company accounts for all third-party application–related sales on a net basis by recognizing in Services net sales only the commission it retains.\nNet sales disaggregated by significant products and services for 2024, 2023 and 2022 were as follows (in millions):\n2024 2023 2022\niPhone $ 201,183 $ 200,583 $ 205,489\nMac 29,984 29,357 40,177\niPad 26,694 28,300 29,292\nWearables, Home and Accessories 37,005 39,845 41,241\nServices (1) 96,169 85,200 78,129\nTotal net sales $ 391,035 $ 383,285 $ 394,328\n(1) Services net sales include amortization of the deferred value of services bundled in the sales price of certain products.\nTotal net sales include $7.7 billion of revenue recognized in 2024 that was included in deferred revenue as of September 30, 2023, $8.2 billion of revenue",
+                    "rerank_score": 0.9862186312675476,
+                    "rerank_rank": 1
+                },
+                {
+                    "chunk_id": "2024_Apple_Annual_Report_p38_text_7",
+                    "rrf_score": 0.030776515151515152,
+                    "dense_rank": 4,
+                    "bm25_rank": 6,
+                    "company": "Apple",
+                    "document": "2024_Apple_Annual_Report.pdf",
+                    "page": 38,
+                    "content": "l net sales include $7.7 billion of revenue recognized in 2024 that was included in deferred revenue as of September 30, 2023, $8.2 billion of revenue\nrecognized in 2023 that was included in deferred revenue as of September 24, 2022, and $7.5 billion of revenue recognized in 2022 that was included in\ndeferred revenue as of September 25, 2021.\nApple Inc. | 2024 Form 10-K | 35",
+                    "rerank_score": 0.9801769256591797,
+                    "rerank_rank": 2
+                },
+                {
+                    "chunk_id": "2024_Apple_Annual_Report_p32_text_1",
+                    "rrf_score": 0.015873015873015872,
+                    "dense_rank": 3,
+                    "bm25_rank": null,
+                    "company": "Apple",
+                    "document": "2024_Apple_Annual_Report.pdf",
+                    "page": 32,
+                    "content": "Apple Inc.\nCONSOLIDATED STATEMENTS OF OPERATIONS\n(In millions, except number of shares, which are reflected in thousands, and per-share amounts)\nYears ended\nSeptember 28, September 30, September 24,\n2024 2023 2022\nNet sales:\nProducts $ 294,866 $ 298,085 $ 316,199\nServices 96,169 85,200 78,129\nTotal net sales 391,035 383,285 394,328\nCost of sales:\nProducts 185,233 189,282 201,471\nServices 25,119 24,855 22,075\nTotal cost of sales 210,352 214,137 223,546\nGross margin 180,683 169,148 170,782\nOperating expenses:\nResearch and development 31,370 29,915 26,251\nSelling, general and administrative 26,097 24,932 25,094\nTotal operating expenses 57,467 54,847 51,345\nOperating income 123,216 114,301 119,437\nOther income/(expense), net 269 (565) (334)\nIncome before provision for income taxes 123,485 113,736 119,103\nProvision for income taxes 29,749 16,741 19,300\nNet income $ 93,736 $ 96,995 $ 99,803\nEarnings per share:\nBasic $ 6.11 $ 6.16 $ 6.15\nDiluted $ 6.08 $ 6.13 $ 6.11",
+                    "rerank_score": 0.9309291243553162,
+                    "rerank_rank": 3
+                },
+                {
+                    "chunk_id": "2024_Apple_Annual_Report_p26_text_1",
+                    "rrf_score": 0.016129032258064516,
+                    "dense_rank": 2,
+                    "bm25_rank": null,
+                    "company": "Apple",
+                    "document": "2024_Apple_Annual_Report.pdf",
+                    "page": 26,
+                    "content": "Products and Services Performance\nThe following table shows net sales by category for 2024, 2023 and 2022 (dollars in millions):\n2024 Change 2023 Change 2022\niPhone $ 201,183 — % $ 200,583 (2)% $ 205,489\nMac 29,984 2 % 29,357 (27)% 40,177\niPad 26,694 (6)% 28,300 (3)% 29,292\nWearables, Home and Accessories 37,005 (7)% 39,845 (3)% 41,241\nServices (1) 96,169 13 % 85,200 9 % 78,129\nTotal net sales $ 391,035 2 % $ 383,285 (3)% $ 394,328\n(1) Services net sales include amortization of the deferred value of services bundled in the sales price of certain products.\niPhone\niPhone net sales were relatively flat during 2024 compared to 2023.\nMac\nMac net sales increased during 2024 compared to 2023 due primarily to higher net sales of laptops.\niPad\niPad net sales decreased during 2024 compared to 2023 due primarily to lower net sales of iPad Pro and the entry-level iPad models, partially offset by higher\nnet sales of iPad Air.\nWearables, Home and Accessories",
+                    "rerank_score": 0.8563658595085144,
+                    "rerank_rank": 4
+                },
+                {
+                    "chunk_id": "2024_Apple_Annual_Report_p39_text_1",
+                    "rrf_score": 0.015151515151515152,
+                    "dense_rank": 6,
+                    "bm25_rank": null,
+                    "company": "Apple",
+                    "document": "2024_Apple_Annual_Report.pdf",
+                    "page": 39,
+                    "content": "The Company’s proportion of net sales by disaggregated revenue source was generally consistent for each reportable segment in Note 13, “Segment\nInformation and Geographic Data” for 2024, 2023 and 2022, except in Greater China, where iPhone revenue represented a moderately higher proportion of net\nsales.\nAs of September 28, 2024 and September 30, 2023, the Company had total deferred revenue of $12.8 billion and $12.1 billion, respectively. As of September 28,\n2024, the Company expects 64% of total deferred revenue to be realized in less than a year, 25% within one-to-two years, 9% within two-to-three years and 2%\nin greater than three years.\nNote 3 – Earnings Per Share\nThe following table shows the computation of basic and diluted earnings per share for 2024, 2023 and 2022 (net income in millions and shares in thousands):\n2024 2023 2022\nNumerator:\nNet income $ 93,736 $ 96,995 $ 99,803\nDenominator:\nWeighted-average basic shares outstanding 15,343,783 15,744,231 16,215,963",
+                    "rerank_score": 0.7714522480964661,
+                    "rerank_rank": 5
+                }
+            ]
+        },
+        {
+            "query_id": "Q019",
+            "question": "What was Microsoft's diluted earnings per share in 2024?",
+            "candidate_count": 20,
+            "final_top_k": 5,
+            "reranking_time_seconds": 0.6181,
+            "reranked_results": [
+                {
+                    "chunk_id": "2024_Microsoft_Annual_Report_p65_text_1",
+                    "rrf_score": 0.029551337359792925,
+                    "dense_rank": 1,
+                    "bm25_rank": 16,
+                    "company": "Microsoft",
+                    "document": "2024_Microsoft_Annual_Report.pdf",
+                    "page": 65,
+                    "content": "Following are the details of the purchase price allocated to the intangible assets acquired:\nWeighted\n(In millions, except average life) Amount Average Life\nMarketing-related $ 11,619 24 years\nTechnology-based 9,689 4 years\nCustomer-related 661 4 years\nFair value of intangible assets acquired $ 21,969 15 years\nFollowing is the net impact of the Activision Blizzard acquisition on our consolidated income statements since the date of\nacquisition:\n(In millions)\nYear Ended June 30, 2024\nRevenue $ 5,729\nOperating loss (1,362)\nThe change of Activision Blizzard content from third-party to first-party is reflected in the net impact.\nFollowing are the supplemental consolidated financial results of Microsoft Corporation on an unaudited pro forma basis, as\nif the acquisition had been consummated on July 1, 2022:\n(In millions, except per share amounts)\nYear Ended June 30, 2024 2023\nRevenue $ 247,442 $ 219,790\nNet income 88,308 71,383\nDiluted earnings per share 11.82 9.55",
+                    "rerank_score": 0.9673957824707031,
+                    "rerank_rank": 1
+                },
+                {
+                    "chunk_id": "2024-Nvidia_Annual_Report_p20_text_1",
+                    "rrf_score": 0.028283227848101264,
+                    "dense_rank": 4,
+                    "bm25_rank": 19,
+                    "company": "NVIDIA",
+                    "document": "2024-Nvidia_Annual_Report.pdf",
+                    "page": 20,
+                    "content": "BUSINESS OVERVIEW\nFiscal 2024 was an extraordinary year. Revenue increased 126% year on year to $60.9 billion on the strength of Data\nCenter revenue, driven by higher shipments of the NVIDIA Hopper GPU computing platform for the training and inference\nof LLMs, recommendation engines and generative AI applications, as well as higher shipments of InfiniBand. Gross\nmargin increased year on year to 72.7%. We drove strong operating leverage as operating income increased 681% year\non year to $33.0 billion and diluted earnings per share increased 586% year on year to $11.93.\nFiscal 2024 Results\nDiluted Earnings Per\nRevenue Gross Margin Operating Income Share\n$60.9 billion 72.7% $33.0 billion $11.93\nup 126% year on year up 15.8 points year on year up 681% year on year up 586% year on year\nFiscal 2024 Reportable Segments\nOur two reportable segments are “Compute & Networking” and “Graphics”:\nCompute & Networking Graphics All Other* Consolidated\n$47.4 billion $13.5 billion $60.9 billion",
+                    "rerank_score": 0.9446367025375366,
+                    "rerank_rank": 2
+                },
+                {
+                    "chunk_id": "2024_Microsoft_Annual_Report_p31_text_2",
+                    "rrf_score": 0.016129032258064516,
+                    "dense_rank": 2,
+                    "bm25_rank": null,
+                    "company": "Microsoft",
+                    "document": "2024_Microsoft_Annual_Report.pdf",
+                    "page": 31,
+                    "content": "es, including Surface, HoloLens, and\nPC accessories\nXbox content and services revenue growth Revenue from Xbox content and services, comprising first-\nparty content (such as Activision Blizzard) and third-party\ncontent, including games and in-game content; Xbox Game\nPass and other subscriptions; Xbox Cloud Gaming;\nadvertising; third-party disc royalties; and other cloud\nservices\nSearch and news advertising revenue (ex TAC) growth Revenue from search and news advertising excluding\ntraffic acquisition costs (“TAC”) paid to Bing Ads network\npublishers and news partners\nSUMMARY RESULTS OF OPERATIONS\nPercentage\n(In millions, except percentages and per share amounts) 2024 2023 Change\nRevenue $ 245,122 $ 211,915 16%\nGross margin 171,008 146,052 17%\nOperating income 109,433 88,523 24%\nNet income 88,136 72,361 22%\nDiluted earnings per share 11.80 9.68 22%\nAdjusted gross margin (non-GAAP) 171,008 146,204 17%\nAdjusted operating income (non-GAAP) 109,433 89,694 22%",
+                    "rerank_score": 0.9292802214622498,
+                    "rerank_rank": 3
+                },
+                {
+                    "chunk_id": "2024_Microsoft_Annual_Report_p31_text_3",
+                    "rrf_score": 0.0288981288981289,
+                    "dense_rank": 14,
+                    "bm25_rank": 5,
+                    "company": "Microsoft",
+                    "document": "2024_Microsoft_Annual_Report.pdf",
+                    "page": 31,
+                    "content": "Diluted earnings per share 11.80 9.68 22%\nAdjusted gross margin (non-GAAP) 171,008 146,204 17%\nAdjusted operating income (non-GAAP) 109,433 89,694 22%\nAdjusted net income (non-GAAP) 88,136 73,307 20%\nAdjusted diluted earnings per share (non-GAAP) 11.80 9.81 20%\nAdjusted gross margin, operating income, net income, and diluted earnings per share (“EPS”) are non-GAAP financial\nmeasures. Prior year non-GAAP financial measures exclude the impact of a $1.2 billion charge in the second quarter of\nfiscal year 2023 (“Q2 charge”), which included employee severance expenses, impairment charges resulting from changes\nto our hardware portfolio, and costs related to lease consolidation activities. Refer to the Non-GAAP Financial Measures\nsection below for a reconciliation of our financial results reported in accordance with GAAP to non-GAAP financial results.\nFiscal Year 2024 Compared with Fiscal Year 2023",
+                    "rerank_score": 0.9257754683494568,
+                    "rerank_rank": 4
+                },
+                {
+                    "chunk_id": "2024-Nvidia_Annual_Report_p123_text_1",
+                    "rrf_score": 0.014492753623188406,
+                    "dense_rank": 9,
+                    "bm25_rank": null,
+                    "company": "NVIDIA",
+                    "document": "2024-Nvidia_Annual_Report.pdf",
+                    "page": 123,
+                    "content": "Fiscal Year 2024 Summary\nYear Ended\nJan 28, 2024 Jan 29, 2023 Change\n($ in millions, except per share data)\nRevenue $ 60,922 $ 26,974 Up 126%\nGross margin 72.7 % 56.9 % Up 15.8 pts\nOperating expenses $ 11,329 $ 11,132 Up 2%\nOperating income $ 32,972 $ 4,224 Up 681%\nNet income $ 29,760 $ 4,368 Up 581%\nNet income per diluted share $ 11.93 $ 1.74 Up 586%\nWe specialize in markets where our computing platforms can provide tremendous acceleration for applications. These\nplatforms incorporate processors, interconnects, software, algorithms, systems, and services to deliver unique value. Our\nplatforms address four large markets where our expertise is critical: Data Center, Gaming, Professional Visualization, and\nAutomotive.\nRevenue for fiscal year 2024 was $60.9 billion, up 126% from a year ago.\nData Center revenue for fiscal year 2024 was up 217%. Strong demand was driven by enterprise software and consumer",
+                    "rerank_score": 0.9226832389831543,
+                    "rerank_rank": 5
+                }
+            ]
+        },
+        {
+            "query_id": "Q020",
+            "question": "What was Apple's net income in 2023?",
+            "candidate_count": 20,
+            "final_top_k": 5,
+            "reranking_time_seconds": 0.6067,
+            "reranked_results": [
+                {
+                    "chunk_id": "2024_Apple_Annual_Report_p32_text_1",
+                    "rrf_score": 0.015873015873015872,
+                    "dense_rank": 3,
+                    "bm25_rank": null,
+                    "company": "Apple",
+                    "document": "2024_Apple_Annual_Report.pdf",
+                    "page": 32,
+                    "content": "Apple Inc.\nCONSOLIDATED STATEMENTS OF OPERATIONS\n(In millions, except number of shares, which are reflected in thousands, and per-share amounts)\nYears ended\nSeptember 28, September 30, September 24,\n2024 2023 2022\nNet sales:\nProducts $ 294,866 $ 298,085 $ 316,199\nServices 96,169 85,200 78,129\nTotal net sales 391,035 383,285 394,328\nCost of sales:\nProducts 185,233 189,282 201,471\nServices 25,119 24,855 22,075\nTotal cost of sales 210,352 214,137 223,546\nGross margin 180,683 169,148 170,782\nOperating expenses:\nResearch and development 31,370 29,915 26,251\nSelling, general and administrative 26,097 24,932 25,094\nTotal operating expenses 57,467 54,847 51,345\nOperating income 123,216 114,301 119,437\nOther income/(expense), net 269 (565) (334)\nIncome before provision for income taxes 123,485 113,736 119,103\nProvision for income taxes 29,749 16,741 19,300\nNet income $ 93,736 $ 96,995 $ 99,803\nEarnings per share:\nBasic $ 6.11 $ 6.16 $ 6.15\nDiluted $ 6.08 $ 6.13 $ 6.11",
+                    "rerank_score": 0.9967562556266785,
+                    "rerank_rank": 1
+                },
+                {
+                    "chunk_id": "2024_Apple_Annual_Report_p33_text_1",
+                    "rrf_score": 0.032266458495966696,
+                    "dense_rank": 1,
+                    "bm25_rank": 3,
+                    "company": "Apple",
+                    "document": "2024_Apple_Annual_Report.pdf",
+                    "page": 33,
+                    "content": "Apple Inc.\nCONSOLIDATED STATEMENTS OF COMPREHENSIVE INCOME\n(In millions)\nYears ended\nSeptember 28, September 30, September 24,\n2024 2023 2022\nNet income $ 93,736 $ 96,995 $ 99,803\nOther comprehensive income/(loss):\nChange in foreign currency translation, net of tax 395 (765) (1,511)\nChange in unrealized gains/losses on derivative instruments, net of tax:\nChange in fair value of derivative instruments (832) 323 3,212\nAdjustment for net (gains)/losses realized and included in net income (1,337) (1,717) (1,074)\nTotal change in unrealized gains/losses on derivative instruments (2,169) (1,394) 2,138\nChange in unrealized gains/losses on marketable debt securities, net of tax:\nChange in fair value of marketable debt securities 5,850 1,563 (12,104)\nAdjustment for net (gains)/losses realized and included in net income 204 253 205\nTotal change in unrealized gains/losses on marketable debt securities 6,054 1,816 (11,899)\nTotal other comprehensive income/(loss) 4,280 (343) (11,272)",
+                    "rerank_score": 0.9950183629989624,
+                    "rerank_rank": 2
+                },
+                {
+                    "chunk_id": "2024_Apple_Annual_Report_p36_text_1",
+                    "rrf_score": 0.014925373134328358,
+                    "dense_rank": 7,
+                    "bm25_rank": null,
+                    "company": "Apple",
+                    "document": "2024_Apple_Annual_Report.pdf",
+                    "page": 36,
+                    "content": "Apple Inc.\nCONSOLIDATED STATEMENTS OF CASH FLOWS\n(In millions)\nYears ended\nSeptember 28, September 30, September 24,\n2024 2023 2022\nCash, cash equivalents, and restricted cash and cash equivalents, beginning balances $ 30,737 $ 24,977 $ 35,929\nOperating activities:\nNet income 93,736 96,995 99,803\nAdjustments to reconcile net income to cash generated by operating activities:\nDepreciation and amortization 11,445 11,519 11,104\nShare-based compensation expense 11,688 10,833 9,038\nOther (2,266) (2,227) 1,006\nChanges in operating assets and liabilities:\nAccounts receivable, net (3,788) (1,688) (1,823)\nVendor non-trade receivables (1,356) 1,271 (7,520)\nInventories (1,046) (1,618) 1,484\nOther current and non-current assets (11,731) (5,684) (6,499)\nAccounts payable 6,020 (1,889) 9,448\nOther current and non-current liabilities 15,552 3,031 6,110\nCash generated by operating activities 118,254 110,543 122,151\nInvesting activities:\nPurchases of marketable securities (48,656) (29,513) (76,923)",
+                    "rerank_score": 0.9860922694206238,
+                    "rerank_rank": 3
+                },
+                {
+                    "chunk_id": "2024_Apple_Annual_Report_p38_text_7",
+                    "rrf_score": 0.03177805800756621,
+                    "dense_rank": 5,
+                    "bm25_rank": 1,
+                    "company": "Apple",
+                    "document": "2024_Apple_Annual_Report.pdf",
+                    "page": 38,
+                    "content": "l net sales include $7.7 billion of revenue recognized in 2024 that was included in deferred revenue as of September 30, 2023, $8.2 billion of revenue\nrecognized in 2023 that was included in deferred revenue as of September 24, 2022, and $7.5 billion of revenue recognized in 2022 that was included in\ndeferred revenue as of September 25, 2021.\nApple Inc. | 2024 Form 10-K | 35",
+                    "rerank_score": 0.9824017882347107,
+                    "rerank_rank": 4
+                },
+                {
+                    "chunk_id": "2024_Apple_Annual_Report_p50_text_2",
+                    "rrf_score": 0.014705882352941176,
+                    "dense_rank": 8,
+                    "bm25_rank": null,
+                    "company": "Apple",
+                    "document": "2024_Apple_Annual_Report.pdf",
+                    "page": 50,
+                    "content": "ment expense (31,370) (29,915) (26,251)\nOther corporate expenses, net (1) (7,458) (6,672) (7,207)\nTotal operating income $ 123,216 $ 114,301 $ 119,437\n(1) Includes general and administrative compensation costs, various nonrecurring charges, and other separately managed costs.\nThe following tables show net sales for 2024, 2023 and 2022 and long-lived assets as of September 28, 2024 and September 30, 2023 for countries that\nindividually accounted for 10% or more of the respective totals, as well as aggregate amounts for the remaining countries (in millions):\n2024 2023 2022\nNet sales:\nU.S. $ 142,196 $ 138,573 $ 147,859\nChina (1) 66,952 72,559 74,200\nOther countries 181,887 172,153 172,269\nTotal net sales $ 391,035 $ 383,285 $ 394,328\n2024 2023\nLong-lived assets:\nU.S. $ 35,664 $ 33,276\nChina (1) 4,797 5,778\nOther countries 5,219 4,661\nTotal long-lived assets $ 45,680 $ 43,715\n(1) China includes Hong Kong and Taiwan.\nApple Inc. | 2024 Form 10-K | 47",
+                    "rerank_score": 0.9755580425262451,
+                    "rerank_rank": 5
+                }
+            ]
+        },
+        {
+            "query_id": "Q021",
+            "question": "What was Apple's total net sales in 2023?",
+            "candidate_count": 20,
+            "final_top_k": 5,
+            "reranking_time_seconds": 0.6129,
+            "reranked_results": [
+                {
+                    "chunk_id": "2024_Apple_Annual_Report_p32_text_1",
+                    "rrf_score": 0.0304147465437788,
+                    "dense_rank": 2,
+                    "bm25_rank": 10,
+                    "company": "Apple",
+                    "document": "2024_Apple_Annual_Report.pdf",
+                    "page": 32,
+                    "content": "Apple Inc.\nCONSOLIDATED STATEMENTS OF OPERATIONS\n(In millions, except number of shares, which are reflected in thousands, and per-share amounts)\nYears ended\nSeptember 28, September 30, September 24,\n2024 2023 2022\nNet sales:\nProducts $ 294,866 $ 298,085 $ 316,199\nServices 96,169 85,200 78,129\nTotal net sales 391,035 383,285 394,328\nCost of sales:\nProducts 185,233 189,282 201,471\nServices 25,119 24,855 22,075\nTotal cost of sales 210,352 214,137 223,546\nGross margin 180,683 169,148 170,782\nOperating expenses:\nResearch and development 31,370 29,915 26,251\nSelling, general and administrative 26,097 24,932 25,094\nTotal operating expenses 57,467 54,847 51,345\nOperating income 123,216 114,301 119,437\nOther income/(expense), net 269 (565) (334)\nIncome before provision for income taxes 123,485 113,736 119,103\nProvision for income taxes 29,749 16,741 19,300\nNet income $ 93,736 $ 96,995 $ 99,803\nEarnings per share:\nBasic $ 6.11 $ 6.16 $ 6.15\nDiluted $ 6.08 $ 6.13 $ 6.11",
+                    "rerank_score": 0.99806147813797,
+                    "rerank_rank": 1
+                },
+                {
+                    "chunk_id": "2024_Apple_Annual_Report_p38_text_6",
+                    "rrf_score": 0.032266458495966696,
+                    "dense_rank": 1,
+                    "bm25_rank": 3,
+                    "company": "Apple",
+                    "document": "2024_Apple_Annual_Report.pdf",
+                    "page": 38,
+                    "content": "t. For third-party applications sold through the App Store, the Company does not obtain control of the product before transferring it to the customer.\nTherefore, the Company accounts for all third-party application–related sales on a net basis by recognizing in Services net sales only the commission it retains.\nNet sales disaggregated by significant products and services for 2024, 2023 and 2022 were as follows (in millions):\n2024 2023 2022\niPhone $ 201,183 $ 200,583 $ 205,489\nMac 29,984 29,357 40,177\niPad 26,694 28,300 29,292\nWearables, Home and Accessories 37,005 39,845 41,241\nServices (1) 96,169 85,200 78,129\nTotal net sales $ 391,035 $ 383,285 $ 394,328\n(1) Services net sales include amortization of the deferred value of services bundled in the sales price of certain products.\nTotal net sales include $7.7 billion of revenue recognized in 2024 that was included in deferred revenue as of September 30, 2023, $8.2 billion of revenue",
+                    "rerank_score": 0.9903210997581482,
+                    "rerank_rank": 2
+                },
+                {
+                    "chunk_id": "2024_Apple_Annual_Report_p50_text_2",
+                    "rrf_score": 0.030536130536130537,
+                    "dense_rank": 6,
+                    "bm25_rank": 5,
+                    "company": "Apple",
+                    "document": "2024_Apple_Annual_Report.pdf",
+                    "page": 50,
+                    "content": "ment expense (31,370) (29,915) (26,251)\nOther corporate expenses, net (1) (7,458) (6,672) (7,207)\nTotal operating income $ 123,216 $ 114,301 $ 119,437\n(1) Includes general and administrative compensation costs, various nonrecurring charges, and other separately managed costs.\nThe following tables show net sales for 2024, 2023 and 2022 and long-lived assets as of September 28, 2024 and September 30, 2023 for countries that\nindividually accounted for 10% or more of the respective totals, as well as aggregate amounts for the remaining countries (in millions):\n2024 2023 2022\nNet sales:\nU.S. $ 142,196 $ 138,573 $ 147,859\nChina (1) 66,952 72,559 74,200\nOther countries 181,887 172,153 172,269\nTotal net sales $ 391,035 $ 383,285 $ 394,328\n2024 2023\nLong-lived assets:\nU.S. $ 35,664 $ 33,276\nChina (1) 4,797 5,778\nOther countries 5,219 4,661\nTotal long-lived assets $ 45,680 $ 43,715\n(1) China includes Hong Kong and Taiwan.\nApple Inc. | 2024 Form 10-K | 47",
+                    "rerank_score": 0.9832029342651367,
+                    "rerank_rank": 3
+                },
+                {
+                    "chunk_id": "2024_Apple_Annual_Report_p26_text_1",
+                    "rrf_score": 0.028531243721117136,
+                    "dense_rank": 3,
+                    "bm25_rank": 19,
+                    "company": "Apple",
+                    "document": "2024_Apple_Annual_Report.pdf",
+                    "page": 26,
+                    "content": "Products and Services Performance\nThe following table shows net sales by category for 2024, 2023 and 2022 (dollars in millions):\n2024 Change 2023 Change 2022\niPhone $ 201,183 — % $ 200,583 (2)% $ 205,489\nMac 29,984 2 % 29,357 (27)% 40,177\niPad 26,694 (6)% 28,300 (3)% 29,292\nWearables, Home and Accessories 37,005 (7)% 39,845 (3)% 41,241\nServices (1) 96,169 13 % 85,200 9 % 78,129\nTotal net sales $ 391,035 2 % $ 383,285 (3)% $ 394,328\n(1) Services net sales include amortization of the deferred value of services bundled in the sales price of certain products.\niPhone\niPhone net sales were relatively flat during 2024 compared to 2023.\nMac\nMac net sales increased during 2024 compared to 2023 due primarily to higher net sales of laptops.\niPad\niPad net sales decreased during 2024 compared to 2023 due primarily to lower net sales of iPad Pro and the entry-level iPad models, partially offset by higher\nnet sales of iPad Air.\nWearables, Home and Accessories",
+                    "rerank_score": 0.980529248714447,
+                    "rerank_rank": 4
+                },
+                {
+                    "chunk_id": "2024_Apple_Annual_Report_p38_text_7",
+                    "rrf_score": 0.0315136476426799,
+                    "dense_rank": 5,
+                    "bm25_rank": 2,
+                    "company": "Apple",
+                    "document": "2024_Apple_Annual_Report.pdf",
+                    "page": 38,
+                    "content": "l net sales include $7.7 billion of revenue recognized in 2024 that was included in deferred revenue as of September 30, 2023, $8.2 billion of revenue\nrecognized in 2023 that was included in deferred revenue as of September 24, 2022, and $7.5 billion of revenue recognized in 2022 that was included in\ndeferred revenue as of September 25, 2021.\nApple Inc. | 2024 Form 10-K | 35",
+                    "rerank_score": 0.9797620177268982,
+                    "rerank_rank": 5
+                }
+            ]
+        },
+        {
+            "query_id": "Q022",
+            "question": "What was Walmart's operating cash flow in fiscal 2023?",
+            "candidate_count": 20,
+            "final_top_k": 5,
+            "reranking_time_seconds": 0.5708,
+            "reranked_results": [
+                {
+                    "chunk_id": "2024_Walmart_Annual_Report_p58_text_1",
+                    "rrf_score": 0.01639344262295082,
+                    "dense_rank": 1,
+                    "bm25_rank": null,
+                    "company": "Walmart",
+                    "document": "2024_Walmart_Annual_Report.pdf",
+                    "page": 58,
+                    "content": "Walmart Inc.\nConsolidated Statements of Cash Flows\nFiscal Years Ended January 31,\n(Amounts in millions) 2024 2023 2022\nCash flows from operating activities:\nConsolidated net income $ 16,270 $ 11,292 $ 13,940\nAdjustments to reconcile consolidated net income to net cash provided by operating activities:\nDepreciation and amortization 11,853 10,945 10,658\nNet unrealized and realized (gains) and losses 3,193 1,683 2,440\nLosses on disposal of business operations — — 433\nDeferred income taxes (175) 449 (755)\nLoss on extinguishment of debt — — 2,410\nOther operating activities 2,642 1,919 1,652\nChanges in certain assets and liabilities, net of effects of acquisitions and dispositions:\nReceivables, net (797) 240 (1,796)\nInventories 2,017 (528) (11,764)\nAccounts payable 2,515 (1,425) 5,520\nAccrued liabilities (1,324) 4,393 1,404\nAccrued income taxes (468) (127) 39\nNet cash provided by operating activities 35,726 28,841 24,181\nCash flows from investing activities:",
+                    "rerank_score": 0.9943219423294067,
+                    "rerank_rank": 1
+                },
+                {
+                    "chunk_id": "2024_Walmart_Annual_Report_p54_text_1",
+                    "rrf_score": 0.015873015873015872,
+                    "dense_rank": 3,
+                    "bm25_rank": null,
+                    "company": "Walmart",
+                    "document": "2024_Walmart_Annual_Report.pdf",
+                    "page": 54,
+                    "content": "Walmart Inc.\nConsolidated Statements of Income\nFiscal Years Ended January 31,\n(Amounts in millions, except per share data) 2024 2023 2022\nRevenues:\nNet sales $ 642,637 $ 605,881 $ 567,762\nMembership and other income 5,488 5,408 4,992\nTotal revenues 648,125 611,289 572,754\nCosts and expenses:\nCost of sales 490,142 463,721 429,000\nOperating, selling, general and administrative expenses 130,971 127,140 117,812\nOperating income 27,012 20,428 25,942\nInterest:\nDebt 2,259 1,787 1,674\nFinance lease 424 341 320\nInterest income (546) (254) (158)\nInterest, net 2,137 1,874 1,836\nLoss on extinguishment of debt — — 2,410\nOther (gains) and losses 3,027 1,538 3,000\nIncome before income taxes 21,848 17,016 18,696\nProvision for income taxes 5,578 5,724 4,756\nConsolidated net income 16,270 11,292 13,940\nConsolidated net (income) loss attributable to noncontrolling interest (759) 388 (267)\nConsolidated net income attributable to Walmart $ 15,511 $ 11,680 $ 13,673\nNet income per common share:",
+                    "rerank_score": 0.9845371246337891,
+                    "rerank_rank": 2
+                },
+                {
+                    "chunk_id": "2024_Walmart_Annual_Report_p42_text_3",
+                    "rrf_score": 0.015151515151515152,
+                    "dense_rank": 6,
+                    "bm25_rank": null,
+                    "company": "Walmart",
+                    "document": "2024_Walmart_Annual_Report.pdf",
+                    "page": 42,
+                    "content": "omparable sales increase 5.5 % 7.0 % 6.4 %\nOperating income $ 22,154 $ 20,620 $ 21,587\nOperating income as a percentage of net sales 5.0 % 4.9 % 5.5 %\nUnit counts at period end 4,615 4,717 4,742\nRetail square feet at period end 699 702 703\nNet sales for the Walmart U.S. segment increased $21.3 billion or 5.1% and $27.3 billion or 6.9% for fiscal 2024 and 2023, respectively, when compared to the previous fiscal\nyear. The increases in net sales were primarily due to increases in comparable sales of 5.5% and 7.0% for fiscal 2024 and 2023, respectively. Comparable sales in fiscal 2024\nwere driven by growth in transactions combined with growth in average ticket, including strong sales in grocery and health and wellness. Comparable sales in fiscal 2023 were\ndriven by growth in average ticket, including strong food sales and higher inflation impacts in certain merchandise categories, as well as growth in transactions. Walmart U.S.",
+                    "rerank_score": 0.9826666116714478,
+                    "rerank_rank": 3
+                },
+                {
+                    "chunk_id": "2024_Walmart_Annual_Report_p42_text_2",
+                    "rrf_score": 0.015384615384615385,
+                    "dense_rank": 5,
+                    "bm25_rank": null,
+                    "company": "Walmart",
+                    "document": "2024_Walmart_Annual_Report.pdf",
+                    "page": 42,
+                    "content": "atutory rate. The reconciliation from the U.S. statutory rate to the effective income tax rates for fiscal 2024, 2023 and\n2022 is presented in Note 9.\nAs a result of the factors discussed above, we reported $16.3 billion and $11.3 billion of consolidated net income for fiscal 2024 and 2023, respectively, which represents an\nincrease of $5.0 billion and a decrease of $2.6 billion for fiscal 2024 and 2023, respectively, when compared to the previous fiscal year. Diluted net income per common share\nattributable to Walmart (\"EPS\") was $1.91, $1.42 and $1.62 for fiscal 2024, 2023 and 2022, respectively.\nWalmart U.S. Segment\nFiscal Years Ended January 31,\n(Amounts in millions, except unit counts) 2024 2023 2022\nNet sales $ 441,817 $ 420,553 $ 393,247\nPercentage change from comparable period 5.1 % 6.9 % 6.3 %\nCalendar comparable sales increase 5.5 % 7.0 % 6.4 %\nOperating income $ 22,154 $ 20,620 $ 21,587\nOperating income as a percentage of net sales 5.0 % 4.9 % 5.5 %",
+                    "rerank_score": 0.9736437797546387,
+                    "rerank_rank": 4
+                },
+                {
+                    "chunk_id": "2024_Walmart_Annual_Report_p43_text_1",
+                    "rrf_score": 0.014492753623188406,
+                    "dense_rank": 9,
+                    "bm25_rank": null,
+                    "company": "Walmart",
+                    "document": "2024_Walmart_Annual_Report.pdf",
+                    "page": 43,
+                    "content": "Walmart International Segment\nFiscal Years Ended January 31,\n(Amounts in millions, except unit counts) 2024 2023 2022\nNet sales $ 114,641 $ 100,983 $ 100,959\nPercentage change from comparable period 13.5 % — % (16.8)%\nOperating income $ 4,909 $ 2,965 $ 3,758\nOperating income as a percentage of net sales 4.3 % 2.9 % 3.7 %\nUnit counts at period end 5,402 5,306 5,251\nRetail square feet at period end 274 273 277\nNet sales for the Walmart International segment increased $13.7 billion or 13.5% for fiscal 2024 and were flat for 2023, when compared to the previous fiscal year. For fiscal\n2024, the increase was primarily due to positive comparable sales across our international markets and positive fluctuations in currency exchange rates of $3.0 billion during\nfiscal 2024. For fiscal 2023, net sales benefited from positive comparable sales across all of our international markets, offset by the impacts of a decrease of $5.0 billion related",
+                    "rerank_score": 0.9677519202232361,
+                    "rerank_rank": 5
+                }
+            ]
+        },
+        {
+            "query_id": "Q023",
+            "question": "How many employees did Alphabet report for 2024?",
+            "candidate_count": 20,
+            "final_top_k": 5,
+            "reranking_time_seconds": 0.5526,
+            "reranked_results": [
+                {
+                    "chunk_id": "2024_Alphabet_Annual_Report_p14_text_4",
+                    "rrf_score": 0.015873015873015872,
+                    "dense_rank": 3,
+                    "bm25_rank": null,
+                    "company": "Alphabet",
+                    "document": "2024_Alphabet_Annual_Report.pdf",
+                    "page": 14,
+                    "content": "try-leading benefits and programs\nto take care of the diverse needs of our employees and their families, including opportunities for career growth and\ndevelopment, resources to support their financial health, and access to excellent healthcare choices. Our competitive\ncompensation programs help us to attract and retain key talent, and we will continue to invest in recruiting talented people\nto technical and non-technical roles, and rewarding them well. We provide a variety of high quality training and support to\nmanagers to build and strengthen their capabilities-–ranging from courses for new managers, to learning resources that\nhelp them provide feedback and manage performance, to coaching and individual support.\nAs of December 31, 2024, Alphabet had 183,323 employees. We have work councils and statutory employee representation\nobligations in certain countries, and we are committed to supporting protected labor rights, maintaining an open culture,",
+                    "rerank_score": 0.9885695576667786,
+                    "rerank_rank": 1
+                },
+                {
+                    "chunk_id": "2024_Alphabet_Annual_Report_p58_text_1",
+                    "rrf_score": 0.01639344262295082,
+                    "dense_rank": 1,
+                    "bm25_rank": null,
+                    "company": "Alphabet",
+                    "document": "2024_Alphabet_Annual_Report.pdf",
+                    "page": 58,
+                    "content": "Part I Part II Part III Part IV\nAlphabet Inc.\nConsolidated Statements of Income\nYear Ended December 31,\n(in millions, except per share amounts) 2022 2023 2024\nRevenues $ 282,836 $ 307,394 $ 350,018\nCosts and expenses:\nCost of revenues 126,203 133,332 146,306\nResearch and development 39,500 45,427 49,326\nSales and marketing 26,567 27,917 27,808\nGeneral and administrative 15,724 16,425 14,188\nTotal costs and expenses 207,994 223,101 237,628\nIncome from operations 74,842 84,293 112,390\nOther income (expense), net (3,514) 1,424 7,425\nIncome before income taxes 71,328 85,717 119,815\nProvision for income taxes 11,356 11,922 19,697\nNet income $ 59,972 $ 73,795 $ 100,118\nBasic net income per share (Note 12) $ 4.59 $ 5.84 $ 8.13\nDiluted net income per share (Note 12) $ 4.56 $ 5.80 $ 8.04\nSee accompanying notes.\n50 Alphabet 2024 Annual Report",
+                    "rerank_score": 0.9095842242240906,
+                    "rerank_rank": 2
+                },
+                {
+                    "chunk_id": "2024_Alphabet_Annual_Report_p70_text_4",
+                    "rrf_score": 0.027972027972027972,
+                    "dense_rank": 6,
+                    "bm25_rank": 18,
+                    "company": "Alphabet",
+                    "document": "2024_Alphabet_Annual_Report.pdf",
+                    "page": 70,
+                    "content": "bscriptions, platforms, and\ndevices. Total deferred revenue as of December 31, 2023 was $5.0 billion, of which $3.9 billion was recognized as revenues\nfor the year ended December 31, 2024. Total deferred revenue as of December 31, 2024 was $6.0 billion.\n62 Alphabet 2024 Annual Report",
+                    "rerank_score": 0.8575539588928223,
+                    "rerank_rank": 3
+                },
+                {
+                    "chunk_id": "2024_Alphabet_Annual_Report_p60_text_2",
+                    "rrf_score": 0.015384615384615385,
+                    "dense_rank": 5,
+                    "bm25_rank": null,
+                    "company": "Alphabet",
+                    "document": "2024_Alphabet_Annual_Report.pdf",
+                    "page": 60,
+                    "content": "39 0 0 0 0\nStock-based compensation 0 22,578 0 0 22,578\nTax withholding related to vesting of\nrestricted stock units and other 0 (10,164) 0 9 (10,155)\nRepurchases of stock (528) (4,064) 0 (58,120) (62,184)\nNet income 0 0 0 73,795 73,795\nOther comprehensive income (loss) 0 0 3,201 0 3,201\nBalance as of December 31, 2023 12,460 76,534 (4,402) 211,247 283,379\nStock issued 130 0 0 0 0\nStock-based compensation 0 22,937 0 0 22,937\nTax withholding related to vesting of\nrestricted stock units and other 0 (12,507) 0 (16) (12,523)\nRepurchases of stock (379) (3,359) 0 (58,688) (62,047)\nDividends and dividend equivalents declared\n($0.60 per share) 0 41 0 (7,577) (7,536)\nSale of interest in consolidated entities 0 1,154 0 0 1,154\nNet income 0 0 0 100,118 100,118\nOther comprehensive income (loss) 0 0 (398) 0 (398)\nBalance as of December 31, 2024 12,211 $ 84,800 $ (4,800) $ 245,084 $ 325,084\nSee accompanying notes.\n52 Alphabet 2024 Annual Report",
+                    "rerank_score": 0.8319458365440369,
+                    "rerank_rank": 4
+                },
+                {
+                    "chunk_id": "2024_Alphabet_Annual_Report_p57_text_3",
+                    "rrf_score": 0.016129032258064516,
+                    "dense_rank": 2,
+                    "bm25_rank": null,
+                    "company": "Alphabet",
+                    "document": "2024_Alphabet_Annual_Report.pdf",
+                    "page": 57,
+                    "content": ",534 84,800\nAccumulated other comprehensive income (loss) (4,402) (4,800)\nRetained earnings 211,247 245,084\nTotal stockholders’ equity 283,379 325,084\nTotal liabilities and stockholders’ equity $ 402,392 $ 450,256\nSee accompanying notes.\nAlphabet 2024 Annual Report 49",
+                    "rerank_score": 0.8016546368598938,
+                    "rerank_rank": 5
+                }
+            ]
+        },
+        {
+            "query_id": "Q024",
+            "question": "What was Microsoft's gross margin in 2024?",
+            "candidate_count": 20,
+            "final_top_k": 5,
+            "reranking_time_seconds": 0.5087,
+            "reranked_results": [
+                {
+                    "chunk_id": "2024-Nvidia_Annual_Report_p20_text_1",
+                    "rrf_score": 0.015873015873015872,
+                    "dense_rank": 3,
+                    "bm25_rank": null,
+                    "company": "NVIDIA",
+                    "document": "2024-Nvidia_Annual_Report.pdf",
+                    "page": 20,
+                    "content": "BUSINESS OVERVIEW\nFiscal 2024 was an extraordinary year. Revenue increased 126% year on year to $60.9 billion on the strength of Data\nCenter revenue, driven by higher shipments of the NVIDIA Hopper GPU computing platform for the training and inference\nof LLMs, recommendation engines and generative AI applications, as well as higher shipments of InfiniBand. Gross\nmargin increased year on year to 72.7%. We drove strong operating leverage as operating income increased 681% year\non year to $33.0 billion and diluted earnings per share increased 586% year on year to $11.93.\nFiscal 2024 Results\nDiluted Earnings Per\nRevenue Gross Margin Operating Income Share\n$60.9 billion 72.7% $33.0 billion $11.93\nup 126% year on year up 15.8 points year on year up 681% year on year up 586% year on year\nFiscal 2024 Reportable Segments\nOur two reportable segments are “Compute & Networking” and “Graphics”:\nCompute & Networking Graphics All Other* Consolidated\n$47.4 billion $13.5 billion $60.9 billion",
+                    "rerank_score": 0.923372745513916,
+                    "rerank_rank": 1
+                },
+                {
+                    "chunk_id": "2024-Nvidia_Annual_Report_p123_text_1",
+                    "rrf_score": 0.016129032258064516,
+                    "dense_rank": 2,
+                    "bm25_rank": null,
+                    "company": "NVIDIA",
+                    "document": "2024-Nvidia_Annual_Report.pdf",
+                    "page": 123,
+                    "content": "Fiscal Year 2024 Summary\nYear Ended\nJan 28, 2024 Jan 29, 2023 Change\n($ in millions, except per share data)\nRevenue $ 60,922 $ 26,974 Up 126%\nGross margin 72.7 % 56.9 % Up 15.8 pts\nOperating expenses $ 11,329 $ 11,132 Up 2%\nOperating income $ 32,972 $ 4,224 Up 681%\nNet income $ 29,760 $ 4,368 Up 581%\nNet income per diluted share $ 11.93 $ 1.74 Up 586%\nWe specialize in markets where our computing platforms can provide tremendous acceleration for applications. These\nplatforms incorporate processors, interconnects, software, algorithms, systems, and services to deliver unique value. Our\nplatforms address four large markets where our expertise is critical: Data Center, Gaming, Professional Visualization, and\nAutomotive.\nRevenue for fiscal year 2024 was $60.9 billion, up 126% from a year ago.\nData Center revenue for fiscal year 2024 was up 217%. Strong demand was driven by enterprise software and consumer",
+                    "rerank_score": 0.9162770509719849,
+                    "rerank_rank": 2
+                },
+                {
+                    "chunk_id": "2024_Microsoft_Annual_Report_p31_text_2",
+                    "rrf_score": 0.01639344262295082,
+                    "dense_rank": 1,
+                    "bm25_rank": null,
+                    "company": "Microsoft",
+                    "document": "2024_Microsoft_Annual_Report.pdf",
+                    "page": 31,
+                    "content": "es, including Surface, HoloLens, and\nPC accessories\nXbox content and services revenue growth Revenue from Xbox content and services, comprising first-\nparty content (such as Activision Blizzard) and third-party\ncontent, including games and in-game content; Xbox Game\nPass and other subscriptions; Xbox Cloud Gaming;\nadvertising; third-party disc royalties; and other cloud\nservices\nSearch and news advertising revenue (ex TAC) growth Revenue from search and news advertising excluding\ntraffic acquisition costs (“TAC”) paid to Bing Ads network\npublishers and news partners\nSUMMARY RESULTS OF OPERATIONS\nPercentage\n(In millions, except percentages and per share amounts) 2024 2023 Change\nRevenue $ 245,122 $ 211,915 16%\nGross margin 171,008 146,052 17%\nOperating income 109,433 88,523 24%\nNet income 88,136 72,361 22%\nDiluted earnings per share 11.80 9.68 22%\nAdjusted gross margin (non-GAAP) 171,008 146,204 17%\nAdjusted operating income (non-GAAP) 109,433 89,694 22%",
+                    "rerank_score": 0.8968181014060974,
+                    "rerank_rank": 3
+                },
+                {
+                    "chunk_id": "2024_Apple_Annual_Report_p27_text_1",
+                    "rrf_score": 0.029827662395050816,
+                    "dense_rank": 13,
+                    "bm25_rank": 2,
+                    "company": "Apple",
+                    "document": "2024_Apple_Annual_Report.pdf",
+                    "page": 27,
+                    "content": "Gross Margin\nProducts and Services gross margin and gross margin percentage for 2024, 2023 and 2022 were as follows (dollars in millions):\n2024 2023 2022\nGross margin:\nProducts $ 109,633 $ 108,803 $ 114,728\nServices 71,050 60,345 56,054\nTotal gross margin $ 180,683 $ 169,148 $ 170,782\nGross margin percentage:\nProducts 37.2 % 36.5 % 36.3 %\nServices 73.9 % 70.8 % 71.7 %\nTotal gross margin percentage 46.2 % 44.1 % 43.3 %\nProducts Gross Margin\nProducts gross margin and Products gross margin percentage increased during 2024 compared to 2023 due to cost savings, partially offset by a different\nProducts mix and the weakness in foreign currencies relative to the U.S. dollar.\nServices Gross Margin\nServices gross margin increased during 2024 compared to 2023 due primarily to higher Services net sales.\nServices gross margin percentage increased during 2024 compared to 2023 due to a different Services mix.",
+                    "rerank_score": 0.6886807084083557,
+                    "rerank_rank": 4
+                },
+                {
+                    "chunk_id": "2024_Microsoft_Annual_Report_p27_text_3",
+                    "rrf_score": 0.015625,
+                    "dense_rank": 4,
+                    "bm25_rank": null,
+                    "company": "Microsoft",
+                    "document": "2024_Microsoft_Annual_Report.pdf",
+                    "page": 27,
+                    "content": "to compensating employees;\nsupporting and investing in our cloud-based services, including datacenter operations; designing, manufacturing, marketing,\nand selling our other products and services; and income taxes.\nHighlights from fiscal year 2024 compared with fiscal year 2023 included:\n• Microsoft Cloud revenue increased 23% to $137.4 billion.\n• Office Commercial products and cloud services revenue increased 14% driven by Office 365 Commercial\ngrowth of 16%.\n• Office Consumer products and cloud services revenue increased 4% and Microsoft 365 Consumer subscribers\ngrew to 82.5 million.\n• LinkedIn revenue increased 9%.\n• Dynamics products and cloud services revenue increased 19% driven by Dynamics 365 growth of 24%.\n• Server products and cloud services revenue increased 22% driven by Azure and other cloud services growth\nof 30%.\n• Windows revenue increased 8% with Windows original equipment manufacturer licensing (“Windows OEM”)",
+                    "rerank_score": 0.6693991422653198,
+                    "rerank_rank": 5
+                }
+            ]
+        },
+        {
+            "query_id": "Q025",
+            "question": "What was NVIDIA's total assets in 2023?",
+            "candidate_count": 20,
+            "final_top_k": 5,
+            "reranking_time_seconds": 0.5911,
+            "reranked_results": [
+                {
+                    "chunk_id": "2024-Nvidia_Annual_Report_p139_text_1",
+                    "rrf_score": 0.031099324975891997,
+                    "dense_rank": 1,
+                    "bm25_rank": 8,
+                    "company": "NVIDIA",
+                    "document": "2024-Nvidia_Annual_Report.pdf",
+                    "page": 139,
+                    "content": "NVIDIA Corporation and Subsidiaries\nConsolidated Balance Sheets\n(In millions, except par value)\nJan 28, 2024 Jan 29, 2023\nAssets\nCurrent assets:\nCash and cash equivalents $ 7,280 $ 3,389\nMarketable securities 18,704 9,907\nAccounts receivable, net 9,999 3,827\nInventories 5,282 5,159\nPrepaid expenses and other current assets 3,080 791\nTotal current assets 44,345 23,073\nProperty and equipment, net 3,914 3,807\nOperating lease assets 1,346 1,038\nGoodwill 4,430 4,372\nIntangible assets, net 1,112 1,676\nDeferred income tax assets 6,081 3,396\nOther assets 4,500 3,820\nTotal assets $ 65,728 $ 41,182\nLiabilities and Shareholders' Equity\nCurrent liabilities:\nAccounts payable $ 2,699 $ 1,193\nAccrued and other current liabilities 6,682 4,120\nShort-term debt 1,250 1,250\nTotal current liabilities 10,631 6,563\nLong-term debt 8,459 9,703\nLong-term operating lease liabilities 1,119 902\nOther long-term liabilities 2,541 1,913\nTotal liabilities 22,750 19,081\nCommitments and contingencies - see Note 13",
+                    "rerank_score": 0.9897929430007935,
+                    "rerank_rank": 1
+                },
+                {
+                    "chunk_id": "2024-Nvidia_Annual_Report_p151_text_1",
+                    "rrf_score": 0.03252247488101534,
+                    "dense_rank": 2,
+                    "bm25_rank": 1,
+                    "company": "NVIDIA",
+                    "document": "2024-Nvidia_Annual_Report.pdf",
+                    "page": 151,
+                    "content": "NVIDIA Corporation and Subsidiaries\nNotes to the Consolidated Financial Statements\n(Continued)\nNote 7 - Amortizable Intangible Assets\nThe components of our amortizable intangible assets are as follows:\nJan 28, 2024 Jan 29, 2023\nGross Net Gross Net\nCarrying Accumulated Carrying Carrying Accumulated Carrying\nAmount Amortization Amount Amount Amortization Amount\n(In millions)\nAcquisition-related\nintangible assets (1) $ 2,642 $ (1,720) $ 922 $ 3,093 $ (1,614) $ 1,479\nPatents and licensed\ntechnology 449 (259) 190 446 (249) 197\nTotal intangible assets $ 3,091 $ (1,979) $ 1,112 $ 3,539 $ (1,863) $ 1,676\n(1) During the first quarter of fiscal year 2023, we commenced amortization of a $630 million in-process research and development\nintangible asset related to our acquisition of Mellanox.\nAmortization expense associated with intangible assets for fiscal years 2024, 2023, and 2022 was $614 million, $699\nmillion, and $563 million, respectively.",
+                    "rerank_score": 0.8529699444770813,
+                    "rerank_rank": 2
+                },
+                {
+                    "chunk_id": "2024-Nvidia_Annual_Report_p156_text_1",
+                    "rrf_score": 0.015151515151515152,
+                    "dense_rank": 6,
+                    "bm25_rank": null,
+                    "company": "NVIDIA",
+                    "document": "2024-Nvidia_Annual_Report.pdf",
+                    "page": 156,
+                    "content": "NVIDIA Corporation and Subsidiaries\nNotes to the Consolidated Financial Statements\n(Continued)\nEstimated\nJan 28, 2024 Jan 29, 2023 Useful Life\n(In millions) (In years)\nProperty and Equipment:\nLand $ 218 $ 218 (A)\nBuildings, leasehold improvements, and furniture 1,816 1,598 (B)\nEquipment, compute hardware, and software 5,200 4,303 3-7\nConstruction in process 189 382 (C)\nTotal property and equipment, gross 7,423 6,501\nAccumulated depreciation and amortization (3,509) (2,694)\nTotal property and equipment, net $ 3,914 $ 3,807\n(A) Land is a non-depreciable asset.\n(B) The estimated useful lives of our buildings are up to thirty years. Leasehold improvements and finance leases are amortized based on the lesser of\neither the asset’s estimated useful life or the expected remaining lease term.\n(C) Construction in process represents assets that are not available for their intended use as of the balance sheet date.",
+                    "rerank_score": 0.8344900608062744,
+                    "rerank_rank": 3
+                },
+                {
+                    "chunk_id": "2024-Nvidia_Annual_Report_p137_text_1",
+                    "rrf_score": 0.015873015873015872,
+                    "dense_rank": 3,
+                    "bm25_rank": null,
+                    "company": "NVIDIA",
+                    "document": "2024-Nvidia_Annual_Report.pdf",
+                    "page": 137,
+                    "content": "NVIDIA Corporation and Subsidiaries\nConsolidated Statements of Income\n(In millions, except per share data)\nYear Ended\nJan 28, 2024 Jan 29, 2023 Jan 30, 2022\nRevenue $ 60,922 $ 26,974 $ 26,914\nCost of revenue 16,621 11,618 9,439\nGross profit 44,301 15,356 17,475\nOperating expenses\nResearch and development 8,675 7,339 5,268\nSales, general and administrative 2,654 2,440 2,166\nAcquisition termination cost — 1,353 —\nTotal operating expenses 11,329 11,132 7,434\nOperating income 32,972 4,224 10,041\nInterest income 866 267 29\nInterest expense (257) (262) (236)\nOther, net 237 (48) 107\nOther income (expense), net 846 (43) (100)\nIncome before income tax 33,818 4,181 9,941\nIncome tax expense (benefit) 4,058 (187) 189\nNet income $ 29,760 $ 4,368 $ 9,752\nNet income per share:\nBasic $ 12.05 $ 1.76 $ 3.91\nDiluted $ 11.93 $ 1.74 $ 3.85\nWeighted average shares used in per share computation:\nBasic 2,469 2,487 2,496\nDiluted 2,494 2,507 2,535",
+                    "rerank_score": 0.8085681796073914,
+                    "rerank_rank": 4
+                },
+                {
+                    "chunk_id": "2024-Nvidia_Annual_Report_p126_text_2",
+                    "rrf_score": 0.02651914295749912,
+                    "dense_rank": 13,
+                    "bm25_rank": 18,
+                    "company": "NVIDIA",
+                    "document": "2024-Nvidia_Annual_Report.pdf",
+                    "page": 126,
+                    "content": "15,068 $ 32,337 215 %\nGraphics 13,517 11,906 1,611 14 %\nTotal $ 60,922 $ 26,974 $ 33,948 126 %\nOperating Income by Reportable Segments\nYear Ended\n$ %\nJan 28, 2024 Jan 29, 2023 Change Change\n($ in millions)\nCompute & Networking $ 32,016 $ 5,083 $ 26,933 530 %\nGraphics 5,846 4,552 1,294 28 %\nAll Other (4,890) (5,411) 521 (10) %\nTotal $ 32,972 $ 4,224 $ 28,748 681 %\nCompute & Networking revenue – The year-on-year increase was due to higher Data Center revenue. Compute grew 266%\ndue to higher shipments of the NVIDIA Hopper GPU computing platform for the training and inference of LLMs,\nrecommendation engines and generative AI applications. Networking was up 133% due to higher shipments of InfiniBand.\nGraphics revenue – The year-on-year increase was led by growth in Gaming of 15% driven by higher sell-in to partners\nfollowing the normalization of channel inventory levels.\nReportable segment operating income – The year-on-year increase in Compute & Networking and Graphics operating",
+                    "rerank_score": 0.656467080116272,
+                    "rerank_rank": 5
+                }
+            ]
+        }
+    ]
+}
