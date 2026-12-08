@@ -1,0 +1,1496 @@
+{
+    "summary": {
+        "total_questions": 25,
+        "answerable_questions": 25,
+        "top_k": 5,
+        "dense": {
+            "recall_at_5": 0.64,
+            "mrr": 0.4346666666666666
+        },
+        "bm25": {
+            "recall_at_5": 0.08,
+            "mrr": 0.03
+        }
+    },
+    "details": [
+        {
+            "query_id": "Q001",
+            "question": "What was Apple's total net sales in 2024?",
+            "expected_chunk_ids": [
+                "2024_Apple_Annual_Report_p32_text_1"
+            ],
+            "dense": {
+                "results": [
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p32_text_1",
+                        "score": 0.6894052028656006
+                    },
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p38_text_7",
+                        "score": 0.6813891530036926
+                    },
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p38_text_6",
+                        "score": 0.67606121301651
+                    },
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p26_text_1",
+                        "score": 0.6701450347900391
+                    },
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p33_text_1",
+                        "score": 0.6663511991500854
+                    }
+                ],
+                "recall_at_5": 1.0,
+                "mrr": 1.0
+            },
+            "bm25": {
+                "results": [
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p27_text_3",
+                        "score": 20.042815746868065
+                    },
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p38_text_7",
+                        "score": 18.138433317582237
+                    },
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p25_text_2",
+                        "score": 16.426295204005267
+                    },
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p38_text_6",
+                        "score": 16.24308214295693
+                    },
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p50_text_2",
+                        "score": 15.34844065188693
+                    }
+                ],
+                "recall_at_5": 0.0,
+                "mrr": 0.0
+            }
+        },
+        {
+            "query_id": "Q002",
+            "question": "What was Walmart's total revenue in fiscal 2024?",
+            "expected_chunk_ids": [
+                "2024_Walmart_Annual_Report_p6_text_3",
+                "2024_Walmart_Annual_Report_p54_text_1"
+            ],
+            "dense": {
+                "results": [
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p80_text_2",
+                        "score": 0.7351040840148926
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p54_text_1",
+                        "score": 0.722306489944458
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p42_text_2",
+                        "score": 0.7153255939483643
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p7_text_3",
+                        "score": 0.7139407396316528
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p80_text_1",
+                        "score": 0.7039446830749512
+                    }
+                ],
+                "recall_at_5": 0.5,
+                "mrr": 0.5
+            },
+            "bm25": {
+                "results": [
+                    {
+                        "chunk_id": "2024-Nvidia_Annual_Report_p166_text_2",
+                        "score": 17.943479941825508
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p37_text_7",
+                        "score": 17.63823081514854
+                    },
+                    {
+                        "chunk_id": "2024-Nvidia_Annual_Report_p127_text_1",
+                        "score": 17.554843378291523
+                    },
+                    {
+                        "chunk_id": "2024-Nvidia_Annual_Report_p123_text_2",
+                        "score": 17.28759867091012
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p41_text_3",
+                        "score": 16.310940468406084
+                    }
+                ],
+                "recall_at_5": 0.0,
+                "mrr": 0.0
+            }
+        },
+        {
+            "query_id": "Q003",
+            "question": "What were NVIDIA's total assets as of January 28, 2024?",
+            "expected_chunk_ids": [
+                "2024-Nvidia_Annual_Report_p139_text_1"
+            ],
+            "dense": {
+                "results": [
+                    {
+                        "chunk_id": "2024-Nvidia_Annual_Report_p139_text_1",
+                        "score": 0.7501426935195923
+                    },
+                    {
+                        "chunk_id": "2024-Nvidia_Annual_Report_p137_text_1",
+                        "score": 0.6860661506652832
+                    },
+                    {
+                        "chunk_id": "2024-Nvidia_Annual_Report_p74_text_3",
+                        "score": 0.685112476348877
+                    },
+                    {
+                        "chunk_id": "2024-Nvidia_Annual_Report_p141_text_1",
+                        "score": 0.6847820281982422
+                    },
+                    {
+                        "chunk_id": "2024-Nvidia_Annual_Report_p151_text_1",
+                        "score": 0.6791566014289856
+                    }
+                ],
+                "recall_at_5": 1.0,
+                "mrr": 1.0
+            },
+            "bm25": {
+                "results": [
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p61_text_5",
+                        "score": 22.844350405731277
+                    },
+                    {
+                        "chunk_id": "2024-Nvidia_Annual_Report_p156_text_2",
+                        "score": 21.614024603645777
+                    },
+                    {
+                        "chunk_id": "2024-Nvidia_Annual_Report_p150_text_1",
+                        "score": 21.588692466505304
+                    },
+                    {
+                        "chunk_id": "2024-Nvidia_Annual_Report_p155_text_1",
+                        "score": 21.475598901545947
+                    },
+                    {
+                        "chunk_id": "2024-Nvidia_Annual_Report_p160_text_1",
+                        "score": 20.457281741064545
+                    }
+                ],
+                "recall_at_5": 0.0,
+                "mrr": 0.0
+            }
+        },
+        {
+            "query_id": "Q004",
+            "question": "How much operating cash flow did Amazon generate in 2024?",
+            "expected_chunk_ids": [
+                "2024_Amazon_Annual_Report_p34_text_6"
+            ],
+            "dense": {
+                "results": [
+                    {
+                        "chunk_id": "2024_Amazon_Annual_Report_p2_text_1",
+                        "score": 0.7652229070663452
+                    },
+                    {
+                        "chunk_id": "2024_Amazon_Annual_Report_p48_text_1",
+                        "score": 0.7107465267181396
+                    },
+                    {
+                        "chunk_id": "2024_Amazon_Annual_Report_p67_text_2",
+                        "score": 0.6774131655693054
+                    },
+                    {
+                        "chunk_id": "2024_Amazon_Annual_Report_p49_text_1",
+                        "score": 0.6719078421592712
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p40_text_3",
+                        "score": 0.6431620121002197
+                    }
+                ],
+                "recall_at_5": 0.0,
+                "mrr": 0.0
+            },
+            "bm25": {
+                "results": [
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p40_text_2",
+                        "score": 21.014104347956078
+                    },
+                    {
+                        "chunk_id": "2024_Alphabet_Annual_Report_p46_text_2",
+                        "score": 17.339644680445794
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p40_text_6",
+                        "score": 17.268780458414312
+                    },
+                    {
+                        "chunk_id": "2024_Amazon_Annual_Report_p40_text_3",
+                        "score": 17.237928262663555
+                    },
+                    {
+                        "chunk_id": "2024_Amazon_Annual_Report_p40_text_5",
+                        "score": 16.938414005456796
+                    }
+                ],
+                "recall_at_5": 0.0,
+                "mrr": 0.0
+            }
+        },
+        {
+            "query_id": "Q005",
+            "question": "What was Alphabet's operating cash flow in 2024?",
+            "expected_chunk_ids": [
+                "2024_Alphabet_Annual_Report_p40_text_1",
+                "2024_Alphabet_Annual_Report_p61_text_1"
+            ],
+            "dense": {
+                "results": [
+                    {
+                        "chunk_id": "2024_Alphabet_Annual_Report_p61_text_3",
+                        "score": 0.6999935507774353
+                    },
+                    {
+                        "chunk_id": "2024_Alphabet_Annual_Report_p58_text_1",
+                        "score": 0.6964595317840576
+                    },
+                    {
+                        "chunk_id": "2024_Alphabet_Annual_Report_p61_text_1",
+                        "score": 0.6929888725280762
+                    },
+                    {
+                        "chunk_id": "2024_Alphabet_Annual_Report_p57_text_3",
+                        "score": 0.6779696941375732
+                    },
+                    {
+                        "chunk_id": "2024_Alphabet_Annual_Report_p57_text_1",
+                        "score": 0.6741887331008911
+                    }
+                ],
+                "recall_at_5": 0.5,
+                "mrr": 0.3333333333333333
+            },
+            "bm25": {
+                "results": [
+                    {
+                        "chunk_id": "2024_Alphabet_Annual_Report_p79_text_2",
+                        "score": 18.54620314383204
+                    },
+                    {
+                        "chunk_id": "2024_Amazon_Annual_Report_p34_text_6",
+                        "score": 18.17613996456719
+                    },
+                    {
+                        "chunk_id": "2024_Microsoft_Annual_Report_p73_text_3",
+                        "score": 17.551619986292074
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p40_text_6",
+                        "score": 17.268780458414312
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p40_text_4",
+                        "score": 17.250388905871116
+                    }
+                ],
+                "recall_at_5": 0.0,
+                "mrr": 0.0
+            }
+        },
+        {
+            "query_id": "Q006",
+            "question": "How much did Alphabet spend on capital expenditures in 2024?",
+            "expected_chunk_ids": [
+                "2024_Alphabet_Annual_Report_p40_text_1",
+                "2024_Alphabet_Annual_Report_p61_text_1"
+            ],
+            "dense": {
+                "results": [
+                    {
+                        "chunk_id": "2024_Alphabet_Annual_Report_p61_text_3",
+                        "score": 0.6815500855445862
+                    },
+                    {
+                        "chunk_id": "2024_Alphabet_Annual_Report_p52_text_6",
+                        "score": 0.6795114278793335
+                    },
+                    {
+                        "chunk_id": "2024_Alphabet_Annual_Report_p58_text_1",
+                        "score": 0.6789489984512329
+                    },
+                    {
+                        "chunk_id": "2024_Alphabet_Annual_Report_p61_text_1",
+                        "score": 0.664727509021759
+                    },
+                    {
+                        "chunk_id": "2024_Alphabet_Annual_Report_p43_text_4",
+                        "score": 0.6534830331802368
+                    }
+                ],
+                "recall_at_5": 0.5,
+                "mrr": 0.25
+            },
+            "bm25": {
+                "results": [
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p45_text_2",
+                        "score": 18.36501270902837
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p4_text_5",
+                        "score": 17.477654848846445
+                    },
+                    {
+                        "chunk_id": "2024_Alphabet_Annual_Report_p8_text_6",
+                        "score": 16.83495439588891
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p40_text_1",
+                        "score": 16.281727287073743
+                    },
+                    {
+                        "chunk_id": "2024_Amazon_Annual_Report_p35_text_1",
+                        "score": 16.01826256136001
+                    }
+                ],
+                "recall_at_5": 0.0,
+                "mrr": 0.0
+            }
+        },
+        {
+            "query_id": "Q007",
+            "question": "What was Walmart's free cash flow in fiscal 2024?",
+            "expected_chunk_ids": [
+                "2024_Walmart_Annual_Report_p40_text_3"
+            ],
+            "dense": {
+                "results": [
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p40_text_4",
+                        "score": 0.7119849920272827
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p61_text_5",
+                        "score": 0.6933228373527527
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p58_text_1",
+                        "score": 0.6817643642425537
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p7_text_3",
+                        "score": 0.6810450553894043
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p41_text_3",
+                        "score": 0.6649672985076904
+                    }
+                ],
+                "recall_at_5": 0.0,
+                "mrr": 0.0
+            },
+            "bm25": {
+                "results": [
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p40_text_4",
+                        "score": 26.99312305933246
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p40_text_1",
+                        "score": 23.782413062851436
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p40_text_6",
+                        "score": 23.69748443524505
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p40_text_3",
+                        "score": 22.53449715389907
+                    },
+                    {
+                        "chunk_id": "2024_Amazon_Annual_Report_p40_text_3",
+                        "score": 22.31866662205155
+                    }
+                ],
+                "recall_at_5": 1.0,
+                "mrr": 0.25
+            }
+        },
+        {
+            "query_id": "Q008",
+            "question": "What type of annual report filing did Alphabet submit to the SEC for fiscal year 2024?",
+            "expected_chunk_ids": [
+                "2024_Alphabet_Annual_Report_p5_text_1"
+            ],
+            "dense": {
+                "results": [
+                    {
+                        "chunk_id": "2024_Alphabet_Annual_Report_p1_table_1",
+                        "score": 0.6720979809761047
+                    },
+                    {
+                        "chunk_id": "2024_Alphabet_Annual_Report_p54_text_1",
+                        "score": 0.6679649353027344
+                    },
+                    {
+                        "chunk_id": "2024_Alphabet_Annual_Report_p110_table_1",
+                        "score": 0.664525032043457
+                    },
+                    {
+                        "chunk_id": "2024_Alphabet_Annual_Report_p103_text_4",
+                        "score": 0.6534535884857178
+                    },
+                    {
+                        "chunk_id": "2024_Alphabet_Annual_Report_p52_text_6",
+                        "score": 0.6519943475723267
+                    }
+                ],
+                "recall_at_5": 0.0,
+                "mrr": 0.0
+            },
+            "bm25": {
+                "results": [
+                    {
+                        "chunk_id": "2024-Nvidia_Annual_Report_p87_text_1",
+                        "score": 31.660416276267426
+                    },
+                    {
+                        "chunk_id": "2024_Alphabet_Annual_Report_p45_text_4",
+                        "score": 29.698434069272814
+                    },
+                    {
+                        "chunk_id": "2024-Nvidia_Annual_Report_p125_text_6",
+                        "score": 29.052883757198476
+                    },
+                    {
+                        "chunk_id": "2024_Alphabet_Annual_Report_p72_text_4",
+                        "score": 26.666704386684927
+                    },
+                    {
+                        "chunk_id": "2024_Alphabet_Annual_Report_p6_text_3",
+                        "score": 26.52421484745076
+                    }
+                ],
+                "recall_at_5": 0.0,
+                "mrr": 0.0
+            }
+        },
+        {
+            "query_id": "Q009",
+            "question": "What was Microsoft's revenue in 2024?",
+            "expected_chunk_ids": [
+                "2024_Microsoft_Annual_Report_p31_text_2"
+            ],
+            "dense": {
+                "results": [
+                    {
+                        "chunk_id": "2024_Microsoft_Annual_Report_p81_text_1",
+                        "score": 0.6756860613822937
+                    },
+                    {
+                        "chunk_id": "2024_Microsoft_Annual_Report_p27_text_3",
+                        "score": 0.6742724776268005
+                    },
+                    {
+                        "chunk_id": "2024_Microsoft_Annual_Report_p81_text_2",
+                        "score": 0.663632333278656
+                    },
+                    {
+                        "chunk_id": "2024_Microsoft_Annual_Report_p31_text_4",
+                        "score": 0.65677410364151
+                    },
+                    {
+                        "chunk_id": "2024_Microsoft_Annual_Report_p31_text_2",
+                        "score": 0.6475821137428284
+                    }
+                ],
+                "recall_at_5": 1.0,
+                "mrr": 0.2
+            },
+            "bm25": {
+                "results": [
+                    {
+                        "chunk_id": "2024_Microsoft_Annual_Report_p8_text_4",
+                        "score": 16.81356359515397
+                    },
+                    {
+                        "chunk_id": "2024_Microsoft_Annual_Report_p2_text_1",
+                        "score": 15.273195399232836
+                    },
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p38_text_7",
+                        "score": 13.8184261404913
+                    },
+                    {
+                        "chunk_id": "2024-Nvidia_Annual_Report_p123_text_2",
+                        "score": 13.532555218399779
+                    },
+                    {
+                        "chunk_id": "2024_Microsoft_Annual_Report_p14_text_3",
+                        "score": 13.472328756534413
+                    }
+                ],
+                "recall_at_5": 0.0,
+                "mrr": 0.0
+            }
+        },
+        {
+            "query_id": "Q010",
+            "question": "What was Apple's operating income in 2024?",
+            "expected_chunk_ids": [
+                "2024_Apple_Annual_Report_p32_text_1"
+            ],
+            "dense": {
+                "results": [
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p32_text_1",
+                        "score": 0.7062426805496216
+                    },
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p38_text_7",
+                        "score": 0.6991745233535767
+                    },
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p27_text_3",
+                        "score": 0.6843981742858887
+                    },
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p33_text_1",
+                        "score": 0.6831580996513367
+                    },
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p38_text_6",
+                        "score": 0.6827926635742188
+                    }
+                ],
+                "recall_at_5": 1.0,
+                "mrr": 1.0
+            },
+            "bm25": {
+                "results": [
+                    {
+                        "chunk_id": "2024_Alphabet_Annual_Report_p44_text_3",
+                        "score": 14.978425833775997
+                    },
+                    {
+                        "chunk_id": "2024_Amazon_Annual_Report_p39_text_1",
+                        "score": 14.532905943564536
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p38_text_7",
+                        "score": 14.088556443954394
+                    },
+                    {
+                        "chunk_id": "2024_Amazon_Annual_Report_p39_text_3",
+                        "score": 13.724942944676144
+                    },
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p27_text_3",
+                        "score": 13.133593897825314
+                    }
+                ],
+                "recall_at_5": 0.0,
+                "mrr": 0.0
+            }
+        },
+        {
+            "query_id": "Q011",
+            "question": "What was Apple's net income in 2024?",
+            "expected_chunk_ids": [
+                "2024_Apple_Annual_Report_p32_text_1"
+            ],
+            "dense": {
+                "results": [
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p33_text_1",
+                        "score": 0.7176931500434875
+                    },
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p38_text_7",
+                        "score": 0.7162308692932129
+                    },
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p32_text_1",
+                        "score": 0.7045162916183472
+                    },
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p32_text_2",
+                        "score": 0.7021232843399048
+                    },
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p38_text_6",
+                        "score": 0.6920529007911682
+                    }
+                ],
+                "recall_at_5": 1.0,
+                "mrr": 0.3333333333333333
+            },
+            "bm25": {
+                "results": [
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p38_text_7",
+                        "score": 15.352042441529084
+                    },
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p33_text_1",
+                        "score": 14.077862771937902
+                    },
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p42_text_4",
+                        "score": 13.666362438182153
+                    },
+                    {
+                        "chunk_id": "2024_Amazon_Annual_Report_p39_text_1",
+                        "score": 13.583000905958311
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p38_text_7",
+                        "score": 13.494512010972839
+                    }
+                ],
+                "recall_at_5": 0.0,
+                "mrr": 0.0
+            }
+        },
+        {
+            "query_id": "Q012",
+            "question": "How much cash did Walmart generate from operating activities in fiscal 2024?",
+            "expected_chunk_ids": [
+                "2024_Walmart_Annual_Report_p40_text_3"
+            ],
+            "dense": {
+                "results": [
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p58_text_1",
+                        "score": 0.7578417658805847
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p54_text_1",
+                        "score": 0.7394381761550903
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p61_text_5",
+                        "score": 0.7187535166740417
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p42_text_3",
+                        "score": 0.7149730324745178
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p80_text_2",
+                        "score": 0.7147589921951294
+                    }
+                ],
+                "recall_at_5": 0.0,
+                "mrr": 0.0
+            },
+            "bm25": {
+                "results": [
+                    {
+                        "chunk_id": "2024_Alphabet_Annual_Report_p46_text_2",
+                        "score": 24.251460753897703
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p40_text_2",
+                        "score": 21.688500605078566
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p40_text_4",
+                        "score": 21.504092225757834
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p58_text_1",
+                        "score": 20.720527302606055
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p44_text_4",
+                        "score": 20.675223917662294
+                    }
+                ],
+                "recall_at_5": 0.0,
+                "mrr": 0.0
+            }
+        },
+        {
+            "query_id": "Q013",
+            "question": "How did Amazon's operating cash flow change between 2023 and 2024?",
+            "expected_chunk_ids": [
+                "2024_Amazon_Annual_Report_p34_text_6"
+            ],
+            "dense": {
+                "results": [
+                    {
+                        "chunk_id": "2024_Amazon_Annual_Report_p2_text_1",
+                        "score": 0.7577916383743286
+                    },
+                    {
+                        "chunk_id": "2024_Amazon_Annual_Report_p67_text_2",
+                        "score": 0.6837007999420166
+                    },
+                    {
+                        "chunk_id": "2024_Amazon_Annual_Report_p48_text_1",
+                        "score": 0.6810601353645325
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p40_text_3",
+                        "score": 0.6735361814498901
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p44_text_4",
+                        "score": 0.6441051363945007
+                    }
+                ],
+                "recall_at_5": 0.0,
+                "mrr": 0.0
+            },
+            "bm25": {
+                "results": [
+                    {
+                        "chunk_id": "2024_Amazon_Annual_Report_p40_text_3",
+                        "score": 19.83310679930192
+                    },
+                    {
+                        "chunk_id": "2024_Microsoft_Annual_Report_p66_text_3",
+                        "score": 19.585575404076177
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p40_text_3",
+                        "score": 19.074070949127677
+                    },
+                    {
+                        "chunk_id": "2024_Amazon_Annual_Report_p40_text_5",
+                        "score": 18.981846030135255
+                    },
+                    {
+                        "chunk_id": "2024_Amazon_Annual_Report_p40_text_4",
+                        "score": 18.94156748294683
+                    }
+                ],
+                "recall_at_5": 0.0,
+                "mrr": 0.0
+            }
+        },
+        {
+            "query_id": "Q014",
+            "question": "What was Microsoft's operating income in 2024?",
+            "expected_chunk_ids": [
+                "2024_Microsoft_Annual_Report_p31_text_2"
+            ],
+            "dense": {
+                "results": [
+                    {
+                        "chunk_id": "2024_Microsoft_Annual_Report_p31_text_2",
+                        "score": 0.6647300720214844
+                    },
+                    {
+                        "chunk_id": "2024_Microsoft_Annual_Report_p27_text_3",
+                        "score": 0.6636037826538086
+                    },
+                    {
+                        "chunk_id": "2024_Microsoft_Annual_Report_p81_text_1",
+                        "score": 0.6616194248199463
+                    },
+                    {
+                        "chunk_id": "2024_Microsoft_Annual_Report_p65_text_1",
+                        "score": 0.6581398248672485
+                    },
+                    {
+                        "chunk_id": "2024_Microsoft_Annual_Report_p81_text_2",
+                        "score": 0.6560331583023071
+                    }
+                ],
+                "recall_at_5": 1.0,
+                "mrr": 1.0
+            },
+            "bm25": {
+                "results": [
+                    {
+                        "chunk_id": "2024_Microsoft_Annual_Report_p8_text_4",
+                        "score": 16.81356359515397
+                    },
+                    {
+                        "chunk_id": "2024_Microsoft_Annual_Report_p2_text_1",
+                        "score": 15.273195399232836
+                    },
+                    {
+                        "chunk_id": "2024_Alphabet_Annual_Report_p44_text_3",
+                        "score": 14.978425833775997
+                    },
+                    {
+                        "chunk_id": "2024_Microsoft_Annual_Report_p35_text_3",
+                        "score": 14.929349563157244
+                    },
+                    {
+                        "chunk_id": "2024_Amazon_Annual_Report_p39_text_1",
+                        "score": 14.532905943564536
+                    }
+                ],
+                "recall_at_5": 0.0,
+                "mrr": 0.0
+            }
+        },
+        {
+            "query_id": "Q015",
+            "question": "What was Microsoft's net income in 2024?",
+            "expected_chunk_ids": [
+                "2024_Microsoft_Annual_Report_p31_text_2"
+            ],
+            "dense": {
+                "results": [
+                    {
+                        "chunk_id": "2024_Microsoft_Annual_Report_p65_text_1",
+                        "score": 0.6685717105865479
+                    },
+                    {
+                        "chunk_id": "2024_Microsoft_Annual_Report_p27_text_3",
+                        "score": 0.6628214120864868
+                    },
+                    {
+                        "chunk_id": "2024_Microsoft_Annual_Report_p81_text_1",
+                        "score": 0.6599960327148438
+                    },
+                    {
+                        "chunk_id": "2024_Microsoft_Annual_Report_p31_text_2",
+                        "score": 0.6546022891998291
+                    },
+                    {
+                        "chunk_id": "2024_Microsoft_Annual_Report_p81_text_2",
+                        "score": 0.6515712141990662
+                    }
+                ],
+                "recall_at_5": 1.0,
+                "mrr": 0.25
+            },
+            "bm25": {
+                "results": [
+                    {
+                        "chunk_id": "2024_Microsoft_Annual_Report_p8_text_4",
+                        "score": 16.81356359515397
+                    },
+                    {
+                        "chunk_id": "2024_Microsoft_Annual_Report_p2_text_1",
+                        "score": 15.273195399232836
+                    },
+                    {
+                        "chunk_id": "2024_Microsoft_Annual_Report_p35_text_2",
+                        "score": 15.123608345661623
+                    },
+                    {
+                        "chunk_id": "2024_Microsoft_Annual_Report_p35_text_3",
+                        "score": 14.929349563157244
+                    },
+                    {
+                        "chunk_id": "2024_Microsoft_Annual_Report_p35_text_4",
+                        "score": 14.278836256442343
+                    }
+                ],
+                "recall_at_5": 0.0,
+                "mrr": 0.0
+            }
+        },
+        {
+            "query_id": "Q016",
+            "question": "How did NVIDIA's total assets change between 2023 and 2024?",
+            "expected_chunk_ids": [
+                "2024-Nvidia_Annual_Report_p139_text_1"
+            ],
+            "dense": {
+                "results": [
+                    {
+                        "chunk_id": "2024-Nvidia_Annual_Report_p139_text_1",
+                        "score": 0.6897977590560913
+                    },
+                    {
+                        "chunk_id": "2024-Nvidia_Annual_Report_p151_text_1",
+                        "score": 0.6822114586830139
+                    },
+                    {
+                        "chunk_id": "2024-Nvidia_Annual_Report_p160_text_1",
+                        "score": 0.6800167560577393
+                    },
+                    {
+                        "chunk_id": "2024-Nvidia_Annual_Report_p74_text_3",
+                        "score": 0.6686249375343323
+                    },
+                    {
+                        "chunk_id": "2024-Nvidia_Annual_Report_p156_text_1",
+                        "score": 0.660283088684082
+                    }
+                ],
+                "recall_at_5": 1.0,
+                "mrr": 1.0
+            },
+            "bm25": {
+                "results": [
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p79_text_4",
+                        "score": 17.781367374802688
+                    },
+                    {
+                        "chunk_id": "2024_Microsoft_Annual_Report_p87_text_2",
+                        "score": 16.214622721301613
+                    },
+                    {
+                        "chunk_id": "2024-Nvidia_Annual_Report_p167_text_1",
+                        "score": 16.019084607121712
+                    },
+                    {
+                        "chunk_id": "2024-Nvidia_Annual_Report_p77_text_1",
+                        "score": 15.983283472303832
+                    },
+                    {
+                        "chunk_id": "2024-Nvidia_Annual_Report_p61_text_3",
+                        "score": 15.83883963572907
+                    }
+                ],
+                "recall_at_5": 0.0,
+                "mrr": 0.0
+            }
+        },
+        {
+            "query_id": "Q017",
+            "question": "What were Walmart's net sales in fiscal 2024?",
+            "expected_chunk_ids": [
+                "2024_Walmart_Annual_Report_p6_text_3"
+            ],
+            "dense": {
+                "results": [
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p80_text_2",
+                        "score": 0.7450073957443237
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p7_text_3",
+                        "score": 0.719968855381012
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p42_text_3",
+                        "score": 0.7172256708145142
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p43_text_1",
+                        "score": 0.7130799889564514
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p42_text_2",
+                        "score": 0.7118622064590454
+                    }
+                ],
+                "recall_at_5": 0.0,
+                "mrr": 0.0
+            },
+            "bm25": {
+                "results": [
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p42_text_3",
+                        "score": 22.991034058302912
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p41_text_3",
+                        "score": 22.124402604054296
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p38_text_4",
+                        "score": 21.574426945886263
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p41_text_6",
+                        "score": 21.18633800160728
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p7_text_2",
+                        "score": 20.77080251837612
+                    }
+                ],
+                "recall_at_5": 0.0,
+                "mrr": 0.0
+            }
+        },
+        {
+            "query_id": "Q018",
+            "question": "How much revenue did Apple generate from services in 2024?",
+            "expected_chunk_ids": [
+                "2024_Apple_Annual_Report_p32_text_1"
+            ],
+            "dense": {
+                "results": [
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p38_text_6",
+                        "score": 0.727012038230896
+                    },
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p26_text_1",
+                        "score": 0.6910136342048645
+                    },
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p32_text_1",
+                        "score": 0.6804215908050537
+                    },
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p38_text_7",
+                        "score": 0.6722229719161987
+                    },
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p27_text_3",
+                        "score": 0.6616191267967224
+                    }
+                ],
+                "recall_at_5": 1.0,
+                "mrr": 0.3333333333333333
+            },
+            "bm25": {
+                "results": [
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p13_text_4",
+                        "score": 16.535918517711643
+                    },
+                    {
+                        "chunk_id": "2024_Alphabet_Annual_Report_p36_text_1",
+                        "score": 16.531697677570932
+                    },
+                    {
+                        "chunk_id": "2024-Nvidia_Annual_Report_p104_text_6",
+                        "score": 15.40651832993807
+                    },
+                    {
+                        "chunk_id": "2024-Nvidia_Annual_Report_p121_text_7",
+                        "score": 14.572016892909602
+                    },
+                    {
+                        "chunk_id": "2024_Microsoft_Annual_Report_p29_text_2",
+                        "score": 14.461178297353202
+                    }
+                ],
+                "recall_at_5": 0.0,
+                "mrr": 0.0
+            }
+        },
+        {
+            "query_id": "Q019",
+            "question": "What was Microsoft's diluted earnings per share in 2024?",
+            "expected_chunk_ids": [
+                "2024_Microsoft_Annual_Report_p31_text_2"
+            ],
+            "dense": {
+                "results": [
+                    {
+                        "chunk_id": "2024_Microsoft_Annual_Report_p65_text_1",
+                        "score": 0.6169146299362183
+                    },
+                    {
+                        "chunk_id": "2024_Microsoft_Annual_Report_p31_text_2",
+                        "score": 0.6120684742927551
+                    },
+                    {
+                        "chunk_id": "2024_Microsoft_Annual_Report_p82_text_1",
+                        "score": 0.6038124561309814
+                    },
+                    {
+                        "chunk_id": "2024-Nvidia_Annual_Report_p20_text_1",
+                        "score": 0.6019148230552673
+                    },
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p39_text_2",
+                        "score": 0.6016048192977905
+                    }
+                ],
+                "recall_at_5": 1.0,
+                "mrr": 0.5
+            },
+            "bm25": {
+                "results": [
+                    {
+                        "chunk_id": "2024_Amazon_Annual_Report_p54_text_4",
+                        "score": 28.03435247384014
+                    },
+                    {
+                        "chunk_id": "2024_Amazon_Annual_Report_p54_table_2",
+                        "score": 25.763408477502363
+                    },
+                    {
+                        "chunk_id": "2024_Amazon_Annual_Report_p49_text_2",
+                        "score": 24.850549266137236
+                    },
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p32_text_2",
+                        "score": 24.832322275714144
+                    },
+                    {
+                        "chunk_id": "2024_Microsoft_Annual_Report_p31_text_3",
+                        "score": 24.214592786951595
+                    }
+                ],
+                "recall_at_5": 0.0,
+                "mrr": 0.0
+            }
+        },
+        {
+            "query_id": "Q020",
+            "question": "What was Apple's net income in 2023?",
+            "expected_chunk_ids": [
+                "2024_Apple_Annual_Report_p32_text_1"
+            ],
+            "dense": {
+                "results": [
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p33_text_1",
+                        "score": 0.7345372438430786
+                    },
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p38_text_6",
+                        "score": 0.7311206459999084
+                    },
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p32_text_1",
+                        "score": 0.7223484516143799
+                    },
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p26_text_1",
+                        "score": 0.7025540471076965
+                    },
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p38_text_7",
+                        "score": 0.7000870704650879
+                    }
+                ],
+                "recall_at_5": 1.0,
+                "mrr": 0.3333333333333333
+            },
+            "bm25": {
+                "results": [
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p38_text_7",
+                        "score": 16.354652029357297
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p38_text_7",
+                        "score": 14.752359905607015
+                    },
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p33_text_1",
+                        "score": 14.610866223706866
+                    },
+                    {
+                        "chunk_id": "2024-Nvidia_Annual_Report_p128_text_1",
+                        "score": 14.443683297743032
+                    },
+                    {
+                        "chunk_id": "2024_Amazon_Annual_Report_p39_text_1",
+                        "score": 14.428449903274585
+                    }
+                ],
+                "recall_at_5": 0.0,
+                "mrr": 0.0
+            }
+        },
+        {
+            "query_id": "Q021",
+            "question": "What was Apple's total net sales in 2023?",
+            "expected_chunk_ids": [
+                "2024_Apple_Annual_Report_p32_text_1"
+            ],
+            "dense": {
+                "results": [
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p38_text_6",
+                        "score": 0.7211259603500366
+                    },
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p32_text_1",
+                        "score": 0.7120435833930969
+                    },
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p26_text_1",
+                        "score": 0.7003290057182312
+                    },
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p33_text_1",
+                        "score": 0.6836979389190674
+                    },
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p38_text_7",
+                        "score": 0.6578718423843384
+                    }
+                ],
+                "recall_at_5": 1.0,
+                "mrr": 0.5
+            },
+            "bm25": {
+                "results": [
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p27_text_3",
+                        "score": 20.879765962485056
+                    },
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p38_text_7",
+                        "score": 19.14104290541045
+                    },
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p38_text_6",
+                        "score": 17.168607299467325
+                    },
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p25_text_2",
+                        "score": 16.855831289872512
+                    },
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p50_text_2",
+                        "score": 16.27416820138681
+                    }
+                ],
+                "recall_at_5": 0.0,
+                "mrr": 0.0
+            }
+        },
+        {
+            "query_id": "Q022",
+            "question": "What was Walmart's operating cash flow in fiscal 2023?",
+            "expected_chunk_ids": [
+                "2024_Walmart_Annual_Report_p40_text_3"
+            ],
+            "dense": {
+                "results": [
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p58_text_1",
+                        "score": 0.7383432388305664
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p7_text_3",
+                        "score": 0.7124269008636475
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p54_text_1",
+                        "score": 0.7086523771286011
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p40_text_4",
+                        "score": 0.7056787014007568
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p42_text_2",
+                        "score": 0.6974537372589111
+                    }
+                ],
+                "recall_at_5": 0.0,
+                "mrr": 0.0
+            },
+            "bm25": {
+                "results": [
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p40_text_4",
+                        "score": 25.104153350399947
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p40_text_3",
+                        "score": 21.129913078144693
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p40_text_6",
+                        "score": 19.602906069428297
+                    },
+                    {
+                        "chunk_id": "2024_Amazon_Annual_Report_p34_text_6",
+                        "score": 18.834016035762545
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p44_text_4",
+                        "score": 18.53031353610708
+                    }
+                ],
+                "recall_at_5": 1.0,
+                "mrr": 0.5
+            }
+        },
+        {
+            "query_id": "Q023",
+            "question": "How many employees did Alphabet report for 2024?",
+            "expected_chunk_ids": [
+                "2024_Alphabet_Annual_Report_p40_text_1",
+                "2024_Alphabet_Annual_Report_p14_text_4"
+            ],
+            "dense": {
+                "results": [
+                    {
+                        "chunk_id": "2024_Alphabet_Annual_Report_p58_text_1",
+                        "score": 0.642986536026001
+                    },
+                    {
+                        "chunk_id": "2024_Alphabet_Annual_Report_p57_text_3",
+                        "score": 0.6405832171440125
+                    },
+                    {
+                        "chunk_id": "2024_Alphabet_Annual_Report_p14_text_4",
+                        "score": 0.6392815113067627
+                    },
+                    {
+                        "chunk_id": "2024_Alphabet_Annual_Report_p1_table_1",
+                        "score": 0.6300514340400696
+                    },
+                    {
+                        "chunk_id": "2024_Alphabet_Annual_Report_p60_text_2",
+                        "score": 0.626549482345581
+                    }
+                ],
+                "recall_at_5": 0.5,
+                "mrr": 0.3333333333333333
+            },
+            "bm25": {
+                "results": [
+                    {
+                        "chunk_id": "2024_Alphabet_Annual_Report_p35_text_6",
+                        "score": 17.060479635035435
+                    },
+                    {
+                        "chunk_id": "2024_Alphabet_Annual_Report_p45_text_4",
+                        "score": 14.447581647358307
+                    },
+                    {
+                        "chunk_id": "2024_Alphabet_Annual_Report_p26_text_8",
+                        "score": 13.625927014375852
+                    },
+                    {
+                        "chunk_id": "2024-Nvidia_Annual_Report_p109_text_1",
+                        "score": 13.394491911332052
+                    },
+                    {
+                        "chunk_id": "2024_Microsoft_Annual_Report_p28_text_4",
+                        "score": 12.567735472910428
+                    }
+                ],
+                "recall_at_5": 0.0,
+                "mrr": 0.0
+            }
+        },
+        {
+            "query_id": "Q024",
+            "question": "What was Microsoft's gross margin in 2024?",
+            "expected_chunk_ids": [
+                "2024_Microsoft_Annual_Report_p31_text_2"
+            ],
+            "dense": {
+                "results": [
+                    {
+                        "chunk_id": "2024_Microsoft_Annual_Report_p31_text_2",
+                        "score": 0.6687555313110352
+                    },
+                    {
+                        "chunk_id": "2024-Nvidia_Annual_Report_p123_text_1",
+                        "score": 0.6604133248329163
+                    },
+                    {
+                        "chunk_id": "2024-Nvidia_Annual_Report_p20_text_1",
+                        "score": 0.6508038640022278
+                    },
+                    {
+                        "chunk_id": "2024_Microsoft_Annual_Report_p27_text_3",
+                        "score": 0.6476733684539795
+                    },
+                    {
+                        "chunk_id": "2024_Microsoft_Annual_Report_p31_text_4",
+                        "score": 0.6382548213005066
+                    }
+                ],
+                "recall_at_5": 1.0,
+                "mrr": 1.0
+            },
+            "bm25": {
+                "results": [
+                    {
+                        "chunk_id": "2024_Microsoft_Annual_Report_p32_text_1",
+                        "score": 20.386491906675843
+                    },
+                    {
+                        "chunk_id": "2024_Apple_Annual_Report_p27_text_1",
+                        "score": 18.47237692946575
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p42_text_4",
+                        "score": 17.479661109663205
+                    },
+                    {
+                        "chunk_id": "2024_Microsoft_Annual_Report_p33_text_2",
+                        "score": 17.342222669503066
+                    },
+                    {
+                        "chunk_id": "2024_Microsoft_Annual_Report_p29_text_3",
+                        "score": 17.05112487098309
+                    }
+                ],
+                "recall_at_5": 0.0,
+                "mrr": 0.0
+            }
+        },
+        {
+            "query_id": "Q025",
+            "question": "What was NVIDIA's total assets in 2023?",
+            "expected_chunk_ids": [
+                "2024-Nvidia_Annual_Report_p139_text_1"
+            ],
+            "dense": {
+                "results": [
+                    {
+                        "chunk_id": "2024-Nvidia_Annual_Report_p139_text_1",
+                        "score": 0.7116770148277283
+                    },
+                    {
+                        "chunk_id": "2024-Nvidia_Annual_Report_p151_text_1",
+                        "score": 0.6912832260131836
+                    },
+                    {
+                        "chunk_id": "2024-Nvidia_Annual_Report_p137_text_1",
+                        "score": 0.6781355142593384
+                    },
+                    {
+                        "chunk_id": "2024-Nvidia_Annual_Report_p160_text_1",
+                        "score": 0.6707938313484192
+                    },
+                    {
+                        "chunk_id": "2024-Nvidia_Annual_Report_p74_text_3",
+                        "score": 0.6686797142028809
+                    }
+                ],
+                "recall_at_5": 1.0,
+                "mrr": 1.0
+            },
+            "bm25": {
+                "results": [
+                    {
+                        "chunk_id": "2024-Nvidia_Annual_Report_p151_text_1",
+                        "score": 14.9647942493967
+                    },
+                    {
+                        "chunk_id": "2024-Nvidia_Annual_Report_p156_text_2",
+                        "score": 14.028577445334818
+                    },
+                    {
+                        "chunk_id": "2024-Nvidia_Annual_Report_p167_text_1",
+                        "score": 13.861783095793085
+                    },
+                    {
+                        "chunk_id": "2024-Nvidia_Annual_Report_p156_text_3",
+                        "score": 13.428480816718054
+                    },
+                    {
+                        "chunk_id": "2024_Walmart_Annual_Report_p44_text_5",
+                        "score": 12.710847675526322
+                    }
+                ],
+                "recall_at_5": 0.0,
+                "mrr": 0.0
+            }
+        }
+    ]
+}

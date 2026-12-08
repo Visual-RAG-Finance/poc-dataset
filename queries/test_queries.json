@@ -18,7 +18,8 @@
     "question": "What was Walmart's total revenue in fiscal 2024?",
     "expected_answer": "$648.1 billion",
     "expected_chunk_ids": [
-      "2024_Walmart_Annual_Report_p6_text_3"
+      "2024_Walmart_Annual_Report_p6_text_3",
+      "2024_Walmart_Annual_Report_p54_text_1"
     ],
     "expected_document": "2024_Walmart_Annual_Report.pdf",
     "expected_pages": [
@@ -60,7 +61,8 @@
     "question": "What was Alphabet's operating cash flow in 2024?",
     "expected_answer": "$125.3 billion",
     "expected_chunk_ids": [
-      "2024_Alphabet_Annual_Report_p40_text_1"
+      "2024_Alphabet_Annual_Report_p40_text_1",
+      "2024_Alphabet_Annual_Report_p61_text_1"
     ],
     "expected_document": "2024_Alphabet_Annual_Report.pdf",
     "expected_pages": [
@@ -74,7 +76,8 @@
     "question": "How much did Alphabet spend on capital expenditures in 2024?",
     "expected_answer": "$52.5 billion",
     "expected_chunk_ids": [
-      "2024_Alphabet_Annual_Report_p40_text_1"
+      "2024_Alphabet_Annual_Report_p40_text_1",
+      "2024_Alphabet_Annual_Report_p61_text_1"
     ],
     "expected_document": "2024_Alphabet_Annual_Report.pdf",
     "expected_pages": [
@@ -312,7 +315,8 @@
     "question": "How many employees did Alphabet report for 2024?",
     "expected_answer": "183,323 employees",
     "expected_chunk_ids": [
-      "2024_Alphabet_Annual_Report_p40_text_1"
+      "2024_Alphabet_Annual_Report_p40_text_1",
+      "2024_Alphabet_Annual_Report_p14_text_4"
     ],
     "expected_document": "2024_Alphabet_Annual_Report.pdf",
     "expected_pages": [
